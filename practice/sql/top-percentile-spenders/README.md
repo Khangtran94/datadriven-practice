@@ -1,6 +1,6 @@
 # Top Percentile Spenders
 
-*Top 1% of users by total spend via percentile bucketing.*
+*Nobody names the bar. The crowd sets it.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_percentile_spenders)
 
