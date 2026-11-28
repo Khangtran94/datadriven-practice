@@ -1,6 +1,6 @@
 # Top Active Senders per Channel
 
-*Top 3 messages per channel by replies.*
+*Some rooms crown one loud voice. Others crown seven quiet ones.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_active_senders_per_channel)
 
