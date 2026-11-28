@@ -1,6 +1,6 @@
 # Top Lessons Each Month
 
-*Rank items within time periods and keep top 3*
+*3 lessons a month earn the budget, and no equal gets left behind.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_lessons_each_month)
 
