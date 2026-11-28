@@ -1,6 +1,6 @@
 # Top Earner Per Campaign
 
-*The top-earning user per campaign.*
+*Some crowns are shared. The recap should say so.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_earner_per_campaign)
 
