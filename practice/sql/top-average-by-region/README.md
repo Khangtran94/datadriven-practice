@@ -1,6 +1,6 @@
 # Top Average By Region
 
-*Region by region, who pulls the best average?*
+*Every sale gets one vote. See which shelves win it.*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/top_average_by_region)
 
