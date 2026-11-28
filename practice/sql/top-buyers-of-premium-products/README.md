@@ -1,6 +1,6 @@
 # Top Buyers of Premium Products
 
-*Which users bought the most top-rated products*
+*Good reviews draw a crowd. Find the aisles where it gathers.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_buyers_of_premium_products)
 
