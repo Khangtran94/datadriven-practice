@@ -11,7 +11,7 @@ yoe_gold: 5-7
 confidence_you: medium
 score: 0.8485
 rank: 5/8
-analysis: pending approval
+analysis: complete
 ---
 
 # Week 11: The Switchboard — Challenge Overview
