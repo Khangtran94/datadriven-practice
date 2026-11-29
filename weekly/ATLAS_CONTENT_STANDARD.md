@@ -27,6 +27,7 @@ Use one shared section with the heading **Documented sample data**, and always d
 
 - Show every source table/stream and the target schema.
 - Use the exact field names, types, nullability and meanings from the brief.
+- If the brief does not specify a source type or meaning, write `Not specified in DOC`; do not infer a type from sample values or implementation code.
 - For JSONL or semi-structured sources, show the documented envelope fields and explicitly identify collector/bookkeeping extras.
 - Do not infer fields or types from an implementation when the brief defines them.
 
