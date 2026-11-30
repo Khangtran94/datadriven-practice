@@ -80,7 +80,13 @@ header,main{max-width:1480px;margin:auto;padding:22px 25px}.topline{display:flex
 .atlas-account button.primary{background:#245c88;border-color:#4c91c7}
 .atlas-account button[hidden]{display:none}
 @media(max-width:600px){.atlas-account{margin:14px 12px}.atlas-account .account-actions{width:100%}.atlas-account button{flex:1}}
-</style></head>
+</style><style id="atlas-reference-paragraph-style">
+section.references{margin:26px 0 14px!important;padding:16px 0!important;background:transparent!important;border:0!important;border-top:1px solid var(--line,#29466d)!important;border-radius:0!important;box-shadow:none!important}
+.references-title{display:block;margin:0 0 8px!important;font-size:14px!important;font-weight:850!important;color:var(--text,#ecf4fc)!important}
+.references-text{margin:0!important;color:var(--muted,#afc0d3)!important;font-size:12px!important;line-height:1.8!important}
+.references a{color:var(--cyan,#8dd5ff)!important;font-weight:700!important;text-decoration:none}.references a:hover{text-decoration:underline}
+</style>
+</head>
 <body>
 <header><div class="topline"><span class="week">WEEK 08</span><span>DATA ENGINEERING</span><span>·</span><span>THE AUCTION</span></div><h1>Problem Atlas</h1>
 <p class="intro">Thirty operational data conditions in an ad-impression billing pipeline, taught through structured source records, naive-versus-correct SQL execution, implementation steps and condition-specific validation.</p>
@@ -162,14 +168,9 @@ header,main{max-width:1480px;margin:auto;padding:22px 25px}.topline{display:flex
 </section>
 
 <main><div class="filters"><input id="search" placeholder="Search conditions, fields, SQL patterns or business rules…" aria-label="Search conditions"><select id="cat"><option value="">All categories</option></select><button id="clear" type="button">Clear filters</button><button id="reset" type="button">Reset progress</button></div><div class="layout"><nav class="list" id="list" aria-label="Week 8 challenge conditions"></nav><article class="detail" id="detail" aria-live="polite"></article></div></main>
-<section class="section references" aria-label="References and provenance">
-<h3 class="section-title"><span class="dot"></span>References &amp; provenance</h3>
-<p class="note">The official weekly challenge document defines the source contract, documented sample records and expected target output. The README provides supporting challenge context; neither illustrative condition fixtures nor reference implementations override the official document.</p>
-<div class="steps" style="display:flex;gap:16px;flex-wrap:wrap">
-<a href="./Week_8_DOC.md">Week 8 documentation (Week_8_DOC.md)</a>
-<a href="./README.md">Week 8 README</a>
-</div>
-<p class="note">Each condition identifies whether its example is a DOCUMENTED SAMPLE, ILLUSTRATIVE EXAMPLE or CONTRACT RULE. Proposed validation examples are not hidden-evaluator results.</p>
+<section class="references" aria-label="References and provenance">
+<h3 class="references-title">References &amp; provenance</h3>
+<p class="references-text">Learning guide: <a href="./Grok_Challenge_Overview.md">Challenge Overview</a>. Source of truth: <a href="./README.md">Week 8 README</a> and <a href="./Week_8_DOC.md">Week 8 documentation</a>. Illustrative examples are teaching cases, not hidden-dataset records. Proposed validation cases are not claims of hidden-grader execution. <a href="https://datadriven.io/community/week-8">Challenge brief</a>. · <a href="../ATLAS_CONTENT_STANDARD.md">Atlas content standard</a></p>
 </section>
 <footer>SQL / DAG lesson based on weekly/week-08-the-auction/README.md, Week_8_DOC.md, dag.sql and gold_submit.sql. Examples are illustrative unless explicitly identified as README sample rows. The task SQL uses the challenge's supported SQL environment; confirm dialect-specific functions and timezone behavior before adapting patterns to another engine. · <a href="../ATLAS_CONTENT_STANDARD.md">Atlas content standard</a></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
