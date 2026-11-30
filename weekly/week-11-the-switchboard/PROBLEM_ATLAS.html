@@ -3,7 +3,7 @@
 <title>Week 11 — The Switchboard | Problem Atlas</title>
 <meta name="description" content="A practical guide to normalizing telecommunications call-detail records across switch generations.">
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#142137;--panel2:#192943;--line:#34485e;--ink:#ecf4fc;--muted:#a9bbcf;--teal:#6ee8cc;--red:#ff8b8b;--amber:#f2c879}
+:root{color-scheme:dark;--bg:#081326;--panel:#101f38;--panel2:#152846;--line:#28466c;--ink:#edf4ff;--text:#edf4ff;--blue:#55aaff;--cyan:#42e2c0;--teal:#42e2c0;--green:#35d9a5;--red:#ff6475;--amber:#ffbd59;--muted:#9eb3cf}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,sans-serif}main{max-width:1450px;margin:auto;padding:28px 24px 60px}
 a{color:var(--teal)}header{padding:16px 0 24px;border-bottom:1px solid var(--line)}.eyebrow,.label{color:var(--teal);font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
 h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:9px 0}.intro{max-width:900px;color:var(--muted);font-size:17px}
@@ -43,12 +43,50 @@ footer{margin-top:28px;color:var(--muted);font-size:12px}
 .references-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.reference-item{padding:12px;border:1px solid #29466d;border-radius:10px;background:#10243c}.reference-item b{display:block;color:#8de8c5;font-size:12px;margin-bottom:4px}.reference-item p{margin:0;color:#bdcde3;font-size:12px}.reference-item a{font-weight:700}
 @media(max-width:700px){.schema-panel,.assessment,.references{padding:14px}.contract-rules,.references-grid{grid-template-columns:1fr}}
 
+
+/* Shared Problem Atlas design system */
+body{background:radial-gradient(ellipse at 80% 0%,#122c50 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.58 Inter,ui-sans-serif,system-ui,Segoe UI,sans-serif}
+main{max-width:1480px;margin:auto;padding:22px 25px 60px}
+.topline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:#91c9ff;font-weight:750}
+.week{background:#075dc6;color:white;padding:5px 13px;border-radius:20px;font-size:12px;letter-spacing:.08em}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.12;margin:14px 0 8px;letter-spacing:-.035em;color:var(--text)}
+a{color:var(--cyan)}
+header{border-color:var(--line)}
+.source-line{background:rgba(16,31,56,.92);border-left-color:var(--cyan);color:var(--text)}
+.metrics .metric{background:var(--panel);border-color:var(--line);border-radius:12px;color:var(--muted)}
+.progress{background:#203957}
+.progress i{background:var(--cyan)}
+.diagram,.schema-panel,.assessment,.references,.detail,.list{border-color:var(--line)}
+.diagram,.schema-panel,.assessment,.references{background:linear-gradient(145deg,#142641,#0d1c30)}
+.schema-panel h2,.assessment h2,.references h2{color:var(--text)}
+.toolbar input,.toolbar select,.toolbar button{background:var(--panel);color:var(--text);border-color:var(--line)}
+.item{background:var(--panel);border-color:var(--line);color:var(--text)}
+.item.active,.item:hover{background:#142b49;border-color:var(--cyan)}
+.status.handled{color:var(--green)}
+.status.needs{color:var(--amber)}
+.atlas-account{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.035)}
+.atlas-account .account-status{flex:1 1 220px;min-width:0;font-size:13px;color:var(--muted)}
+.atlas-account .account-actions{display:flex;flex-wrap:wrap;gap:8px}
+.atlas-account button{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:rgba(255,255,255,.07);color:var(--text);font:inherit;font-size:12px;cursor:pointer}
+.atlas-account button.primary{background:#245c88;border-color:#4c91c7;color:#fff;font-weight:700}
+.atlas-account button[hidden]{display:none}
+@media(max-width:600px){.atlas-account .account-actions{width:100%}.atlas-account button{flex:1}}
+
 </style></head><body><main>
-<header><div class="eyebrow">Weekly Data Engineering · Python Handler</div><h1>Week 11 — The Switchboard</h1>
+<header><div class="topline"><span class="week">WEEK 11</span><span>DATA ENGINEERING</span><span>·</span><span>THE SWITCHBOARD</span></div><h1>Problem Atlas</h1>
 <p class="intro">A phone company has two generations of switches, each exporting call-detail records in its own dialect. Billing needs one clean row per customer-originated call. The engineering challenge is to recover the call's identity, parties, UTC pickup time, talk duration and outcome without losing calls or emitting duplicates.</p>
 <div class="source-line"><strong>DATA SOURCE</strong><span>JSONL call-detail records (CDRs) emitted by legacy circuit switches and newer SIP / session-border-controller systems · 1,000,000 source lines</span></div>
 <div class="metrics"><div class="metric"><b>24</b> source conditions</div><div class="metric"><b>1,000,000</b> JSON lines</div><div class="metric"><b>6</b> output fields</div><div class="metric"><b>512 MB</b> memory budget · <b>10 min</b> runtime cap</div></div>
 <div class="progress"><i id="fill"></i></div><div id="count" class="note"></div></header>
+<section class="atlas-account" aria-label="Account and cloud progress">
+  <div class="account-status" id="atlas-auth-status" aria-live="polite">Progress is saved in this browser. Sign in with GitHub to sync across devices.</div>
+  <div class="account-actions">
+    <button class="primary" id="atlas-login" type="button">Sign in with GitHub</button>
+    <button id="atlas-import" type="button" hidden>Import this browser's progress</button>
+    <button id="atlas-logout" type="button" hidden>Sign out</button>
+  </div>
+</section>
+
 <section class="diagram"><h2>Challenge flow · from heterogeneous switch CDRs to one billing row per call</h2>
 <svg viewBox="0 0 1100 205" role="img" aria-label="Two generations of telecom switches produce inconsistent JSON call records. A parser and normalizer classify records, normalize phone numbers and UTC times, merge duplicate and multipart call IDs, then emit a six-field billing row.">
 <rect class="box" x="10" y="20" width="190" height="65" rx="10"/><text x="105" y="45" text-anchor="middle">Older circuit switch</text><text class="sub" x="105" y="65" text-anchor="middle">compact time · dial strings</text>
@@ -130,7 +168,7 @@ function render(){
  if(!shown.length){$("detail").innerHTML='<div class="empty">No matching conditions. Try another search or clear the filters.</div>';return}
  const c=conditions.find(x=>x.id===selected);
  $("detail").innerHTML='<div class="ribbon">CONDITION '+String(c.id).padStart(2,"0")+' / 24 · '+esc(c.topic)+' · <span class="status '+(c.status==="Handled"?"handled":"needs")+'">'+esc(c.status)+'</span></div><h2>'+esc(c.title)+'</h2><p class="lede">Official submission assessment: <strong>'+esc(c.status)+'</strong>. Trace the source shape, failure mode, correct behavior and validation.</p>'+
- '<section class="section"><h3>1 · Business Context · Root Cause</h3><div class="context"><strong>BUSINESS CONTEXT</strong><p>'+esc(c.ctx)+'</p></div><div class="context"><strong>TECHNICAL ROOT CAUSE</strong><p>'+esc(c.root)+'</p></div></section>'+
+ '<section class="section"><h3>1 · Business Context &amp; Root Cause</h3><div class="context"><strong>BUSINESS CONTEXT</strong><p>'+esc(c.ctx)+'</p></div><div class="context"><strong>TECHNICAL ROOT CAUSE</strong><p>'+esc(c.root)+'</p></div></section>'+
  '<section class="section"><h3>2 · Condition-specific Source Input</h3><div class="source"><strong>'+esc(c.src)+'</strong>'+code(c.input)+'</div><p class="note">The record above is a documented Week_11_DOC sample when explicitly identified as such; otherwise it is a clearly labeled illustrative teaching input. It is not a claim about the hidden dataset.</p></section>'+
  '<section class="section"><h3>3 · Naive Python Execution</h3><div class="compare bad"><div class="tag">WHY A SIMPLE IMPLEMENTATION FAILS</div><p>'+esc(c.naive)+'</p><p><b>Likely failure:</b> '+esc(c.failure)+'</p></div></section>'+
  '<section class="section"><h3>4 · Correct Python Execution</h3><div class="compare good"><div class="tag">CONTRACT-CORRECT BEHAVIOR</div><p>'+esc(c.rule)+'</p>'+code(c.code)+'</div></section>'+
@@ -144,4 +182,212 @@ $("search").addEventListener("input",render);$("cat").addEventListener("change",
 $("clear").addEventListener("click",()=>{$("search").value="";$("cat").value="";render()});
 $("reset").addEventListener("click",()=>{if(confirm("Clear all Week 11 learning checkmarks?")){completed.clear();try{localStorage.removeItem(storeKey)}catch(e){}render()}});
 render();
-</script></body></html>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function () {
+  const ATLAS_SUPABASE_URL = 'https://qctpkjuyporvahwalisc.supabase.co';
+  const ATLAS_SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_BW3_Zel31w-XXtu9kZR0Bg_dgdM1I1Z';
+  const ATLAS_WEEK_SLUG = 'week-11-the-switchboard';
+  let atlasSupabaseClient = null;
+  let atlasCurrentUser = null;
+  let atlasCloudIsEmpty = false;
+  let atlasResetApproved = false;
+
+  const atlasStatus = document.getElementById('atlas-auth-status');
+  const atlasLogin = document.getElementById('atlas-login');
+  const atlasLogout = document.getElementById('atlas-logout');
+  const atlasImport = document.getElementById('atlas-import');
+
+  function atlasProgressSet() {
+    if (typeof done !== 'undefined' && done instanceof Set) return done;
+    if (typeof completed !== 'undefined' && completed instanceof Set) return completed;
+    return null;
+  }
+  function atlasLocalKey() {
+    if (typeof store !== 'undefined' && typeof store === 'string') return store;
+    if (typeof storeKey !== 'undefined' && typeof storeKey === 'string') return storeKey;
+    return null;
+  }
+  function atlasSetStatus(message) {
+    if (atlasStatus) atlasStatus.textContent = message;
+  }
+  function atlasRefreshButtons() {
+    const hasUser = !!atlasCurrentUser;
+    if (atlasLogin) atlasLogin.hidden = hasUser;
+    if (atlasLogout) atlasLogout.hidden = !hasUser;
+    if (atlasImport) atlasImport.hidden = !(hasUser && atlasCloudIsEmpty && atlasProgressSet() && atlasProgressSet().size > 0);
+  }
+  function atlasSaveLocal() {
+    const set = atlasProgressSet();
+    const key = atlasLocalKey();
+    if (!set || !key) return;
+    try { localStorage.setItem(key, JSON.stringify([...set])); } catch (e) {}
+  }
+  function atlasRender() {
+    if (typeof render === 'function') render();
+  }
+  async function atlasLoadCloudProgress(user) {
+    const { data, error } = await atlasSupabaseClient
+      .from('atlas_progress')
+      .select('scenario_id')
+      .eq('user_id', user.id)
+      .eq('week_slug', ATLAS_WEEK_SLUG);
+    if (error) {
+      atlasSetStatus('Could not load cloud progress: ' + error.message + '. Your browser progress is still available.');
+      return;
+    }
+    const set = atlasProgressSet();
+    if (!set) {
+      atlasSetStatus('Signed in, but this Atlas page could not connect to its progress state.');
+      return;
+    }
+    if (data && data.length) {
+      set.clear();
+      data.forEach(row => set.add(Number(row.scenario_id)));
+      atlasSaveLocal();
+      atlasCloudIsEmpty = false;
+      atlasRender();
+      atlasSetStatus('Signed in with GitHub. This week is synced with your cloud progress.');
+    } else {
+      atlasCloudIsEmpty = true;
+      atlasSetStatus(set.size
+        ? 'Signed in. No cloud progress exists for this week yet. Your browser progress is unchanged; import it if you want to copy it to the cloud.'
+        : 'Signed in with GitHub. No progress has been recorded for this week yet.');
+    }
+    atlasRefreshButtons();
+  }
+  async function atlasSyncScenario(scenarioId, understood) {
+    if (!atlasSupabaseClient || !atlasCurrentUser || !Number.isFinite(Number(scenarioId))) return;
+    let result;
+    if (understood) {
+      result = await atlasSupabaseClient.from('atlas_progress').upsert({
+        user_id: atlasCurrentUser.id,
+        week_slug: ATLAS_WEEK_SLUG,
+        scenario_id: Number(scenarioId),
+        understood: true,
+        updated_at: new Date().toISOString()
+      }, { onConflict: 'user_id,week_slug,scenario_id' });
+    } else {
+      result = await atlasSupabaseClient.from('atlas_progress')
+        .delete()
+        .eq('user_id', atlasCurrentUser.id)
+        .eq('week_slug', ATLAS_WEEK_SLUG)
+        .eq('scenario_id', Number(scenarioId));
+    }
+    if (result.error) {
+      atlasSetStatus('Cloud sync failed: ' + result.error.message + '. Your browser progress is still saved.');
+    } else {
+      atlasCloudIsEmpty = false;
+      atlasSetStatus('Signed in with GitHub. Your progress is synced.');
+      atlasRefreshButtons();
+    }
+  }
+  async function atlasImportLocalProgress() {
+    const set = atlasProgressSet();
+    if (!atlasSupabaseClient || !atlasCurrentUser || !set || !set.size) return;
+    const rows = [...set].map(id => ({
+      user_id: atlasCurrentUser.id,
+      week_slug: ATLAS_WEEK_SLUG,
+      scenario_id: Number(id),
+      understood: true
+    }));
+    const { error } = await atlasSupabaseClient.from('atlas_progress').upsert(rows, {
+      onConflict: 'user_id,week_slug,scenario_id'
+    });
+    if (error) {
+      atlasSetStatus('Import failed: ' + error.message);
+      return;
+    }
+    atlasCloudIsEmpty = false;
+    atlasSetStatus('Imported ' + rows.length + ' understood conditions from this browser to your cloud account.');
+    atlasRefreshButtons();
+  }
+
+  if (window.supabase && typeof window.supabase.createClient === 'function') {
+    try {
+      atlasSupabaseClient = window.supabase.createClient(ATLAS_SUPABASE_URL, ATLAS_SUPABASE_PUBLISHABLE_KEY);
+    } catch (error) {
+      atlasSetStatus('Supabase could not start: ' + error.message + '. Progress remains available in this browser.');
+    }
+  } else {
+    atlasSetStatus('Supabase library did not load. Learning conditions remain available; cloud sign-in is temporarily unavailable.');
+  }
+
+  if (atlasLogin) atlasLogin.addEventListener('click', async function () {
+    if (!atlasSupabaseClient) {
+      atlasSetStatus('Cloud sign-in is unavailable because the Supabase library did not load. Your progress remains saved in this browser.');
+      return;
+    }
+    const { error } = await atlasSupabaseClient.auth.signInWithOAuth({
+      provider: 'github',
+      options: { redirectTo: window.location.href.split('#')[0] }
+    });
+    if (error) atlasSetStatus('GitHub sign-in failed: ' + error.message);
+  });
+  if (atlasLogout) atlasLogout.addEventListener('click', async function () {
+    if (!atlasSupabaseClient) return;
+    const { error } = await atlasSupabaseClient.auth.signOut();
+    if (error) atlasSetStatus('Sign out failed: ' + error.message);
+  });
+  if (atlasImport) atlasImport.addEventListener('click', atlasImportLocalProgress);
+
+  // The existing Atlas checkbox handler runs first and updates its original Set.
+  document.addEventListener('change', function (event) {
+    if (event.target && event.target.id === 'done' && atlasCurrentUser) {
+      Promise.resolve().then(function () {
+        const scenarioId = typeof selected !== 'undefined' ? selected : null;
+        if (scenarioId !== null) atlasSyncScenario(scenarioId, !!event.target.checked);
+      });
+    }
+  });
+
+  // Mirror an accepted reset to the cloud; a cancelled confirmation never deletes cloud data.
+  const atlasNativeConfirm = window.confirm.bind(window);
+  window.confirm = function (message) {
+    const accepted = atlasNativeConfirm(message);
+    if (/clear all.*(checkmarks|learning)/i.test(String(message))) atlasResetApproved = accepted;
+    return accepted;
+  };
+  document.addEventListener('click', function (event) {
+    if (event.target && event.target.closest && event.target.closest('#reset')) {
+      Promise.resolve().then(async function () {
+        if (!atlasResetApproved) return;
+        atlasResetApproved = false;
+        if (!atlasSupabaseClient || !atlasCurrentUser) return;
+        const { error } = await atlasSupabaseClient.from('atlas_progress')
+          .delete()
+          .eq('user_id', atlasCurrentUser.id)
+          .eq('week_slug', ATLAS_WEEK_SLUG);
+        if (error) atlasSetStatus('Browser progress was reset, but cloud reset failed: ' + error.message);
+        else {
+          atlasCloudIsEmpty = true;
+          atlasSetStatus('This week’s progress has been reset in this browser and cloud account.');
+          atlasRefreshButtons();
+        }
+      });
+    }
+  });
+
+  if (atlasSupabaseClient) {
+    atlasSupabaseClient.auth.onAuthStateChange(function (_event, session) {
+      atlasCurrentUser = session && session.user ? session.user : null;
+      atlasCloudIsEmpty = false;
+      atlasRefreshButtons();
+      if (atlasCurrentUser) atlasLoadCloudProgress(atlasCurrentUser);
+      else atlasSetStatus('Signed out. Progress is saved in this browser only.');
+    });
+    atlasSupabaseClient.auth.getSession().then(function ({ data, error }) {
+      if (error) {
+        atlasSetStatus('Could not check sign-in status: ' + error.message);
+        return;
+      }
+      atlasCurrentUser = data.session && data.session.user ? data.session.user : null;
+      atlasRefreshButtons();
+      if (atlasCurrentUser) atlasLoadCloudProgress(atlasCurrentUser);
+      else atlasSetStatus('Progress is saved in this browser. Sign in with GitHub to sync across devices.');
+    });
+  }
+})();
+</script>
+</body></html>
