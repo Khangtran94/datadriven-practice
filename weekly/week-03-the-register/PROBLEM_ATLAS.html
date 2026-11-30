@@ -125,6 +125,15 @@ header,main{max-width:1480px;margin:auto;padding:22px 25px}.topline{display:flex
 </section>
 
 <main><div class="filters"><input id="search" placeholder="Search conditions, columns or solutions…" aria-label="Search conditions"><select id="cat"><option value="">All conditions</option></select><button id="clear">Clear filters</button><button id="reset">Reset progress</button></div><div class="layout"><nav class="list" id="list" aria-label="Condition list"></nav><article class="detail" id="detail" aria-live="polite"></article></div></main>
+<section class="section references" aria-label="References and provenance">
+<h3 class="section-title"><span class="dot"></span>References &amp; provenance</h3>
+<p class="note">The official weekly challenge document defines the source contract, documented sample records and expected target output. The README provides supporting challenge context; neither illustrative condition fixtures nor reference implementations override the official document.</p>
+<div class="steps" style="display:flex;gap:16px;flex-wrap:wrap">
+<a href="./Week_3_DOC.md">Week 3 documentation (Week_3_DOC.md)</a>
+<a href="./README.md">Week 3 README</a>
+</div>
+<p class="note">Each condition identifies whether its example is a DOCUMENTED SAMPLE, ILLUSTRATIVE EXAMPLE or CONTRACT RULE. Proposed validation examples are not hidden-evaluator results.</p>
+</section>
 <footer>Execution panels show deterministic illustrative outcomes for the stated examples; they are teaching demonstrations, not a live connection to the hidden challenge dataset. Confirm SQL dialect, timezone and source contracts before production use. · <a href="../ATLAS_CONTENT_STANDARD.md">Atlas content standard</a></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -172,11 +181,12 @@ const x=cases.find(x=>x.id===selected),schema=table(['Column','Meaning'],x.sourc
 const checks=validationTable(x);
 $('detail').innerHTML='<div class="condition-ribbon '+(conditionHandling[x.id-1] === "HANDLED" ? "handled" : "needs")+'">WEEK 03 · CONDITION '+String(x.id).padStart(2,"0")+' / '+cases.length+' · '+(conditionHandling[x.id-1] || "UNASSESSED")+'</div>' +
 '<div class="hero"><div><div class="counter">README condition '+x.id+' of 30</div><h2>'+esc(x.title)+'</h2><p class="lede">Read the business rule, inspect the source fields, compare execution outcomes, then validate the edge cases.</p>'+atlasIllustration()+'</div><div class="eyebrow">THE REGISTER</div></div>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>1 · Business context · root cause</h3><div class="context">'+esc(x.root)+'</div><p class="note">Source: README.md · exact condition explanation</p></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>2 · Illustrative source input</h3><div class="source"><p class="source-note">'+esc(x.sourceNote)+'</p><div class="output-label">COLUMN DICTIONARY</div>'+schema+'<div class="output-label">SOURCE RECORDS</div>'+source+(x.sourceNoteExtra?'<p class="note">'+esc(x.sourceNoteExtra)+'</p>':'')+'<p class="note">Illustrative example only; not a hidden-dataset record.</p></div></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>3–4 · Failure vs expected result</h3><div class="compare"><div class="compare-card bad"><div class="compare-head">✕ NAIVE EXECUTION</div><div class="formula">'+esc(x.naiveDemo)+'</div><div class="output-label">RESULT IF APPLIED</div><div class="output">'+esc(x.naiveOutput)+'</div><div class="impact">'+esc(x.naive)+'</div></div><div class="compare-card good"><div class="compare-head">✓ CORRECT EXECUTION</div><div class="formula">'+esc(x.correctDemo)+'</div><div class="output-label">EXPECTED OUTPUT</div><div class="output">'+esc(x.correctOutput)+'</div><div class="impact">'+esc(x.expected)+'</div></div></div></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>5 · Step-by-step solution strategy</h3><div class="steps">'+stepList(x.strategy)+'</div></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>6 · Distinct validation edge case</h3><div class="validation">'+checks+'</div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>1 · Business Context & Root Cause</h3><div class="context">'+esc(x.root)+'</div><p class="note">Source: README.md · exact condition explanation</p></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>2 · Condition-specific Source Input</h3><div class="source"><p class="source-note">'+esc(x.sourceNote)+'</p><div class="output-label">COLUMN DICTIONARY</div>'+schema+'<div class="output-label">SOURCE RECORDS</div>'+source+(x.sourceNoteExtra?'<p class="note">'+esc(x.sourceNoteExtra)+'</p>':'')+'<p class="note">Illustrative example only; not a hidden-dataset record.</p></div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>3 · Naive Python Execution</h3><div class="compare"><div class="compare-card bad"><div class="compare-head">✕ NAIVE EXECUTION</div><div class="formula">'+esc(x.naiveDemo)+'</div><div class="output-label">RESULT IF APPLIED</div><div class="output">'+esc(x.naiveOutput)+'</div><div class="impact">'+esc(x.naive)+'</div></div></div></div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>4 · Correct Python Execution</h3><div class="compare"><div class="compare-card good"><div class="compare-head">✓ CORRECT EXECUTION</div><div class="formula">'+esc(x.correctDemo)+'</div><div class="output-label">EXPECTED OUTPUT</div><div class="output">'+esc(x.correctOutput)+'</div><div class="impact">'+esc(x.expected)+'</div></div></div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>5 · Step-by-Step Python Solution</h3><div class="steps">'+stepList(x.strategy)+'</div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>6 · Validation Edge Cases</h3><div class="validation">'+checks+'</div></section>'+
 '<label class="check"><input id="done" type="checkbox" '+(done.has(x.id)?'checked':'')+'><span>I understand this scenario</span></label>';
 $('done').onchange=e=>{e.target.checked?done.add(x.id):done.delete(x.id);try{localStorage.setItem(store,JSON.stringify([...done]))}catch(e){}render()}}
 $('search').oninput=render;$('cat').onchange=render;$('clear').onclick=()=>{$('search').value='';$('cat').value='';render()};$('reset').onclick=()=>{if(confirm('Clear all review checkmarks?')){done.clear();try{localStorage.removeItem(store)}catch(e){}render()}};render();
