@@ -126,7 +126,7 @@ Before publishing a weekly Atlas:
 
 ## 8. Shared visual design system
 
-All weekly pages must look like one product. Use the Week 08–10 visual language as the baseline; Week 11 and any future week must use the same design tokens and component conventions.
+All weekly pages must look like one product. **Week 10 is the canonical condition-detail design reference.** Weeks 01–09 and 11 must use the same component hierarchy, visual treatment, spacing, typography, status pill, execution panels, numbered solution steps and validation-table framing. Technology- and domain-specific content may differ, but the shared presentation must not drift. Future weeks must follow this reference from their first implementation.
 
 ### Design tokens
 
@@ -157,7 +157,10 @@ Keep the same visual treatment for:
 - Source-to-target challenge-flow diagram.
 - Documented sample-data panel and its three subsections.
 - Condition list, search/filter toolbar, progress indicator and condition detail.
-- Naive/correct execution panels, code blocks, an explicit expected-output panel for every condition, and validation tables.
+- Six consistently styled condition sections with the same dot-led section headings and spacing.
+- Separate business-context and technical-root-cause cards when both concepts are available in the source material; never invent a missing explanation merely to fill a card.
+- Consistent source-input panels, naive/correct execution cards, code blocks, expected-output treatment, numbered step cards and validation tables. Every condition must show its expected behavior grounded in its documented input and contract.
+- The Week 10 rounded `.condition-ribbon` pattern, including its handled/needs variants when an official assessment exists. Do not substitute plain text ribbons or sidebar assessment chips.
 - One shared rounded condition-status pill in the detail view, when an official measured assessment exists; personal learning completion remains a separate control in the condition list.
 - The simple References & provenance section: a heading followed by one paragraph with inline links (not a card grid or multi-panel layout).
 - Account/progress controls.
