@@ -163,6 +163,7 @@ Keep the same visual treatment for:
 - The Week 10 rounded `.condition-ribbon` pattern, including its handled/needs variants when an official assessment exists. Do not substitute plain text ribbons or sidebar assessment chips.
 - One shared rounded condition-status pill in the detail view, when an official measured assessment exists; personal learning completion remains a separate control in the condition list.
 - The simple References & provenance section: a heading followed by one paragraph with inline links (not a card grid or multi-panel layout).
+- The References & provenance divider spans the full viewport width. Keep the heading and single paragraph aligned to the normal content container; implement the divider independently of that container so it reaches both viewport edges.
 - Account/progress controls.
 
 Preserve distinctive diagrams and content that belong to a specific business domain. Standardization applies to their framing, typography, spacing and responsive behavior—not to the diagram's subject matter.
