@@ -6,7 +6,13 @@ You're a data engineer at a hospital. Every lab result reaches it as an HL7 mess
 Results come from the hospital's lab and an outside reference lab, over separate links. The lab keeps its own patient index, days behind registration. A result goes out when entered and again each time it is verified or changed. The engine logs its acknowledgements, notes and test runs in the same file. A sender that hears no acknowledgement sends again. Some lines end before their message does.
 ## 1) Raw input
 
-The source is a JSON-lines log of HL7 v2.5.1 `ORU^R01` lab-result messages. Each message contains a result in HL7 segments; the log also includes multiple sender connections, acknowledgements and other non-result activity. Messages can be repeated or corrected, and some may be truncated. Documented wrapper fields include `received_at`, `connection`, and `message`.
+The source is a JSON-lines log of HL7 v2.5.1 `ORU^R01` lab-result messages. Each message contains a result in HL7 segments; the log also includes multiple sender connections, acknowledgements and other non-result activity. Messages can be repeated or corrected, and some may be truncated. Documented wrapper fields include `received_at`, `connection`, and `message`.The integration team documented these wrapper fields:
+
+| Field | Type | Description |
+|---|---|---|
+| `received_at` | string | ISO 8601 UTC time at which the engine logged the message |
+| `connection` | string | `lis-results` or `reflab-results` |
+| `message` | string | HL7 v2.5.1 ORU^R01 message; segments are separated by `\r` |
 
 **Sample size:** 10 input messages out of 1,000,000 log lines. The full stream has 1,000,000 lines.
 
@@ -27,17 +33,17 @@ Sample input messages: 10 rows (of 1,000,000 log lines). Optional wrapper fields
 
 ## 2) Target table
 
-Produce one normalized row per accession and test with exactly:
+The quality-team target is a normalized table with exactly these columns:
 
-| Column | Requirement |
-|---|---|
-| `accession` | Uppercase, trimmed accession key |
-| `test` | Canonical supported test name or null |
-| `patient_id` | Hospital MR number or null |
-| `value` | Reported value as a two-decimal string or null |
-| `unit` | Normalized UCUM unit or null |
-| `observed_at` | Specimen collection timestamp in UTC or null |
-| `status` | `final`, `preliminary`, `corrected`, or null |
+| Column | Type | Requirements |
+|---|---|---|
+| `accession` | text, KEY, not null | First component of OBR-3, uppercase and trimmed |
+| `test` | enum, KEY, not null | `glucose`, `sodium`, `potassium`, `creatinine`, `hemoglobin`, or `wbc`; other codes become `NULL` |
+| `patient_id` | text, nullable | HOSP MR number, 8 digits; unusable values become `NULL` |
+| `value` | numeric, nullable | Lab value as a string with exactly 2 decimals; unusable values become `NULL` |
+| `unit` | text, nullable | UCUM or normalized bench unit; unusable values become `NULL` |
+| `observed_at` | timestamp, nullable | UTC collection time from OBR-7, seconds precision; unusable values become `NULL` |
+| `status` | enum, nullable | `final`, `preliminary`, or `corrected`; unusable values become `NULL` |
 
 Sample expected target rows: 10 results.
 
@@ -56,11 +62,20 @@ Sample expected target rows: 10 results.
 
 ## 3) Notes from the quality team
 
-- For the same result, corrected outranks final; final outranks an erroneous (`W`) result; erroneous outranks preliminary.
-- A timestamp without an offset is the sender's local time.
-- The hospital uses US Eastern time; the reference lab uses US Central time.
-- Ignore `received_at`, `connection`, and other engine metadata.
-- Two layers write the log in turn, escaping the message content.
+- Every line is a real result.
+- Accession is the first component of OBR-3, uppercase and trimmed; each accession and test is one key.
+- Production-only records have MSH-11 equal to `P`.
+- Map OBX-3 LOINC and local codes to `glucose`, `sodium`, `potassium`, `creatinine`, `hemoglobin`, or `wbc`; any other code is null.
+- Map patient MRNs to PID-3 or PID-2. A merge retains the PID number and retires the MRG number.
+- Normalize reported values to exactly two decimal places. Below or above the reportable range, posted-in-error (`OBX-11 = W`), and unusable values are null.
+- Normalize units: `mg/dL`, `mmol/L`, `g/dL`, and `10*3/uL`; bench names `K/uL` and `mEq/L` become `10*3/uL` and `mmol/L`, respectively.
+- Convert OBR-7 collection timestamps to ISO 8601 UTC at seconds precision. The hospital is US Eastern; the reference lab is US Central.
+- Map OBX-11, otherwise OBR-25: `F` to `final`, `P` to `preliminary`, and `C` to `corrected`. `U` makes the last value sent final. Other statuses and unusable values are null.
+- For one result, corrected beats final beats W beats preliminary.
+- Explicit JSON `null` values remain null; absent source values are also null in the target.
+- The engine's `received_at`, `connection`, and extra fields are bookkeeping. Two escaping layers may exist in the log.
+- A sender that hears no acknowledgement retransmits. A line may end before its HL7 message is complete.
+- `process(raw)` and `finalize()` must never emit both copies of the same `(accession, test)` key. Hold later-changing keys until finalized, while final rows may be emitted immediately.
 
 ## 4) Expected sample output
 
