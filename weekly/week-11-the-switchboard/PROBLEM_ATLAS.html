@@ -90,6 +90,37 @@ header{border-color:var(--line)}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.list{position:static;max-height:300px;display:grid;grid-template-columns:1fr 1fr;gap:6px}.item{margin:0}.detail{padding:16px}.toolbar{display:flex;flex-wrap:wrap}}
 @media(max-width:520px){.list{grid-template-columns:1fr}.toolbar input,.toolbar select,.toolbar button{flex:1 1 100%;width:100%}}
 
+
+/* Week 10 master condition-detail design system — shared visual alignment */
+.condition-ribbon{position:sticky;top:10px;z-index:40;display:inline-flex;align-items:center;gap:9px;margin:0 0 14px;padding:8px 14px 8px 11px;border:1px solid rgba(91,164,255,.42);border-radius:999px;background:linear-gradient(135deg,rgba(15,76,145,.96),rgba(8,35,69,.97));color:#f1f7ff;font-size:11px;font-weight:850;letter-spacing:.065em;box-shadow:0 5px 18px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.09);backdrop-filter:blur(12px)}
+.condition-ribbon::before{content:"";width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#8fc7ff;box-shadow:0 0 0 3px rgba(143,199,255,.16),0 0 10px rgba(143,199,255,.35)}
+.condition-ribbon.handled{border-color:rgba(65,211,164,.48);background:linear-gradient(135deg,rgba(12,91,77,.97),rgba(8,43,43,.98));color:#e6fff6}
+.condition-ribbon.handled::before{background:#55e0b0;box-shadow:0 0 0 3px rgba(85,224,176,.16),0 0 10px rgba(85,224,176,.38)}
+.condition-ribbon.needs{border-color:rgba(245,183,85,.48);background:linear-gradient(135deg,rgba(112,72,20,.97),rgba(57,38,19,.98));color:#fff5e3}
+.condition-ribbon.needs::before{background:#ffc66d;box-shadow:0 0 0 3px rgba(255,198,109,.16),0 0 10px rgba(255,198,109,.38)}
+.section{margin-top:19px}.section-title{display:flex;align-items:center;gap:9px;margin:0 0 9px;color:#9fd2ff;text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:850}
+.section-title .dot{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.context{border-left:3px solid var(--cyan);padding:10px 13px;background:#102d3b;border-radius:0 10px 10px 0;color:#e3f6f5;margin-bottom:9px}
+.context.technical,.context.technical-context{border-left-color:var(--amber);background:#2b2930;color:#f3e8d7}
+.context p{margin:5px 0 0}.source{background:#08172b;border:1px solid #203a5b;border-radius:12px;padding:12px}
+.source-note{color:#c2d2e8;margin:0 0 9px;font-size:13px}.compare{display:grid;grid-template-columns:1fr;gap:12px}
+.compare-card{border-radius:13px;padding:13px;border:1px solid;min-width:0}
+.compare-card.bad{border-color:#a83c55;background:linear-gradient(145deg,#321c32,#171b30)}
+.compare-card.good{border-color:#1b9d7c;background:linear-gradient(145deg,#123b3a,#14253a)}
+.compare-head{font-size:13px;font-weight:850;letter-spacing:.04em;margin-bottom:8px}
+.bad .compare-head{color:#ff7886}.good .compare-head{color:#4de4b6}
+.output-label{font-size:10px;font-weight:850;letter-spacing:.1em;margin:10px 0 5px;color:#b9cbe3}
+.output{background:#071222;border:1px solid #233d5e;border-radius:9px;padding:10px;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;color:#e4efff;min-height:42px;white-space:pre-wrap;overflow-wrap:anywhere}
+.bad .output{color:#ff9aa5}.good .output{color:#75f0c5}
+.steps{display:grid;gap:8px}.step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;border:1px solid #29486d;background:#112541;border-radius:11px;padding:10px 12px}
+.step-num{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#1769bb;color:white;font-size:12px;font-weight:850}
+.step-text{font-size:12px;color:#d7e5f8}.validation{border:1px solid #286a61;background:#102c35;border-radius:12px;padding:11px;overflow-x:auto}
+.validation table{min-width:570px}.validation th{background:#153d43}.validation td:last-child{font-weight:700;color:#73edc2}
+.code{margin-top:8px;background:#071427;border:1px solid #29466d;border-radius:10px;padding:12px;overflow:auto;color:#dbe9ff;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre;max-width:100%}
+.hero{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+@media(max-width:850px){.hero{display:block}}
+@media(max-width:560px){.condition-ribbon{top:6px;padding:7px 11px;font-size:10px;letter-spacing:.04em;gap:8px}}
+
 </style><style id="atlas-reference-paragraph-style">
 section.references{margin:26px 0 14px!important;padding:16px 0!important;background:transparent!important;border:0!important;border-top:1px solid var(--line,#29466d)!important;border-radius:0!important;box-shadow:none!important}
 .references-title{display:block;margin:0 0 8px!important;font-size:14px!important;font-weight:850!important;color:var(--text,#ecf4fc)!important}
@@ -194,13 +225,14 @@ function render(){
  for(const c of shown){const b=document.createElement("button");b.className="item"+(c.id===selected?" active":"");b.innerHTML='<span class="num">'+String(c.id).padStart(2,"0")+'</span><span class="name">'+esc(c.title)+'</span><span class="tick">'+(completed.has(c.id)?"✓":"○")+'</span>';b.addEventListener("click",()=>{selected=c.id;render()});$("list").appendChild(b)}
  if(!shown.length){$("detail").innerHTML='<div class="empty">No matching conditions. Try another search or clear the filters.</div>';return}
  const c=conditions.find(x=>x.id===selected);
- $("detail").innerHTML='<div class="condition-ribbon '+(c.status==="Handled"?"handled":"needs")+'">CONDITION '+String(c.id).padStart(2,"0")+' / 24 · '+esc(c.topic)+' · '+esc(c.status)+'</div><h2>'+esc(c.title)+'</h2><p class="lede">The official assessment is separate from your personal learning checkmark. Trace the source shape, failure mode, correct behavior and validation.</p>'+
- '<section class="section"><h3>1 · Business Context &amp; Root Cause</h3><div class="context"><strong>BUSINESS CONTEXT</strong><p>'+esc(c.ctx)+'</p></div><div class="context"><strong>TECHNICAL ROOT CAUSE</strong><p>'+esc(c.root)+'</p></div></section>'+
- '<section class="section"><h3>2 · Condition-specific Source Input</h3><div class="source"><strong>'+esc(c.src)+'</strong>'+code(c.input)+'</div><p class="note">The record above is a documented Week_11_DOC sample when explicitly identified as such; otherwise it is a clearly labeled illustrative teaching input. It is not a claim about the hidden dataset.</p></section>'+
- '<section class="section"><h3>3 · Naive Python Execution</h3><div class="compare bad"><div class="tag">WHY A SIMPLE IMPLEMENTATION FAILS</div><p>'+esc(c.naive)+'</p><p><b>Likely failure:</b> '+esc(c.failure)+'</p></div></section>'+
- '<section class="section"><h3>4 · Correct Python Execution</h3><div class="compare good"><div class="tag">CONTRACT-CORRECT BEHAVIOR</div><p>'+esc(c.rule)+'</p>'+code(c.code)+'</div><div class="expected-output"><div class="tag">EXPECTED OUTPUT · ILLUSTRATIVE</div>'+code(c.result)+'</div></section>'+
- '<section class="section"><h3>5 · Step-by-Step Python Solution</h3><div class="steps"><ol>'+c.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></div></section>'+
- '<section class="section"><h3>6 · Validation Edge Cases</h3><div class="validation">'+table(c.tests)+'</div><p class="note">These are proposed acceptance tests derived from the documented contract. They have not been run against the hidden evaluator.</p></section>'+
+ $("detail").innerHTML='<div class="condition-ribbon '+(c.status==="Handled"?"handled":"needs")+'">WEEK 11 · CONDITION '+String(c.id).padStart(2,"0")+' / '+conditions.length+' · '+esc(c.status)+'</div>'+
+ '<div class="hero"><div><div class="counter">CONDITION '+String(c.id).padStart(2,"0")+' OF '+conditions.length+' · '+esc(c.topic)+'</div><h2>'+esc(c.title)+'</h2><p class="lede">Trace the documented source shape through the failure mode, corrected Python behavior and focused validation. Official assessment is separate from your personal learning checkmark.</p></div><div class="eyebrow">THE SWITCHBOARD</div></div>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>1 · Business Context &amp; Root Cause</h3><div class="context"><strong>BUSINESS CONTEXT</strong><p>'+esc(c.ctx)+'</p></div><div class="context technical"><strong>TECHNICAL ROOT CAUSE</strong><p>'+esc(c.root)+'</p></div></section>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>2 · Condition-specific Source Input</h3><div class="source"><p class="source-note"><strong>'+esc(c.src)+'</strong></p>'+code(c.input)+'<p class="note">The record above is a documented Week_11_DOC sample when explicitly identified as such; otherwise it is a clearly labeled illustrative teaching input. It is not a claim about the hidden dataset.</p></div></section>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>3 · Naive Python Execution</h3><div class="compare-card bad"><div class="compare-head">✕ WHY A SIMPLE IMPLEMENTATION FAILS</div><div class="formula">'+esc(c.naive)+'</div><div class="output-label">LIKELY FAILURE</div><div class="output">'+esc(c.failure)+'</div></div></section>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>4 · Correct Python Execution</h3><div class="compare-card good"><div class="compare-head">✓ CONTRACT-CORRECT BEHAVIOR</div><div class="formula">'+esc(c.rule)+'</div>'+code(c.code)+'<div class="output-label">EXPECTED OUTPUT · ILLUSTRATIVE</div><div class="output">'+esc(c.result)+'</div></div></section>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>5 · Step-by-Step Python Solution</h3><div class="steps">'+c.steps.map((s,i)=>'<div class="step"><span class="step-num">'+(i+1)+'</span><div class="step-text">'+esc(s)+'</div></div>').join('')+'</div></section>'+
+ '<section class="section"><h3 class="section-title"><span class="dot"></span>6 · Validation Edge Cases</h3><div class="validation">'+table(c.tests)+'</div><p class="note">These are proposed acceptance tests derived from the documented contract. They have not been run against the hidden evaluator.</p></section>'+
  '<label class="checkrow"><input id="done" type="checkbox" '+(completed.has(c.id)?"checked":"")+'><span>I understand this scenario</span></label>';
  $("done").addEventListener("change",e=>{e.target.checked?completed.add(c.id):completed.delete(c.id);try{localStorage.setItem(storeKey,JSON.stringify([...completed]))}catch(err){}render()});
 }
