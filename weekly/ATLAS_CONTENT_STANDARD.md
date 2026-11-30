@@ -107,13 +107,18 @@ Before publishing a weekly Atlas:
 - [ ] Every expected target row and column is present.
 - [ ] Row counts match the documentation.
 - [ ] Duplicate, null, absent, literal-text NULL, whitespace and timestamp details are preserved.
-- [ ] Condition examples are labeled documented or illustrative.
-- [ ] Six learning sections are present and use consistent names.
-- [ ] The correct technology-specific template is used (Python or SQL + DAG).
+- [ ] Every condition has specific business context, a concrete source input, a condition-specific failure mode, corrected logic, an explicit expected result, step-by-step reasoning and meaningful validation cases.
+- [ ] Every condition's source/example provenance is labeled DOCUMENTED SAMPLE, ILLUSTRATIVE EXAMPLE or CONTRACT RULE; no illustrative fixture is presented as hidden-dataset data.
+- [ ] Every condition has a visible EXPECTED OUTPUT / EXPECTED BEHAVIOR block that shows the result for the same input used in the lesson.
+- [ ] Any measured condition assessment is supported by a named source and is visually separate from the learner's personal completion progress.
+- [ ] Six learning sections are present, remain separate, and use the standard labels and order.
 - [ ] Naive and correct execution are separate sections, not combined.
-- [ ] The six learning stages use the standard labels and order.
+- [ ] The correct technology-specific template is used (Python or SQL + DAG).
+- [ ] Every condition detail uses the shared rounded condition-status pill; no week-specific plain-text ribbon or substitute status styling is introduced.
+- [ ] The sidebar shows personal learning completion only; it does not duplicate measured submission labels such as Handled / Needs work.
 - [ ] The page uses the shared visual tokens and responsive component patterns.
-- [ ] A References & provenance section links to the authoritative weekly documentation and README.
+- [ ] A References & provenance heading is followed by exactly one simple paragraph with inline links—no cards, grid, second note, or separate link list.
+- [ ] The references paragraph links to the correct learning overview, that week's README, exact official documentation filename, community challenge brief, and this content standard.
 - [ ] Search, filters, local progress, GitHub sign-in and cloud progress sync are available.
 - [ ] Links, progress controls, filters and account sync still work.
 - [ ] HTML is valid, responsive and contains exactly one documented-sample panel.
@@ -152,8 +157,10 @@ Keep the same visual treatment for:
 - Source-to-target challenge-flow diagram.
 - Documented sample-data panel and its three subsections.
 - Condition list, search/filter toolbar, progress indicator and condition detail.
-- Naive/correct execution panels, code blocks, expected-output panels and validation tables.
-- References & provenance panel and account/progress controls.
+- Naive/correct execution panels, code blocks, an explicit expected-output panel for every condition, and validation tables.
+- One shared rounded condition-status pill in the detail view, when an official measured assessment exists; personal learning completion remains a separate control in the condition list.
+- The simple References & provenance section: a heading followed by one paragraph with inline links (not a card grid or multi-panel layout).
+- Account/progress controls.
 
 Preserve distinctive diagrams and content that belong to a specific business domain. Standardization applies to their framing, typography, spacing and responsive behavior—not to the diagram's subject matter.
 
@@ -187,12 +194,74 @@ The current repository's technology assignment is:
 
 Use this mapping when choosing the learning template. If a future challenge changes its implementation stack, update this inventory and document the reason before changing that week's template.
 
-## 11. References and provenance panel
+## 11. References and provenance — single-paragraph format
 
-Every week must end its learning content with a clearly labelled **References & provenance** section before the footer. It must link to that week's authoritative `Week_X_DOC.md` and `README.md` files using their exact filenames.
+Every week must end its learning content with a **References & provenance** heading followed by exactly **one paragraph** before the footer. The paragraph is the entire references component.
 
-The panel must explain that:
-- The official brief and weekly document are authoritative for the business problem, source schema, sample records and expected output.
-- README files and implementation/reference code provide supporting context, but do not override the official brief.
-- Condition examples must be labelled **DOCUMENTED SAMPLE**, **ILLUSTRATIVE EXAMPLE** or **CONTRACT RULE** according to Section 4.
-- Proposed validation examples must not be presented as results from a hidden evaluator unless that evaluator was actually run and the result is documented.
+**Required paragraph content and link order:**
+
+`Learning guide: [Challenge Overview](<week-specific overview path>). Source of truth: [Week N README](<README path>) and [Week N documentation](<exact documentation path>). Illustrative examples are teaching cases, not hidden-dataset records. Proposed validation cases are not claims of hidden-grader execution. [Challenge brief](<official community brief URL>). · [Atlas content standard](<relative path to this file>)`
+
+Adapt the wording only when a statement is not applicable, and never remove the provenance distinction. Every link must point to an existing file or official URL. Use the exact filename and capitalization present in the repository.
+
+Rules:
+
+- Use the week-specific challenge overview that actually exists. The usual filename is `GPT_Challenge_Overview.md`; Week 08 uses `Grok_Challenge_Overview.md`. Do not assume a filename—verify the path before publishing.
+- Link to the exact `README.md` and `Week_N_DOC.md` filename in that week's folder. Preserve the actual underscore, capitalization and week-number formatting used by the repository (for example, do not silently change `Week_1_DOC.md` to `Week_01_DOC.md`).
+- Link the official community challenge brief for the matching week, not a guessed or copied URL.
+- Link the repository's `ATLAS_CONTENT_STANDARD.md` using the correct relative path from the weekly folder.
+- The paragraph must distinguish the official brief/document from supporting README and implementation materials, and must state that illustrative examples are not hidden-dataset records and proposed tests are not hidden-grader results unless they were actually run.
+- Do **not** use reference cards, two-column grids, separate link rows, multiple provenance notes, source-code panels, or a second paragraph. Keep the component visually light: heading plus one paragraph with inline links.
+- Keep the section before the footer and use the same heading and typography on every week.
+
+## 12. Condition lesson specificity and expected results
+
+A condition lesson is not complete merely because all six headings exist. Each condition must teach a concrete transformation or decision using an explicit input and a visible result. Apply this requirement to **every condition in every week**, including future weeks.
+
+For each condition, the six stages must contain the following:
+
+1. **Business Context & Root Cause:** explain the real operational/business situation and the technical reason the naive approach fails. Avoid generic statements that could be copied to any condition.
+2. **Condition-specific Source Input:** show the relevant field names and actual values needed to reproduce the scenario. State whether the input is a documented sample, an illustrative fixture, or a contract-only case. Identify the source record/table when documented.
+3. **Naive Execution:** describe the tempting but incorrect implementation and show its concrete wrong output, lost row, duplicate, incorrect join, timestamp, amount, classification, or other failure for the displayed input. A generic sentence such as “this may fail” is not sufficient.
+4. **Correct Execution:** show the corrected Python or SQL/DAG logic for the same input. Explain the decisive rule and any necessary guard, ordering, state, null handling, keying, timezone, or idempotency semantics. Clearly label pseudocode when it is not executable code.
+5. **Step-by-Step Solution:** connect the source fields to the final value in small, ordered steps. The steps must explain why the correction works, not merely repeat the code.
+6. **Validation Edge Cases:** include at least two meaningful, condition-specific tests with inputs and expected results. Choose relevant normal, boundary, malformed, null, duplicate, replay, out-of-order, late-arriving, or conflicting cases. Do not pad every condition with the same generic tests.
+
+### Mandatory expected-output block
+
+- Every condition must include an explicit **EXPECTED OUTPUT** or **EXPECTED BEHAVIOR** panel directly within or immediately after the Correct Execution section.
+- The panel must show the expected result produced by the exact source input displayed in that condition. For a record transformation, show the resulting target fields/row. For an aggregation, join, stateful stream, or DAG condition, show the resulting row set, key count, aggregate, or materialized behavior that the rule produces.
+- Make wrong and correct results easy to compare. When useful, show the naive result next to the corrected result, but never omit the corrected expected result.
+- Use exact values where they can be derived from the official contract and displayed input. Where the scenario is illustrative, label the output **ILLUSTRATIVE** and keep it internally consistent with the input and transformation.
+- Do not invent a result to fill the panel. If the source contract does not determine a value, explain what is unknown and show only the behavior that is supported.
+- Preserve target field names, types, null behavior, ordering/grain and formatting. Do not imply that an illustrative output is a hidden-dataset record or measured score.
+
+### Assessment and personal progress are different things
+
+- A **measured submission assessment** (for example, `Handled` / `Needs work`) describes an observed challenge submission result. Include it only when an authoritative README/result table or verified evaluation supports it.
+- A **personal learning completion state** (for example, a learner's checkmark or “understood” count) describes the learner's progress through the Atlas. It is not a measured submission result.
+- Never substitute one for the other, merge their counts, or present a measured assessment as the learner's personal progress.
+- When an official measured condition assessment exists, keep the status in the condition detail header as the shared rounded pill. Keep the sidebar focused on condition number/title and the learner's personal completion checkmark; do not add a second Handled / Needs work label to each sidebar row.
+- If no verified per-condition assessment exists, omit the measured status entirely. Never estimate or infer it from code, lesson completion, sample coverage, or a total score.
+
+## 13. Shared condition pill and pre-publication regression gate
+
+Use one shared condition-status pill for every weekly page. The pill belongs in the condition detail header and must use the same rounded capsule treatment, spacing, typography, dot indicator, border, and status colors across weeks. Its semantic states are:
+
+- **Handled:** shared green/teal pill.
+- **Needs work:** shared amber pill.
+
+The exact text remains visible inside the pill (for example, `CONDITION 01 / 24 · Topic · Needs work`). Keep the pill responsive and readable on narrow screens. Do not replace it with an unboxed ribbon, plain text, a rectangular micro-chip, or week-specific styling. If no measured assessment exists, use the shared neutral condition header without a fabricated status.
+
+Before publishing or updating any week, run this regression gate and fix every failure:
+
+- [ ] **References:** exactly one References & provenance section; exactly one paragraph after its heading; all five destinations (overview, README, official DOC, community brief, Atlas standard) exist and resolve correctly.
+- [ ] **Lesson completeness:** every condition has all six stages, a specific input, a concrete naive failure, corrected logic, explicit expected output, and at least two meaningful validation cases.
+- [ ] **Expected outputs:** expected outputs correspond to the displayed input; calculations, timestamps, keys, nulls, row counts and target field names are internally consistent.
+- [ ] **Assessment integrity:** measured statuses match the authoritative source and preserve the original condition order; no unverified status is added.
+- [ ] **Progress separation:** the sidebar shows personal progress only; measured status is shown only in the detail pill.
+- [ ] **Visual consistency:** condition pills, section headings, panels, typography and mobile behavior match the shared design system.
+- [ ] **Functionality:** search, filters, learner checkmarks, local persistence, GitHub sign-in and cloud sync still work.
+- [ ] **Technical validity:** HTML structure is balanced, JavaScript parses, all internal links resolve, there are no duplicate IDs, and the page works at desktop and mobile widths.
+
+Do not consider a week ready to publish merely because it looks correct in a screenshot. The content, links, interaction behavior and regression checks above are all release requirements.
