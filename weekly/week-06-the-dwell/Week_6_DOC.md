@@ -18,6 +18,26 @@ The data includes visit identifiers and states, container and line identifiers, 
 
 ### `unit_visit` — sample rows (17)
 
+- The change log: a row for every visit that changed or was charged that night.
+- Only the last 7 nights are kept.
+- 290,765 rows in the full table.
+
+| Column | Type | Description |
+|---|---|---|
+| visit_gkey | TEXT | The visit's key in the yard system, a number |
+| unit_nbr | TEXT | The container number, ISO 6346 |
+| line_scac | TEXT | The shipping line's 4-letter code |
+| visit_state | TEXT | discharged, held, gated_out, transshipped |
+| tariff_cd | TEXT | The storage tariff the visit is charged under |
+| days_chg | TEXT | Days charged that night |
+| dsch_time | TEXT | When it came off the ship, terminal time |
+| gate_out_time | TEXT | When it left through the gate, terminal time; NULL until then |
+| last_upd_time | TEXT | Set by the yard system on every change |
+| remarks | TEXT | JSON |
+| _batch_id | TEXT | The terminal day the batch copied |
+| _restated_day | TEXT | The day this row restates |
+| _loaded_at | TEXT | When the batch was loaded, UTC |
+
 | visit_gkey | unit_nbr | line_scac | visit_state | tariff_cd | days_chg | dsch_time | gate_out_time | last_upd_time | remarks | _batch_id | _restated_day | _loaded_at |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 97139043 | ZBRU0093353 | FALU | discharged | DRY40 | 0 | 2026-09-27 17:24:32+08 | NULL | 2026-09-27 17:24:32+08 | {"seal": "S5232124", "hazmat": false, "booking_ref": "BK-0509534"} | 2026-09-27 | NULL | 2026-09-28 02:09:36+00 |
@@ -40,12 +60,37 @@ The data includes visit identifiers and states, container and line identifiers, 
 
 ### `tariff_rate` — sample rows (2)
 
+- The rate table, copied whole on the first night.
+- After that, only the rates that changed, on the night they change.
+- Only the last 2 nights are kept.
+- 24 rows in the full table.
+
+| Column | Type | Description |
+|---|---|---|
+| tariff_cd | TEXT | Storage tariff code |
+| eff_date | TEXT | The first day the rate applies |
+| rate_usd | TEXT | USD per charged day |
+| _batch_id | TEXT | Landing batch day |
+| _loaded_at | TEXT | When the batch was loaded, UTC |
+
 | tariff_cd | eff_date | rate_usd | _batch_id | _loaded_at |
 | --- | --- | --- | --- | --- |
 | DRY40 | 2026-09-19 | 22.00 | 2026-09-25 | 2026-09-26 02:05:52+00 |
 | HC40 | 2026-09-19 | 24.00 | 2026-09-25 | 2026-09-26 02:10:05+00 |
 
 ### `line_operator` — sample rows (30)
+- A nightly snapshot of the whole shipping lines table.
+- Only the latest copy is kept.
+- 9,213 rows in the full table.
+
+| Column | Type | Description |
+|---|---|---|
+| line_scac | TEXT | The line's 4-letter code |
+| line_name | TEXT | Shipping line name |
+| bill_to | TEXT | The code of the party invoiced for the line |
+| test_flag | TEXT | Y or N |
+| _batch_id | TEXT | Landing batch day |
+| _loaded_at | TEXT | When the batch was loaded, UTC |
 
 | line_scac | line_name | bill_to | test_flag | _batch_id | _loaded_at |
 | --- | --- | --- | --- | --- | --- |
@@ -84,16 +129,16 @@ The data includes visit identifiers and states, container and line identifiers, 
 
 One row per visit, with exactly:
 
-| Column | Requirement |
-|---|---|
-| `visit_gkey` | Text visit key |
-| `unit_nbr` | Uppercase ISO 6346 container identifier without spaces, or null |
-| `visit_state` | `discharged`, `held`, `gated_out`, `transshipped`, or null |
-| `gate_out_time` | UTC timestamp or null |
-| `booking_ref` | Last-seen booking reference from remarks or null |
-| `storage_usd` | Total storage charge, two decimals |
-| `storage_in_period_usd` | Charge through the close, two decimals |
-| `bill_to` | Uppercase bill-to code or null |
+| Column | Type | Requirements |
+|---|---|---|
+| visit_gkey | TEXT, KEY, not NULL | A number in this column is wrong. The row's identity: 1 row per value, matched exactly. A second row for the same value costs 2. |
+| unit_nbr | TEXT, nullable | Container number in ISO 6346 form: upper case, no spaces. NULL when the source has no usable value. |
+| visit_state | enum, nullable | Latest state in the source. Must be one of discharged, held, gated_out, transshipped; anything else is NULL. NULL when the source has no usable value. |
+| gate_out_time | timestamp, nullable | When the container left through the gate; NULL if it has not. A time with no zone is terminal time (UTC+8). Output TEXT in ISO 8601 UTC with seconds precision. |
+| booking_ref | TEXT, nullable | Last `booking_ref` value seen from the remarks JSON, as text. NULL when the source has no usable value. |
+| storage_usd | numeric, not NULL | Days charged added up, each at the rate in force that day. |
+| storage_in_period_usd | numeric, not NULL | The part of storage_usd charged on days up to the close. |
+| bill_to | TEXT, nullable | `bill_to` of the container's line on the terminal day it came off. Upper case. NULL when the source has no usable value. |
 
 Sample rows of the target table: 6 rows.
 
@@ -108,11 +153,19 @@ Sample rows of the target table: 6 rows.
 
 ## 3) Notes from billing
 
-- Exclude visits for test lines.
-- The terminal day is 06:00–06:00 local time (UTC+8).
-- A tariff rate applies until the next effective date.
-- A repeated rate for the same effective date replaces its earlier value.
-- Gate-app remarks are logged as a line of at most 40 characters.
+- Visits of a test line are not billed: leave them out.
+- The terminal's day runs 06:00 to 06:00 local time (UTC+8).
+- A rate applies from its effective day until the next one starts.
+- A rate sent again for the same day replaces the earlier one.
+- The gate app logs remarks as a line of at most 40 characters.
+- 3 systems write to the yard database, each on its own clock, each filling in only the columns it owns.
+- A hold or a waiver settled late makes billing send that day again.
+- A night's copy that fails is run again by hand, days later.
+- A copy can still be running at the morning run, or come back empty.
+- A new shipping line starts out as a test carrier.
+- Each export tool writes NULL its own way.
+
+Your DAG builds billing's storage charges for the period ending 2026-10-19, from the nightly loads between 2026-09-25 and 2026-10-24.
 
 ## 4) Expected sample output
 
