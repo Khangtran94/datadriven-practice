@@ -162,6 +162,15 @@ header,main{max-width:1480px;margin:auto;padding:22px 25px}.topline{display:flex
 </section>
 
 <main><div class="filters"><input id="search" placeholder="Search conditions, fields, SQL patterns or business rules…" aria-label="Search conditions"><select id="cat"><option value="">All categories</option></select><button id="clear" type="button">Clear filters</button><button id="reset" type="button">Reset progress</button></div><div class="layout"><nav class="list" id="list" aria-label="Week 8 challenge conditions"></nav><article class="detail" id="detail" aria-live="polite"></article></div></main>
+<section class="section references" aria-label="References and provenance">
+<h3 class="section-title"><span class="dot"></span>References &amp; provenance</h3>
+<p class="note">The official weekly challenge document defines the source contract, documented sample records and expected target output. The README provides supporting challenge context; neither illustrative condition fixtures nor reference implementations override the official document.</p>
+<div class="steps" style="display:flex;gap:16px;flex-wrap:wrap">
+<a href="./Week_8_DOC.md">Week 8 documentation (Week_8_DOC.md)</a>
+<a href="./README.md">Week 8 README</a>
+</div>
+<p class="note">Each condition identifies whether its example is a DOCUMENTED SAMPLE, ILLUSTRATIVE EXAMPLE or CONTRACT RULE. Proposed validation examples are not hidden-evaluator results.</p>
+</section>
 <footer>SQL / DAG lesson based on weekly/week-08-the-auction/README.md, Week_8_DOC.md, dag.sql and gold_submit.sql. Examples are illustrative unless explicitly identified as README sample rows. The task SQL uses the challenge's supported SQL environment; confirm dialect-specific functions and timezone behavior before adapting patterns to another engine. · <a href="../ATLAS_CONTENT_STANDARD.md">Atlas content standard</a></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -264,11 +273,11 @@ function render(){const q=$('search').value.trim().toLowerCase(),cat=$('cat').va
 const c=cases.find(x=>x.id===selected),tests=c.tests.map(t=>[t[0],t[1],t[2]]);
 $('detail').innerHTML='<div class="condition-ribbon '+(conditionHandling[c.id-1] === "HANDLED" ? "handled" : "needs")+'">WEEK 08 · CONDITION '+String(c.id).padStart(2,"0")+' / '+cases.length+' · '+(conditionHandling[c.id-1] || "UNASSESSED")+'</div>' +
 '<div class="hero"><div><div class="counter">README condition '+c.id+' of 30 · '+esc(c.cat)+'</div><h2>'+esc(c.title)+'</h2><p class="lede">Follow the source record through the failure mode, corrected SQL behavior and a focused validation set.</p></div><div class="eyebrow">THE AUCTION</div></div>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>1 · Business Context · Root Cause</h3><div class="context">'+esc(c.root)+'</div><p class="note">Condition meaning is grounded in README.md. Business interpretation is explained in plain language.</p></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>2 · Illustrative Source Input</h3><div class="source"><p class="source-note">Source records use the exact raw-table column names and documented TEXT types. Each condition shows only the source table(s) relevant to its failure mode.</p>'+sourceInput(c)+'</div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>1 · Business Context & Root Cause</h3><div class="context">'+esc(c.root)+'</div><p class="note">Condition meaning is grounded in README.md. Business interpretation is explained in plain language.</p></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>2 · Condition-specific Source Input</h3><div class="source"><p class="source-note">Source records use the exact raw-table column names and documented TEXT types. Each condition shows only the source table(s) relevant to its failure mode.</p>'+sourceInput(c)+'</div></section>'+
 '<section class="section"><h3 class="section-title"><span class="dot"></span>3 · Naive SQL Execution</h3><div class="compare-card bad"><div class="compare-head">✕ WHY THE SIMPLE APPROACH FAILS</div><div class="formula">'+esc(c.naive)+'</div><div class="output-label">LIKELY FAILURE</div><div class="output">'+esc(c.wrong)+'</div></div></section>'+
 '<section class="section"><h3 class="section-title"><span class="dot"></span>4 · Correct SQL Execution</h3><div class="compare-card good"><div class="compare-head">✓ BUSINESS-CORRECT BEHAVIOR</div><div class="formula">'+esc(c.correct)+'</div><div class="output-label">CONDITION-SPECIFIC SQL PATTERN</div><pre class="code">'+esc(c.code)+'</pre></div></section>'+
-'<section class="section"><h3 class="section-title"><span class="dot"></span>5 · Step-by-Step SQL Solution</h3><div class="steps">'+c.steps.map((s,i)=>'<div class="step"><span class="step-num">'+(i+1)+'</span><div class="step-text">'+esc(s)+'</div></div>').join('')+'</div></section>'+
+'<section class="section"><h3 class="section-title"><span class="dot"></span>5 · Step-by-Step SQL/DAG Solution</h3><div class="steps">'+c.steps.map((s,i)=>'<div class="step"><span class="step-num">'+(i+1)+'</span><div class="step-text">'+esc(s)+'</div></div>').join('')+'</div></section>'+
 '<section class="section"><h3 class="section-title"><span class="dot"></span>6 · Validation Edge Cases</h3><div class="validation">'+table(['Validation Scenario','Test Input','Expected Result'],tests)+'</div><p class="note">Expected behavior is reasoned from the README/Week_8_DOC contract unless explicitly identified as a sample-output value. These cases are proposed validation checks; no hidden-dataset execution is claimed.</p></section>'+
 '<label class="check"><input id="done" type="checkbox" '+(done.has(c.id)?'checked':'')+'><span>I understand this scenario</span></label>';
 $('done').addEventListener('change',e=>{e.target.checked?done.add(c.id):done.delete(c.id);try{localStorage.setItem(storeKey,JSON.stringify([...done]))}catch(err){}render()})}
