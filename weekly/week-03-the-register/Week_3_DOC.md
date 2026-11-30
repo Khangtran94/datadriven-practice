@@ -8,7 +8,15 @@ The meters came from 3 makers over 12 years, and each maker's system reports in 
 
 The source is a JSON-lines smart-meter feed. Each record reports energy used and/or a cumulative register for a half-hour interval. Three meter makers have different formats; delayed readings, repeated collector batches, hand-assembled or truncated records, and change-event corrections can occur. Documented fields include `meter_id`, `interval_end`, `kwh`, `register`, and `quality`.
 
-**Sample size:** 10 input lines out of 1,000,000. The full stream has 1,000,000 lines.
+**Sample size:** 10 input lines out of 1,000,000. The full stream has 1,000,000 lines.The metering team documented these fields:
+
+| Field | Type | Description |
+|---|---|---|
+| `meter_id` | string | `M-#######` meter identifier |
+| `interval_end` | string | end of the 30-minute interval, ISO 8601 UTC |
+| `kwh` | number | energy used in the interval |
+| `register` | number | cumulative kWh register at interval end |
+| `quality` | string | `A` actual or `E` estimated |
 
 Sample input rows: 10 records (of 1,000,000 stream lines). The columns below are the union of fields present in the sample; *not present* means the JSON key is absent, while `NULL` is an explicit JSON null.
 
@@ -27,16 +35,15 @@ Sample input rows: 10 records (of 1,000,000 stream lines). The columns below are
 
 ## 2) Target table
 
-Produce one normalized row per meter and interval with exactly:
+The billing target is a normalized table with exactly these columns:
 
-| Column | Requirement |
-|---|---|
-| `meter_id` | Uppercase, trimmed meter key |
-| `interval_end` | UTC interval-end timestamp |
-| `usage_kwh` | Usage as a three-decimal string or null |
-| `register_kwh` | Register as a three-decimal string or null |
-| `quality` | `actual`, `estimated`, or null |
-
+| Column | Type | Requirements |
+|---|---|---|
+| `meter_id` | text, KEY, not null | Uppercase, trimmed `M-#######`; exact string identity |
+| `interval_end` | text, KEY, not null | End of a 30-minute interval in UTC, formatted `2026-10-30T14:30:00Z` |
+| `usage_kwh` | numeric, nullable | kWh as a string with exactly 3 decimals; unusable values become `NULL` |
+| `register_kwh` | numeric, nullable | Register kWh as a string with exactly 3 decimals; unusable values become `NULL` |
+| `quality` | enum, nullable | `actual` or `estimated`; unusable values become `NULL` |
 Sample expected target rows: 10 rows.
 
 | meter_id | interval_end | usage_kwh | register_kwh | quality |
@@ -54,10 +61,15 @@ Sample expected target rows: 10 rows.
 
 ## 3) Notes from billing
 
-- Keep one row per meter per 30-minute interval.
-- For the same interval, an actual read takes precedence over an estimate.
-- Ignore `collector`, `received_at`, and other head-end extras.
-- Corrections arrive as change events.
+- Produce 1 row per meter per 30-minute interval.
+- Normalize `meter_id` to an uppercase, trimmed string.
+- Convert interval-end Unix seconds or ISO 8601 UTC strings to `2026-10-30T14:30:00Z` form.
+- Format `usage_kwh` and `register_kwh` as strings with exactly 3 decimal places.
+- Normalize quality `A` to `actual` and `E` or its estimate meaning to `estimated`; everything else becomes `null`.
+- Use `null` only for a source with no usable value.
+- Ignore collector, received-at, sequence, and other head-end bookkeeping fields.
+- An actual read beats an estimated read for the same interval.
+- Corrections are copied from the meter database as change events.
 
 ## 4) Expected sample output
 
