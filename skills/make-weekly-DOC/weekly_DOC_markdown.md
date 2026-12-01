@@ -1,11 +1,11 @@
 ---
 name: "Make Weekly Challenge Markdown"
 description: "Create a detailed weekly DataDriven challenge Markdown file with correctly placed sample tables."
-argument-hint: "week-8"
+argument-hint: "week-number"
 agent: "agent"
 ---
 
-Create a self-contained Markdown file named `$ARGUMENTS.md` for the DataDriven challenge week identified by `$ARGUMENTS` (for example, `week-8`).
+Create a self-contained Markdown file named `$ARGUMENTS.md` for the DataDriven challenge week identified by `$ARGUMENTS` (for example, `week-12`). Capture the week's tagline, challenge description, and mess description along with the full challenge details.
 
 ## Retrieve the source
 
@@ -25,6 +25,13 @@ Create the file in the current workspace. Use these five sections, adjusting onl
 5. `## 5) The schedule` or `## 5) Execution schedule`
 
 Keep each section exactly once and in that order.
+
+### Week introduction
+
+- Immediately after the document title, include the week's tagline as a standalone paragraph, preserving the source wording.
+- Include the complete challenge description under `### The challenge` and the complete mess description under `### The mess`, preserving the source wording. Place both before Section 1.
+- Retrieve these fields from the challenge brief; do not omit them, paraphrase them, or substitute the tagline for the challenge or mess.
+- These introductory headings do not count as additional numbered sections. Keep the five numbered sections below exactly once and in the required order.
 
 ### Section 1: Inputs and sample rows
 
