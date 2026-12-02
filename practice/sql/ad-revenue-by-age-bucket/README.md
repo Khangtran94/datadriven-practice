@@ -2,7 +2,7 @@
 
 *Every age group pays for attention differently. Find who pays most.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/ad_revenue_by_age_bucket)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/ad_revenue_by_age_bucket)
 
 ## How it went
 
