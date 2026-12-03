@@ -440,7 +440,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-07-16 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-07-16 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-07-16 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-07-16 |
+| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-07-16 |
 | [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-07-16 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Easy | 2026-07-16 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Medium | 2026-07-16 |
