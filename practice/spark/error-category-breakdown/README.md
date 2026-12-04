@@ -2,7 +2,7 @@
 
 *Postmortem time. Categorize the errors.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/error_category_breakdown)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/error_category_breakdown)
 
 ## How it went
 
