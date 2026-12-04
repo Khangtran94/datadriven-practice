@@ -882,7 +882,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Easy | 2026-06-22 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-06-22 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-06-22 |
-| [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Easy | 2026-06-22 |
+| [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-06-22 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-06-22 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-06-22 |
 | [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-06-22 |
