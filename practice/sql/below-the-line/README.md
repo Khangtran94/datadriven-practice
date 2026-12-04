@@ -2,7 +2,7 @@
 
 *Low severity. High volume.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/below_the_line)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/below_the_line)
 
 ## How it went
 
