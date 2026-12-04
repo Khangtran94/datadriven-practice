@@ -960,7 +960,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Easy | 2026-06-11 |
 | [The Weight of Things](./practice/sql/the-weight-of-things) | SQL | Medium | 2026-06-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-06-10 |
-| [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-06-10 |
+| [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-06-10 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-06-10 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-06-10 |
 | [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Medium | 2026-06-10 |
