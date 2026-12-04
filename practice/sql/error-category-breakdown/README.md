@@ -2,7 +2,7 @@
 
 *Postmortem time. Categorize the errors.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/error_category_breakdown)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/error_category_breakdown)
 
 ## How it went
 
