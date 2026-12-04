@@ -2,7 +2,7 @@
 
 *Two tables know different things about the same people. Combine them.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_full_picture)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_full_picture)
 
 ## How it went
 
