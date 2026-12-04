@@ -1,28 +1,9 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-SELECT DISTINCT
-  p.product_id,
-  p.product_name
-FROM products AS p
-INNER JOIN transactions AS t
-  ON p.product_id = t.product_id
-WHERE t.transaction_date >= DATE('now', '-1 day')
+SELECT distinct product_id, product_name
+FROM products 
+WHERE in_stock = True 
 UNION
-SELECT
-  product_id,
-  product_name
+SELECT distinct product_id, product_name
 FROM products
-WHERE in_stock = 1
+WHERE product_id IN (SELECT DISTINCT product_id
+FROM transactions 
+WHERE transaction_date >= CURRENT_DATE() - interval 7 day)
