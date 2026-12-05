@@ -2,7 +2,7 @@
 
 *The extremes of the user base.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/bookends)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/bookends)
 
 ## How it went
 
