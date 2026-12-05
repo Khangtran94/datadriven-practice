@@ -2,7 +2,7 @@
 
 *Same group, different values. What is typical?*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/group_average)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/group_average)
 
 ## How it went
 

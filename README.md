@@ -116,7 +116,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Medium | 2026-09-26 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Medium | 2026-09-26 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-09-26 |
-| [Group Average](./practice/python/group-average) | Python | Easy | 2026-09-25 |
+| [Group Average](./practice/python/group-average) | Python | Hard | 2026-09-25 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-09-25 |
 | [First Interaction Credit](./practice/sql/first-interaction-credit) | SQL | Hard | 2026-09-25 |
 | [The Days That Line Up](./practice/sql/the-days-that-line-up) | SQL | Medium | 2026-09-25 |
