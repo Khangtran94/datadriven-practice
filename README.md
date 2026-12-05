@@ -432,7 +432,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Medium | 2026-07-16 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-07-16 |
 | [User Sessions on Specific Days](./practice/sql/user-sessions-on-specific-days) | SQL | Easy | 2026-07-16 |
-| [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Easy | 2026-07-16 |
+| [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-07-16 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-07-16 |
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Easy | 2026-07-16 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-07-16 |
