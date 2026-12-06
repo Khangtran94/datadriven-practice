@@ -271,7 +271,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Stumbling Out of the Gate](./practice/sql/stumbling-out-of-the-gate) | SQL | Medium | 2026-08-26 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-08-26 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-08-26 |
-| [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Medium | 2026-08-26 |
+| [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-08-26 |
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-08-26 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-08-26 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-08-26 |

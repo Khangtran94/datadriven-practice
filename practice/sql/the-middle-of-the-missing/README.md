@@ -2,7 +2,7 @@
 
 *Across the float features, how much of the data typically goes missing?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_middle_of_the_missing)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_middle_of_the_missing)
 
 ## How it went
 
