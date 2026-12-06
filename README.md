@@ -515,7 +515,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-07-14 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-07-14 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Easy | 2026-07-14 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-07-14 |
+| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-07-14 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-07-14 |
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-07-14 |
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-07-14 |

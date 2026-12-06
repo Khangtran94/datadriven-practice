@@ -2,7 +2,7 @@
 
 *The full regional breakdown.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/regional_status)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/regional_status)
 
 ## How it went
 
