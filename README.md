@@ -335,7 +335,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-08-17 |
 | [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Easy | 2026-08-17 |
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Easy | 2026-08-17 |
-| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-08-17 |
+| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-08-17 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-08-17 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-08-17 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-08-17 |

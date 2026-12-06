@@ -2,7 +2,7 @@
 
 *Every impression costs something. Find the campaigns earning it back.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/return_on_a_glance)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/return_on_a_glance)
 
 ## How it went
 
