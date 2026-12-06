@@ -2,7 +2,7 @@
 
 *Let the ledger choose who earns the homepage.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_revenue_ranking)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/product_revenue_ranking)
 
 ## How it went
 
