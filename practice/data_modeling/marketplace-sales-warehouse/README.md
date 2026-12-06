@@ -2,7 +2,7 @@
 
 *No schema given. The interviewer is watching.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/marketplace_sales_warehouse)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/marketplace_sales_warehouse)
 
 ## How it went
 
