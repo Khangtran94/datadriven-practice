@@ -2,7 +2,7 @@
 
 *When the student outscores the teacher.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/higher_than_supervisor)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/higher_than_supervisor)
 
 ## How it went
 
