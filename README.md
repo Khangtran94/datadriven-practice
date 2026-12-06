@@ -974,7 +974,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-06-09 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Medium | 2026-06-09 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Easy | 2026-06-09 |
-| [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Medium | 2026-06-09 |
+| [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-06-09 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-06-09 |
 | [User Engagement Summary](./practice/sql/user-engagement-summary) | SQL | Hard | 2026-06-08 |
 | [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-06-08 |
