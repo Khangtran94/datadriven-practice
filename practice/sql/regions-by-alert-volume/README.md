@@ -2,7 +2,7 @@
 
 *Some regions are quiet. Others never stop screaming.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/regions_by_alert_volume)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/regions_by_alert_volume)
 
 ## How it went
 

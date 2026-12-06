@@ -500,7 +500,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-07-14 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-07-14 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-07-14 |
-| [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Medium | 2026-07-14 |
+| [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-07-14 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-07-14 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-07-14 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-07-14 |
