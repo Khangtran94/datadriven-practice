@@ -2,7 +2,7 @@
 
 *The busiest keys are the ones that never had a deadline.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/still_standing)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/still_standing)
 
 ## How it went
 
