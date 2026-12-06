@@ -2,7 +2,7 @@
 
 *A total that builds row by row. Structure the query to match.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_accumulator)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_accumulator)
 
 ## How it went
 

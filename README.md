@@ -198,7 +198,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Latest Commit Build Cost](./practice/sql/latest-commit-build-cost) | SQL | Medium | 2026-09-07 |
 | [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-09-07 |
 | [Most Efficient Region by Token Usage](./practice/sql/most-efficient-region-by-token-usage) | SQL | Hard | 2026-09-07 |
-| [The Accumulator](./practice/sql/the-accumulator) | SQL | Hard | 2026-09-07 |
+| [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-09-07 |
 | [Service Scorecard](./practice/sql/service-scorecard) | SQL | Medium | 2026-09-07 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-09-07 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-09-07 |
