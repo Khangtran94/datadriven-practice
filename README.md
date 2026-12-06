@@ -413,7 +413,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Easy | 2026-07-17 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-07-17 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |
-| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-07-16 |
+| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-07-16 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-07-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-07-16 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-07-16 |
