@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Quarterly Peak Cloud Costs](./practice/sql/quarterly-peak-cloud-costs) | SQL | Hard | 2026-09-07 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-09-07 |
 | [Yesterday's Weather](./practice/sql/yesterday-s-weather) | SQL | Hard | 2026-09-07 |
-| [Tipping Points](./practice/sql/tipping-points) | SQL | Hard | 2026-09-07 |
+| [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-09-07 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-09-07 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-09-07 |
 | [The Weight of a Click](./practice/sql/the-weight-of-a-click) | SQL | Hard | 2026-09-07 |

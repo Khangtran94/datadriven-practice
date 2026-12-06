@@ -2,7 +2,7 @@
 
 *A service's health is a story told in how it turns. Find every turn.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/tipping_points)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/tipping_points)
 
 ## How it went
 
