@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-12-02 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-12-02 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
-| [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Hard | 2026-11-26 |
+| [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-11-26 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [Multiplayer Game Match History](./practice/data_modeling/multiplayer-game-match-history) | Data Modeling | Easy | 2026-11-11 |
 | [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Hard | 2026-11-11 |

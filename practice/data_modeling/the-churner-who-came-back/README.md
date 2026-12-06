@@ -2,7 +2,7 @@
 
 *They cancelled. They came back. The report has to tell both stories correctly.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_churner_who_came_back)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_churner_who_came_back)
 
 ## How it went
 
