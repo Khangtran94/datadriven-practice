@@ -2,7 +2,7 @@
 
 *Reliability tiers. Based on uptime.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/service_reliability_tiers)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_reliability_tiers)
 
 ## How it went
 
