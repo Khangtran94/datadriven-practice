@@ -2,7 +2,7 @@
 
 *The best-performing model in production.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_deployed_model)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_deployed_model)
 
 ## How it went
 
