@@ -2,7 +2,7 @@
 
 *One purchase is a trial. Two is a habit. Find how many members formed one.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_return)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_return)
 
 ## How it went
 
