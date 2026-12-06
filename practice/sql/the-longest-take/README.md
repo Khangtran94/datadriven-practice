@@ -2,7 +2,7 @@
 
 *The content that held the number-one spot.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_longest_take)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_longest_take)
 
 ## How it went
 

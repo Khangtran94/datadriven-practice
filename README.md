@@ -378,7 +378,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Higher Ground](./practice/python/higher-ground) | Python | Medium | 2026-07-22 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-07-21 |
 | [Top Framework by Deployments](./practice/sql/top-framework-by-deployments) | SQL | Hard | 2026-07-21 |
-| [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-07-21 |
+| [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-07-21 |
 | [Top Content by Views](./practice/sql/top-content-by-views) | SQL | Hard | 2026-07-21 |
 | [Top Content by Lifetime Value](./practice/sql/top-content-by-lifetime-value) | SQL | Medium | 2026-07-21 |
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-07-21 |
