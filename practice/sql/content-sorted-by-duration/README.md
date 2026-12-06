@@ -2,7 +2,7 @@
 
 *The catalog, sorted by length.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_sorted_by_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/content_sorted_by_duration)
 
 ## How it went
 

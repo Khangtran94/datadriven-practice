@@ -337,7 +337,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Easy | 2026-08-17 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-08-17 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-08-17 |
-| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-08-17 |
+| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-08-17 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-08-17 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-08-17 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-08-17 |
