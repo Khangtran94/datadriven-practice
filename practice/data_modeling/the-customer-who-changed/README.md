@@ -2,7 +2,7 @@
 
 *She moved. She upgraded. She became someone new. The record has to keep up.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_customer_who_changed)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_customer_who_changed)
 
 ## How it went
 
