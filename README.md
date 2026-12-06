@@ -130,7 +130,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Order Enforcer](./practice/python/the-order-enforcer) | Python | Easy | 2026-09-24 |
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Medium | 2026-09-24 |
 | [The Column Transformer](./practice/python/the-column-transformer) | Python | Easy | 2026-09-24 |
-| [The Mirror Words](./practice/python/the-mirror-words) | Python | Easy | 2026-09-24 |
+| [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-09-24 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-09-24 |
 | [The Generous Ones](./practice/python/the-generous-ones) | Python | Medium | 2026-09-24 |
 | [The Forbidden Sorter](./practice/python/the-forbidden-sorter) | Python | Medium | 2026-09-24 |

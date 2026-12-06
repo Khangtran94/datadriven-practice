@@ -2,7 +2,7 @@
 
 *Each word looks back at itself.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_mirror_words)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_words)
 
 ## How it went
 
