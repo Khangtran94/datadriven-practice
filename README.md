@@ -954,7 +954,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Easy | 2026-06-12 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-06-12 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-06-12 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-06-12 |
+| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-06-12 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-06-11 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-06-11 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-06-11 |
