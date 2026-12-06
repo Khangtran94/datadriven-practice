@@ -2,7 +2,7 @@
 
 *Some crowns are shared. The recap should say so.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_earner_per_campaign)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_earner_per_campaign)
 
 ## How it went
 
