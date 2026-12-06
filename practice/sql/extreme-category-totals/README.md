@@ -2,7 +2,7 @@
 
 *The highest and the lowest. Both are interesting.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/extreme_category_totals)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/extreme_category_totals)
 
 ## How it went
 
