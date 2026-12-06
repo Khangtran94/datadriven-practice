@@ -2,7 +2,7 @@
 
 *Numbers are easy. Making them queryable at scale is the real job.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_sales_architecture)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_sales_architecture)
 
 ## How it went
 
