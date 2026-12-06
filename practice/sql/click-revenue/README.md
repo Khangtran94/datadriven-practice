@@ -2,7 +2,7 @@
 
 *Which campaigns are earning their keep?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/click_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/click_revenue)
 
 ## How it went
 
