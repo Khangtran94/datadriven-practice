@@ -2,7 +2,7 @@
 
 *Month to month, who sped up and who stalled.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deploy_velocity_swings)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/deploy_velocity_swings)
 
 ## How it went
 
