@@ -2,7 +2,7 @@
 
 *Every step is measured against the one before it.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/never_walk_alone)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/never_walk_alone)
 
 ## How it went
 

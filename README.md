@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-09-14 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Medium | 2026-09-14 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-09-13 |
-| [Never Walk Alone](./practice/python/never-walk-alone) | Python | Easy | 2026-09-11 |
+| [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-11 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-09-10 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-09-10 |
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-09-09 |
