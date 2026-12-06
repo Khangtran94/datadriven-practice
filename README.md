@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/spark/longest-running-pipeline) | Spark | Medium | 2026-10-05 |
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Medium | 2026-10-05 |
-| [Non-Bot Acknowledged Alerts](./practice/spark/non-bot-acknowledged-alerts) | Spark | Easy | 2026-10-03 |
+| [Non-Bot Acknowledged Alerts](./practice/spark/non-bot-acknowledged-alerts) | Spark | Medium | 2026-10-03 |
 | [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-10-02 |
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
