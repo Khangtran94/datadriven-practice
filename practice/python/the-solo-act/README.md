@@ -2,7 +2,7 @@
 
 *One-and-done values only.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_solo_act)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_solo_act)
 
 ## How it went
 
