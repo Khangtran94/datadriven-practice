@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Easy | 2026-10-09 |
 | [The Transfer Request](./practice/data_modeling/the-transfer-request) | Data Modeling | Medium | 2026-10-08 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Easy | 2026-10-08 |
-| [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Medium | 2026-10-08 |
+| [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Hard | 2026-10-08 |
 | [The Even Checkpoint](./practice/python/the-even-checkpoint) | Python | Easy | 2026-10-08 |
 | [The Tail Finder](./practice/python/the-tail-finder) | Python | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/spark/longest-running-pipeline) | Spark | Medium | 2026-10-05 |

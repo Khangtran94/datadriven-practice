@@ -2,7 +2,7 @@
 
 *Approved, declined, or pending. Design the tables that say so.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/approval_and_after)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/approval_and_after)
 
 ## How it went
 
