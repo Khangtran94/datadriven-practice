@@ -2,7 +2,7 @@
 
 *How often do users come back?*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/average_sessions_per_user)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/average_sessions_per_user)
 
 ## How it went
 
