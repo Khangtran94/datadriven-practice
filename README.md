@@ -619,7 +619,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-07-07 |
 | [Content Published in 2026](./practice/sql/content-published-in-year) | SQL | Easy | 2026-07-07 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-07-07 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-07-07 |
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-07-07 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-07-07 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-07-07 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-07 |

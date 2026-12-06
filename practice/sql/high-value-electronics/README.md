@@ -2,7 +2,7 @@
 
 *The five priciest electronics.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_value_electronics)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/high_value_electronics)
 
 ## How it went
 
