@@ -981,7 +981,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-06-08 |
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-06-07 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-06-07 |
-| [Bookends](./practice/sql/bookends) | SQL | Easy | 2026-06-06 |
+| [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-06-06 |
 | [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-06-06 |
 | [Progress Milestones](./practice/python/progress-milestones) | Python | Medium | 2026-06-06 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-06 |
