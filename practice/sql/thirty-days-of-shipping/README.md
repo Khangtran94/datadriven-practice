@@ -2,7 +2,7 @@
 
 *A month in the life of an engineering team, counted one deploy at a time.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/thirty_days_of_shipping)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/thirty_days_of_shipping)
 
 ## How it went
 
