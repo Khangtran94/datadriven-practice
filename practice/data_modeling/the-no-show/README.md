@@ -2,7 +2,7 @@
 
 *Every reserved seat ends one of five ways. Build the model that can tell them apart.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_no_show)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_no_show)
 
 ## How it went
 
