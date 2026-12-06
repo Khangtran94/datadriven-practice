@@ -2,7 +2,7 @@
 
 *How are sessions distributed among the newest users?*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/session_count_distribution)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/session_count_distribution)
 
 ## How it went
 
