@@ -2,7 +2,7 @@
 
 *Which months actually had an audience?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/unique_visitors)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/unique_visitors)
 
 ## How it went
 
