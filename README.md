@@ -195,7 +195,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Medium | 2026-09-09 |
 | [Unbroken](./practice/python/unbroken) | Python | Easy | 2026-09-07 |
 | [Pipeline Run History](./practice/spark/pipeline-run-history) | Spark | Easy | 2026-09-07 |
-| [Latest Commit Build Cost](./practice/sql/latest-commit-build-cost) | SQL | Medium | 2026-09-07 |
+| [Latest Commit Build Cost](./practice/sql/latest-commit-build-cost) | SQL | Hard | 2026-09-07 |
 | [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-09-07 |
 | [Most Efficient Region by Token Usage](./practice/sql/most-efficient-region-by-token-usage) | SQL | Hard | 2026-09-07 |
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-09-07 |

@@ -2,7 +2,7 @@
 
 *The latest commit came with a build cost.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/latest_commit_build_cost)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/latest_commit_build_cost)
 
 ## How it went
 
