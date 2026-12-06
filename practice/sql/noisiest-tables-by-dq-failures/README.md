@@ -2,7 +2,7 @@
 
 *The tables that fail the most checks.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/noisiest_tables_by_dq_failures)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/noisiest_tables_by_dq_failures)
 
 ## How it went
 
