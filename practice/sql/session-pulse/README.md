@@ -2,7 +2,7 @@
 
 *Engagement is slipping. Who is phoning it in?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/session_pulse)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_pulse)
 
 ## How it went
 
