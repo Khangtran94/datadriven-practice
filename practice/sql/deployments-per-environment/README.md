@@ -2,7 +2,7 @@
 
 *Dev, staging, prod. Where do most deploys land?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deployments_per_environment)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/deployments_per_environment)
 
 ## How it went
 
