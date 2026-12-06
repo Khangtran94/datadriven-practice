@@ -2,7 +2,7 @@
 
 *They spent the most time here.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_users_by_session_time)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_users_by_session_time)
 
 ## How it went
 
