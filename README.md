@@ -10,6 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Week | Score | Rank | |
 |---|---:|---|---|
+| [Week 12: The Shot](./weekly/week-12-the-shot) | 0.5867 | #3 of 3 | [brief](https://datadriven.io/community/week-12) |
 | [Week 11: The Switchboard](./weekly/week-11-the-switchboard) | 0.8485 | #5 of 8 | [brief](https://datadriven.io/community/week-11) |
 | [Week 10: The Ceiling](./weekly/week-10-the-ceiling) | 0.8185 | #4 of 6 | [brief](https://datadriven.io/community/week-10) |
 | [Week 9: The Basket](./weekly/week-09-the-basket) | 0.6682 | #2 of 5 | [brief](https://datadriven.io/community/week-9) |
