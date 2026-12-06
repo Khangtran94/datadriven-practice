@@ -791,7 +791,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-06-26 |
 | [Service Component Classification](./practice/sql/service-component-classification) | SQL | Medium | 2026-06-26 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-06-26 |
-| [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Medium | 2026-06-26 |
+| [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-06-26 |
 | [The Blind Multiplier](./practice/python/the-blind-multiplier) | Python | Hard | 2026-06-26 |
 | [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-06-25 |
 | [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-06-25 |

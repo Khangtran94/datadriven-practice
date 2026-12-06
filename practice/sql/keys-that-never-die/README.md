@@ -2,7 +2,7 @@
 
 *Some API keys have no expiry date at all. That should worry someone.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/keys_that_never_die)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/keys_that_never_die)
 
 ## How it went
 
