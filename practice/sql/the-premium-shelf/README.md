@@ -2,7 +2,7 @@
 
 *The catalog's high end, weighed one unit at a time.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_premium_shelf)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_premium_shelf)
 
 ## How it went
 
