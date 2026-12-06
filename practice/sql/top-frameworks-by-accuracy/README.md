@@ -2,7 +2,7 @@
 
 *A point separates the leaders, and the blanks decide who they are.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_frameworks_by_accuracy)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_frameworks_by_accuracy)
 
 ## How it went
 
