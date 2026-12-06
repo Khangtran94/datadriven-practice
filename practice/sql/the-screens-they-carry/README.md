@@ -2,7 +2,7 @@
 
 *One age cohort, and every kind of screen it reaches for.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_screens_they_carry)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_screens_they_carry)
 
 ## How it went
 
