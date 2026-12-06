@@ -2,7 +2,7 @@
 
 *Nobody names the bar. The crowd sets it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_percentile_spenders)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_percentile_spenders)
 
 ## How it went
 
