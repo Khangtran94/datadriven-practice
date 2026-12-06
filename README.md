@@ -447,7 +447,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-07-16 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-07-16 |
 | [Purchase Log](./practice/sql/purchase-log) | SQL | Easy | 2026-07-16 |
-| [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Medium | 2026-07-16 |
+| [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-07-16 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-07-16 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-07-16 |
 | [Top Products by Quantity Sold](./practice/sql/top-products-by-quantity-sold) | SQL | Easy | 2026-07-16 |

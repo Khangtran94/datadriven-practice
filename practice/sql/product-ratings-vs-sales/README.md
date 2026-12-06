@@ -2,7 +2,7 @@
 
 *Do higher ratings actually mean more revenue?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/product_ratings_vs_sales)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_ratings_vs_sales)
 
 ## How it went
 
