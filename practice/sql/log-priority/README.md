@@ -2,7 +2,7 @@
 
 *Which servers are on fire before coffee?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/log_priority)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/log_priority)
 
 ## How it went
 
