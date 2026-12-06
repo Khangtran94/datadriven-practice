@@ -2,7 +2,7 @@
 
 *Spring cleaning for the user base. Who was actually around?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/april_and_may_active_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/april_and_may_active_users)
 
 ## How it went
 
