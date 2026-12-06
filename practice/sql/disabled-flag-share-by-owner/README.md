@@ -2,7 +2,7 @@
 
 *Which teams ship everything off by default.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/disabled_flag_share_by_owner)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/disabled_flag_share_by_owner)
 
 ## How it went
 

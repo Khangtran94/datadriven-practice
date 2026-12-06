@@ -465,7 +465,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Medium | 2026-07-16 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Easy | 2026-07-16 |
 | [Email Census](./practice/sql/email-census) | SQL | Easy | 2026-07-16 |
-| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-07-16 |
+| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Hard | 2026-07-16 |
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-07-16 |
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-07-16 |
 | [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-07-16 |
