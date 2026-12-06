@@ -2,7 +2,7 @@
 
 *Climb the ladder the hard way. No shortcuts allowed.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_pay_ladder)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_pay_ladder)
 
 ## How it went
 
