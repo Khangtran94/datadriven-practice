@@ -2,7 +2,7 @@
 
 *A specific position in the unsorted pile.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_deep_dive)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_deep_dive)
 
 ## How it went
 
