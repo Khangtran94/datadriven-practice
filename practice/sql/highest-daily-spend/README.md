@@ -2,7 +2,7 @@
 
 *Somewhere in that window, someone broke the spending record.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/highest_daily_spend)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/highest_daily_spend)
 
 ## How it went
 
