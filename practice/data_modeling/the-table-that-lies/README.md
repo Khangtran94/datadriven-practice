@@ -2,7 +2,7 @@
 
 *Every query comes out wrong. The data is all there.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_table_that_lies)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_table_that_lies)
 
 ## How it went
 
