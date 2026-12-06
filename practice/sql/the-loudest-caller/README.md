@@ -2,7 +2,7 @@
 
 *One account carries the traffic. Trace it back to everything it can touch.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_caller)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_caller)
 
 ## How it went
 
