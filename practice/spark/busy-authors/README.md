@@ -2,7 +2,7 @@
 
 *Some developers spread their commits everywhere.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/busy_authors)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/busy_authors)
 
 ## How it went
 
