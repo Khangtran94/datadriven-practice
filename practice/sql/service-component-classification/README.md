@@ -2,7 +2,7 @@
 
 *Classified by naming pattern.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/service_component_classification)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/service_component_classification)
 
 ## How it went
 
