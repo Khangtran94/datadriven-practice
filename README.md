@@ -705,7 +705,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-07-02 |
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Medium | 2026-07-02 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-07-02 |
-| [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Medium | 2026-07-02 |
+| [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-07-02 |
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-07-02 |
 | [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-07-02 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-02 |
