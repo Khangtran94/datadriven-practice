@@ -2,7 +2,7 @@
 
 *Thousands applied. One accepted. Where did the rest go?*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_talent_funnel)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_talent_funnel)
 
 ## How it went
 

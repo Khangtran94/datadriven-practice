@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Hard | 2026-11-26 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [Multiplayer Game Match History](./practice/data_modeling/multiplayer-game-match-history) | Data Modeling | Medium | 2026-11-11 |
-| [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Medium | 2026-11-11 |
+| [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Hard | 2026-11-11 |
 | [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-11-10 |
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-11-10 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-11-05 |
