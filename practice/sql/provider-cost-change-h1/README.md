@@ -2,7 +2,7 @@
 
 *Cost swings in the first half of the year.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/provider_cost_change_h1)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/provider_cost_change_h1)
 
 ## How it went
 
