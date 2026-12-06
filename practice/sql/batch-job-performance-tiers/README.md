@@ -2,7 +2,7 @@
 
 *Every batch job gets a grade.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/batch_job_performance_tiers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/batch_job_performance_tiers)
 
 ## How it went
 
