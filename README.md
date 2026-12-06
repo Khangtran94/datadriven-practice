@@ -735,7 +735,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Medium | 2026-07-02 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Medium | 2026-07-02 |
 | [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Medium | 2026-07-02 |
-| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-07-02 |
+| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-07-02 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-07-02 |
 | [Filtered User Roster](./practice/sql/filtered-user-roster) | SQL | Hard | 2026-07-02 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-07-02 |

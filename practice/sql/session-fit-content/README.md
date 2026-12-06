@@ -2,7 +2,7 @@
 
 *Content that fits the session length.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/session_fit_content)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_fit_content)
 
 ## How it went
 
