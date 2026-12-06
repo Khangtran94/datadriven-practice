@@ -2,7 +2,7 @@
 
 *How many pipelines broke this year?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/annual_pipeline_failures)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/annual_pipeline_failures)
 
 ## How it went
 
