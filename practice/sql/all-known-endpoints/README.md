@@ -2,7 +2,7 @@
 
 *Two tables. One truth. Every endpoint accounted for.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/all_known_endpoints)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/all_known_endpoints)
 
 ## How it went
 
