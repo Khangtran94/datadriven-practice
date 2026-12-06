@@ -872,7 +872,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Easy | 2026-06-22 |
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Medium | 2026-06-22 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-06-22 |
-| [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Easy | 2026-06-22 |
+| [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-06-22 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-06-22 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-06-22 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-06-22 |
