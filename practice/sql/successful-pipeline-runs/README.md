@@ -2,7 +2,7 @@
 
 *Which pipelines completed successfully?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/successful_pipeline_runs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/successful_pipeline_runs)
 
 ## How it went
 

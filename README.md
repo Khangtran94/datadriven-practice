@@ -495,7 +495,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-07-16 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Easy | 2026-07-16 |
 | [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-07-16 |
-| [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Easy | 2026-07-14 |
+| [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-07-14 |
 | [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-07-14 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-07-14 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-07-14 |
