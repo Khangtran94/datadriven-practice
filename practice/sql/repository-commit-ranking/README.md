@@ -2,7 +2,7 @@
 
 *Lines added tell the story of a repo's ambition.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/repository_commit_ranking)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/repository_commit_ranking)
 
 ## How it went
 
