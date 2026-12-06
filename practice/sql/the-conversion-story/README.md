@@ -2,7 +2,7 @@
 
 *Signups are one thing. Paid purchases are another. Find the gap by source.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_conversion_story)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_conversion_story)
 
 ## How it went
 

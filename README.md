@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-09-22 |
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-09-22 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Easy | 2026-09-22 |
-| [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Medium | 2026-09-22 |
+| [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Hard | 2026-09-22 |
 | [Prolific Authors in Largest Service Teams](./practice/sql/prolific-authors-in-largest-service-teams) | SQL | Medium | 2026-09-22 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-09-22 |
 | [Top Buyers of Premium Products](./practice/sql/top-buyers-of-premium-products) | SQL | Hard | 2026-09-22 |
