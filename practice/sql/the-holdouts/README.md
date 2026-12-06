@@ -2,7 +2,7 @@
 
 *Subscribed. But never upgraded.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_holdouts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_holdouts)
 
 ## How it went
 
