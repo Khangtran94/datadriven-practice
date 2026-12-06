@@ -2,7 +2,7 @@
 
 *Add up the hours, count the rooms they walked through.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/every_door_they_opened)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/every_door_they_opened)
 
 ## How it went
 
