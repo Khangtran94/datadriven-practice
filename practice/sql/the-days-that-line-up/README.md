@@ -2,7 +2,7 @@
 
 *No key ties these tables but the calendar. Read it right.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_days_that_line_up)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_days_that_line_up)
 
 ## How it went
 

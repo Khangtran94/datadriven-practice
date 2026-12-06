@@ -119,7 +119,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Group Average](./practice/python/group-average) | Python | Hard | 2026-09-25 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-09-25 |
 | [First Interaction Credit](./practice/sql/first-interaction-credit) | SQL | Hard | 2026-09-25 |
-| [The Days That Line Up](./practice/sql/the-days-that-line-up) | SQL | Medium | 2026-09-25 |
+| [The Days That Line Up](./practice/sql/the-days-that-line-up) | SQL | Hard | 2026-09-25 |
 | [Busy Authors](./practice/spark/busy-authors) | Spark | Hard | 2026-09-25 |
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Medium | 2026-09-24 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-09-24 |
