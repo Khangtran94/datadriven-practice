@@ -2,7 +2,7 @@
 
 *Errors by day and region. Some areas are worse than they appear.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/fault_lines)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/fault_lines)
 
 ## How it went
 

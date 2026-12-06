@@ -396,7 +396,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [API Call Distribution Fraction](./practice/sql/api-call-distribution-fraction) | SQL | Hard | 2026-07-21 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-07-21 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-07-21 |
-| [Fault Lines](./practice/sql/fault-lines) | SQL | Medium | 2026-07-17 |
+| [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-07-17 |
 | [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Medium | 2026-07-17 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-07-17 |
 | [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Medium | 2026-07-17 |
