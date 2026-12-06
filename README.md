@@ -507,7 +507,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-07-14 |
 | [Monthly Signup Counts](./practice/sql/monthly-signup-counts) | SQL | Easy | 2026-07-14 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-07-14 |
-| [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Medium | 2026-07-14 |
+| [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-07-14 |
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-07-14 |
 | [First and Last Timeout Per Service](./practice/sql/first-and-last-timeout-per-service) | SQL | Easy | 2026-07-14 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-07-14 |

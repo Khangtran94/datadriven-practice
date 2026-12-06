@@ -2,7 +2,7 @@
 
 *The fastest response each service ever gave.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/lowest_latency_per_service)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/lowest_latency_per_service)
 
 ## How it went
 
