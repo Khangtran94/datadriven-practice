@@ -978,7 +978,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-06-09 |
 | [User Engagement Summary](./practice/sql/user-engagement-summary) | SQL | Medium | 2026-06-08 |
 | [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Medium | 2026-06-08 |
-| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-06-08 |
+| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-06-07 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-06-07 |
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-06-06 |
