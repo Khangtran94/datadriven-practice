@@ -532,7 +532,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-07-14 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Medium | 2026-07-14 |
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-07-14 |
-| [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Easy | 2026-07-14 |
+| [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-07-14 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-07-14 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-07-14 |
 | [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-07-14 |

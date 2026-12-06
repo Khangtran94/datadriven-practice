@@ -2,7 +2,7 @@
 
 *The year's serious incidents, and nothing quieter.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_that_woke_us)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_that_woke_us)
 
 ## How it went
 
