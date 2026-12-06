@@ -2,7 +2,7 @@
 
 *One server. Compared to the 10th fastest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/latency_gap_to_10th_fastest)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/latency_gap_to_10th_fastest)
 
 ## How it went
 
