@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Busy Authors](./practice/spark/busy-authors) | Spark | Medium | 2026-09-25 |
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Easy | 2026-09-24 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-09-24 |
-| [The Scramble Check](./practice/python/the-scramble-check) | Python | Easy | 2026-09-24 |
+| [The Scramble Check](./practice/python/the-scramble-check) | Python | Medium | 2026-09-24 |
 | [The Bonus Round](./practice/python/the-bonus-round) | Python | Easy | 2026-09-24 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-24 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-09-24 |

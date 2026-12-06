@@ -2,7 +2,7 @@
 
 *Same letters, different order - are these two strings secret twins?*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_scramble_check)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_scramble_check)
 
 ## How it went
 
