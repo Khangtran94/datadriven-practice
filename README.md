@@ -274,7 +274,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Medium | 2026-08-26 |
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Medium | 2026-08-26 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-08-26 |
-| [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Medium | 2026-08-26 |
+| [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-08-26 |
 | [Second Highest Latency by Method](./practice/sql/second-highest-latency-by-method) | SQL | Medium | 2026-08-26 |
 | [Session Rank](./practice/sql/session-rank) | SQL | Medium | 2026-08-26 |
 | [Extremely Late Resolutions](./practice/sql/extremely-late-resolutions) | SQL | Hard | 2026-08-26 |
