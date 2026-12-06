@@ -2,7 +2,7 @@
 
 *Some lines repeat themselves.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_log_pulse)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_log_pulse)
 
 ## How it went
 
