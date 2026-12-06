@@ -2,7 +2,7 @@
 
 *A needle in a haystack, but how many haystacks?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_pattern_matches)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_pattern_matches)
 
 ## How it went
 
