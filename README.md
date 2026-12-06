@@ -136,7 +136,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Forbidden Sorter](./practice/python/the-forbidden-sorter) | Python | Medium | 2026-09-24 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-09-24 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-09-24 |
-| [Users With and Without Ad Clicks](./practice/sql/users-with-and-without-ad-clicks) | SQL | Hard | 2026-09-22 |
+| [Users With and Without Ad Clicks](./practice/sql/users-with-and-without-ad-clicks) | SQL | Medium | 2026-09-22 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-09-22 |
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-09-22 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-09-22 |

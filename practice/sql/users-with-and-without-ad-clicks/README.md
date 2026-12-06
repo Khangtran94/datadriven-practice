@@ -2,7 +2,7 @@
 
 *Clicked an ad versus never clicked. The split.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/users_with_and_without_ad_clicks)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_with_and_without_ad_clicks)
 
 ## How it went
 
