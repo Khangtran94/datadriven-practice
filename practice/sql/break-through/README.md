@@ -2,7 +2,7 @@
 
 *A click is the only vote that counts.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/break_through)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/break_through)
 
 ## How it went
 
