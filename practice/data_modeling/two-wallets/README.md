@@ -2,7 +2,7 @@
 
 *Two user types. Multiple payment methods. One messy billing table.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/two_wallets)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/two_wallets)
 
 ## How it went
 
