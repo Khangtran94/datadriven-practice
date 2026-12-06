@@ -2,7 +2,7 @@
 
 *Multiple time windows. One query. The business wants all of it at once.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_transaction_breakdown)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_transaction_breakdown)
 
 ## How it went
 
