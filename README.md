@@ -258,7 +258,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-08-27 |
 | [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Medium | 2026-08-27 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Medium | 2026-08-27 |
-| [Best in Class](./practice/sql/best-in-class) | SQL | Medium | 2026-08-27 |
+| [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-08-27 |
 | [Top Users by Recent Spend](./practice/sql/top-users-by-recent-spend) | SQL | Medium | 2026-08-27 |
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-08-27 |
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Easy | 2026-08-27 |
