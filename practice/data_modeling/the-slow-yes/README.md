@@ -1,6 +1,6 @@
 # The Slow Yes
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_slow_yes)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_slow_yes)
 
 ## How it went
 
