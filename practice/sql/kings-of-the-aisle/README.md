@@ -2,7 +2,7 @@
 
 *Every category crowns exactly one winner. Go find them.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/kings_of_the_aisle)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/kings_of_the_aisle)
 
 ## How it went
 
