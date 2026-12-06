@@ -2,7 +2,7 @@
 
 *Loyal to one platform only.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_faithful_few)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_faithful_few)
 
 ## How it went
 
