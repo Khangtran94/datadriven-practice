@@ -2,7 +2,7 @@
 
 *Budget per head. Pipeline by pipeline.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/service_budget_per_head)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_budget_per_head)
 
 ## How it went
 
