@@ -2,7 +2,7 @@
 
 *AWS, GCP, Azure. Side by side.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/three_clouds)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/three_clouds)
 
 ## How it went
 

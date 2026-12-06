@@ -595,7 +595,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-07-07 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-07-07 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-07-07 |
-| [Three Clouds](./practice/sql/three-clouds) | SQL | Easy | 2026-07-07 |
+| [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-07-07 |
 | [Non-Draft Content](./practice/sql/non-draft-content) | SQL | Easy | 2026-07-07 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-07-07 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-07-07 |
