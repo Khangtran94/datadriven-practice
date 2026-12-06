@@ -2,7 +2,7 @@
 
 *A status column forgets the moment it changes. Model the schema that remembers.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_vanishing_state)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_vanishing_state)
 
 ## How it went
 
