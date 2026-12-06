@@ -2,7 +2,7 @@
 
 *Some thrones seat more than one.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/crowned_together)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/crowned_together)
 
 ## How it went
 
