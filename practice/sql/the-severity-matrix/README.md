@@ -2,7 +2,7 @@
 
 *When services cry wolf, the numbers reveal who's serious.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_severity_matrix)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_severity_matrix)
 
 ## How it went
 
