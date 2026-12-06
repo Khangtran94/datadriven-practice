@@ -2,7 +2,7 @@
 
 *Replies pile up fast. Find out how many distinct voices actually spoke to each piece.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/every_voice_that_answered)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/every_voice_that_answered)
 
 ## How it went
 

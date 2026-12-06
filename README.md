@@ -299,7 +299,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Repos with More Builds Than Commits](./practice/sql/repos-with-more-builds-than-commits) | SQL | Medium | 2026-08-26 |
 | [Unsold Product Categories](./practice/sql/unsold-product-categories) | SQL | Medium | 2026-08-26 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-08-26 |
-| [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Medium | 2026-08-26 |
+| [Every Voice That Answered](./practice/sql/every-voice-that-answered) | SQL | Hard | 2026-08-26 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
 | [The Address That Changed](./practice/sql/the-address-that-changed) | SQL | Hard | 2026-08-24 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-08-24 |
