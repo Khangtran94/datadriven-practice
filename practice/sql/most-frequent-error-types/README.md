@@ -2,7 +2,7 @@
 
 *The errors that keep coming back.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/most_frequent_error_types)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/most_frequent_error_types)
 
 ## How it went
 
