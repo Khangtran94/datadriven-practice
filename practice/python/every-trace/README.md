@@ -2,7 +2,7 @@
 
 *It is in there somewhere. Where exactly?*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/every_trace)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/every_trace)
 
 ## How it went
 
