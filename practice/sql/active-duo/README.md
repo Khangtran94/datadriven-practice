@@ -2,7 +2,7 @@
 
 *Shoppers who also browse. The overlap is the insight.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/active_duo)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/active_duo)
 
 ## How it went
 

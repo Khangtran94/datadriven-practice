@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Medium | 2026-08-31 |
 | [First Among Many](./practice/sql/first-among-many) | SQL | Medium | 2026-08-31 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Medium | 2026-08-31 |
-| [Active Duo](./practice/sql/active-duo) | SQL | Medium | 2026-08-31 |
+| [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-08-31 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-08-31 |
 | [Top Committers in 2025](./practice/sql/top-committers-in-year-1) | SQL | Medium | 2026-08-31 |
 | [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-08-31 |
