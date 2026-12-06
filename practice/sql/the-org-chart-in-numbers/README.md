@@ -2,7 +2,7 @@
 
 *Headcount by department, sliced by quarter. Every seat accounted for.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_org_chart_in_numbers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_org_chart_in_numbers)
 
 ## How it went
 
