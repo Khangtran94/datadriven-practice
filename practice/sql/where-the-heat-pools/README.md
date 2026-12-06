@@ -2,7 +2,7 @@
 
 *Across the fleet, some regions run hotter than others.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_heat_pools)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_heat_pools)
 
 ## How it went
 
