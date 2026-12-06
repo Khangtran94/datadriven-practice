@@ -2,7 +2,7 @@
 
 *Noisy latency readings, smoothed into a trend you can trust.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/smooth_latency)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/smooth_latency)
 
 ## How it went
 
