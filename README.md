@@ -368,7 +368,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Medium | 2026-08-05 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-08-05 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Easy | 2026-08-05 |
-| [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Easy | 2026-08-05 |
+| [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-08-05 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-08-05 |
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-08-04 |
 | [Repeat Purchases Within a Week](./practice/sql/repeat-purchases-within-a-week) | SQL | Medium | 2026-07-28 |
