@@ -2,7 +2,7 @@
 
 *Annual ad revenue. On the books.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/ad_revenue_year)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/ad_revenue_year)
 
 ## How it went
 
