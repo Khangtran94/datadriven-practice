@@ -2,7 +2,7 @@
 
 *Every purchase adds to the total. Watch the tab grow.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/running_tab)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/running_tab)
 
 ## How it went
 

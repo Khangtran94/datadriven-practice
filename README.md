@@ -822,7 +822,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-06-25 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-06-25 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-06-25 |
-| [Running Tab](./practice/sql/running-tab) | SQL | Medium | 2026-06-25 |
+| [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-06-25 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-06-25 |
 | [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-06-25 |
 | [Department Running Totals](./practice/sql/department-running-totals) | SQL | Medium | 2026-06-25 |
