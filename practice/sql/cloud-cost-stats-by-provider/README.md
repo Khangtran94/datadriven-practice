@@ -2,7 +2,7 @@
 
 *3 providers. 3 very different bills.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/cloud_cost_stats_by_provider)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cloud_cost_stats_by_provider)
 
 ## How it went
 
