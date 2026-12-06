@@ -2,7 +2,7 @@
 
 *Campaign performance, keyword by keyword.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/impressions_by_search_keyword)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/impressions_by_search_keyword)
 
 ## How it went
 

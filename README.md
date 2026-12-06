@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Easy | 2026-09-21 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-09-21 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-09-21 |
-| [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Hard | 2026-09-21 |
+| [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-09-21 |
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-09-21 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-09-21 |
 | [CDN Traffic by Day and Hour](./practice/sql/cdn-traffic-by-day-and-hour) | SQL | Medium | 2026-09-21 |
