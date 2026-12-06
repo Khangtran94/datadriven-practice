@@ -2,7 +2,7 @@
 
 *Every opener is a promise. The order you close them in decides whether it holds.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/open_and_shut)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/open_and_shut)
 
 ## How it went
 
