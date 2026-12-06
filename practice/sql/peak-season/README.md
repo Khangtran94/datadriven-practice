@@ -2,7 +2,7 @@
 
 *One region, one month. Peak profit.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/peak_season)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_season)
 
 ## How it went
 

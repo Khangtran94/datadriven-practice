@@ -165,7 +165,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Medium | 2026-09-19 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Hard | 2026-09-18 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-09-18 |
-| [Peak Season](./practice/sql/peak-season) | SQL | Medium | 2026-09-17 |
+| [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-09-17 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-09-17 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-09-17 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-09-17 |
