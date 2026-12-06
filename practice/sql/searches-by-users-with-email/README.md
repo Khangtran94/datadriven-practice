@@ -2,7 +2,7 @@
 
 *One user's search behavior.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/searches_by_users_with_email)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/searches_by_users_with_email)
 
 ## How it went
 
