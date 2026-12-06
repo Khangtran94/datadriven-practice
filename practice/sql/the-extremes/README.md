@@ -2,7 +2,7 @@
 
 *Only the biggest and the smallest reach the executive review.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_extremes)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_extremes)
 
 ## How it went
 
