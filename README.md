@@ -151,7 +151,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Medium | 2026-09-21 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-09-21 |
 | [CDN Traffic by Day and Hour](./practice/sql/cdn-traffic-by-day-and-hour) | SQL | Medium | 2026-09-21 |
-| [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Medium | 2026-09-21 |
+| [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-21 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-09-21 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-09-21 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-09-21 |
