@@ -2,7 +2,7 @@
 
 *Every signup cohort runs its searches. Find the years that turned queries into clicks.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_clicked)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_clicked)
 
 ## How it went
 
