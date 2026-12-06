@@ -2,7 +2,7 @@
 
 *In a crowd, the unique ones stand out first.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_first_stranger)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_first_stranger)
 
 ## How it went
 
