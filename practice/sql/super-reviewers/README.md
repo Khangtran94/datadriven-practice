@@ -2,7 +2,7 @@
 
 *The most prolific code reviewers.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/super_reviewers)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/super_reviewers)
 
 ## How it went
 
