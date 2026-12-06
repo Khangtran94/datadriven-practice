@@ -2,7 +2,7 @@
 
 *The top of the list belongs to the smallest real price tags.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_of_the_line)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_of_the_line)
 
 ## How it went
 
