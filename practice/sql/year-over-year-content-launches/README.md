@@ -2,7 +2,7 @@
 
 *Launch velocity, year over year.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/year_over_year_content_launches)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/year_over_year_content_launches)
 
 ## How it went
 

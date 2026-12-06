@@ -159,7 +159,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Fastest Page View to Click](./practice/sql/fastest-page-view-to-click) | SQL | Hard | 2026-09-21 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Hard | 2026-09-21 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Medium | 2026-09-21 |
-| [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Medium | 2026-09-21 |
+| [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-09-21 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-09-21 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-09-20 |
 | [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-09-19 |
