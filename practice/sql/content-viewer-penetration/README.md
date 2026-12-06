@@ -2,7 +2,7 @@
 
 *What share of the user base has viewed at least one piece of content*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_viewer_penetration)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/content_viewer_penetration)
 
 ## How it went
 

@@ -523,7 +523,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-07-14 |
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-07-14 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-07-14 |
-| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Easy | 2026-07-14 |
+| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-07-14 |
 | [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-07-14 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-07-14 |
 | [Messages From Specific Users](./practice/sql/messages-from-specific-users) | SQL | Easy | 2026-07-14 |
