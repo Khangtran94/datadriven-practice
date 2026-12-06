@@ -2,7 +2,7 @@
 
 *Everyone showed up. Nobody bought anything.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/peak_non_converting_month)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_non_converting_month)
 
 ## How it went
 
