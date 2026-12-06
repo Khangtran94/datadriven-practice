@@ -727,7 +727,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Easy | 2026-07-02 |
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Medium | 2026-07-02 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Easy | 2026-07-02 |
-| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Easy | 2026-07-02 |
+| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-07-02 |
 | [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-07-02 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-07-02 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-07-02 |
