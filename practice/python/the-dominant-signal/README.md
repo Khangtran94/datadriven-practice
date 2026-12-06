@@ -2,7 +2,7 @@
 
 *Hottest items in the transaction log. Ties included.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_dominant_signal)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_dominant_signal)
 
 ## How it went
 
