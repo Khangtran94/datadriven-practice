@@ -2,7 +2,7 @@
 
 *The time between events is the tell.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_space_between)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_space_between)
 
 ## How it went
 
