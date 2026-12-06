@@ -321,7 +321,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Hard | 2026-08-24 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-24 |
 | [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-08-24 |
-| [Engagement Gap](./practice/sql/engagement-gap) | SQL | Medium | 2026-08-24 |
+| [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-24 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-08-24 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-08-24 |
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-08-24 |
