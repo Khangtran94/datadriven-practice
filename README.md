@@ -906,7 +906,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-06-20 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-06-20 |
 | [Push Opens by Platform and Campaign](./practice/sql/push-opens-by-platform-and-campaign) | SQL | Medium | 2026-06-20 |
-| [First Contact](./practice/sql/first-contact) | SQL | Medium | 2026-06-20 |
+| [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-06-20 |
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-06-20 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-06-19 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-06-19 |

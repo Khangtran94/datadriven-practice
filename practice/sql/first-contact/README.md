@@ -2,7 +2,7 @@
 
 *Every user's first hello to an endpoint. Timed.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_contact)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/first_contact)
 
 ## How it went
 
