@@ -2,7 +2,7 @@
 
 *Models that have never been evaluated.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/unreviewed_models)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/unreviewed_models)
 
 ## How it went
 
