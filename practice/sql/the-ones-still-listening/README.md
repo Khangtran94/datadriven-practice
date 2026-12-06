@@ -2,7 +2,7 @@
 
 *A buzz only counts when someone who is still around answers it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_still_listening)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_still_listening)
 
 ## How it went
 
