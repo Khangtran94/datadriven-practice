@@ -2,7 +2,7 @@
 
 *Once is a fluke. Twice is a habit.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/repeat_offenders_of_the_search_bar)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/repeat_offenders_of_the_search_bar)
 
 ## How it went
 
