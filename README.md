@@ -537,7 +537,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Easy | 2026-07-14 |
 | [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-07-14 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Easy | 2026-07-14 |
-| [Price Check](./practice/sql/price-check) | SQL | Easy | 2026-07-14 |
+| [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-07-14 |
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-07-14 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-07-14 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-07-14 |
