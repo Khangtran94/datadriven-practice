@@ -2,7 +2,7 @@
 
 *Negatives cancel negatives - but only if you keep both in view.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_multiplier_rush)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_multiplier_rush)
 
 ## How it went
 

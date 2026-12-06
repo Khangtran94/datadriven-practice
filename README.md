@@ -643,7 +643,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Medium | 2026-07-06 |
 | [The Integer Sieve](./practice/python/the-integer-sieve) | Python | Easy | 2026-07-06 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Easy | 2026-07-05 |
-| [The Multiplier Rush](./practice/python/the-multiplier-rush) | Python | Medium | 2026-07-04 |
+| [The Multiplier Rush](./practice/python/the-multiplier-rush) | Python | Hard | 2026-07-04 |
 | [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Hard | 2026-07-04 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-07-03 |
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-03 |
