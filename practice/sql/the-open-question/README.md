@@ -2,7 +2,7 @@
 
 *Push sent. How many opened?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_open_question)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_open_question)
 
 ## How it went
 
