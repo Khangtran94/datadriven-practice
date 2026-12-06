@@ -2,7 +2,7 @@
 
 *Points on the board, sorted by who earned the most.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_score_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_score_sorter)
 
 ## How it went
 
