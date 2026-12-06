@@ -2,7 +2,7 @@
 
 *Not every ping is honest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/successful_call_volume_per_endpoint)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/successful_call_volume_per_endpoint)
 
 ## How it went
 

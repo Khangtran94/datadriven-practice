@@ -307,7 +307,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-08-24 |
 | [Behind the Fleet](./practice/sql/behind-the-fleet) | SQL | Medium | 2026-08-24 |
 | [The Loudest Voices](./practice/sql/the-loudest-voices) | SQL | Medium | 2026-08-24 |
-| [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Medium | 2026-08-24 |
+| [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Easy | 2026-08-24 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-08-24 |
 | [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Hard | 2026-08-24 |
 | [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-08-24 |
