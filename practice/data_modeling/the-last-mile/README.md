@@ -2,7 +2,7 @@
 
 *Order placed. Now track it to the door.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_last_mile)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_last_mile)
 
 ## How it went
 
