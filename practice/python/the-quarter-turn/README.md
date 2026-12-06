@@ -2,7 +2,7 @@
 
 *One rotation changes everything.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_quarter_turn)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_quarter_turn)
 
 ## How it went
 
