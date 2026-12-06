@@ -2,7 +2,7 @@
 
 *The ad team and the push team never agreed on naming. Find where they secretly meant the same thing.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/two_names_one_campaign)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/two_names_one_campaign)
 
 ## How it went
 
