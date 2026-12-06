@@ -2,7 +2,7 @@
 
 *No email on file. No recent activity. Something smells off.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/missing_email_for_non_active_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/missing_email_for_non_active_users)
 
 ## How it went
 

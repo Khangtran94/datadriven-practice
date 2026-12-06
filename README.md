@@ -525,7 +525,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-07-14 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Easy | 2026-07-14 |
 | [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-07-14 |
-| [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Easy | 2026-07-14 |
+| [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-07-14 |
 | [Messages From Specific Users](./practice/sql/messages-from-specific-users) | SQL | Easy | 2026-07-14 |
 | [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-07-14 |
 | [March Revenue by Customer](./practice/sql/march-revenue-by-customer) | SQL | Easy | 2026-07-14 |
