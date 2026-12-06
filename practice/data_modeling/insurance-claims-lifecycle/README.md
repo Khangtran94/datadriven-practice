@@ -2,7 +2,7 @@
 
 *A claim gets filed. Then it gets complicated. Then it gets reassigned. Then it loops back.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/insurance_claims_lifecycle)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/insurance_claims_lifecycle)
 
 ## How it went
 
