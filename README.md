@@ -420,7 +420,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Medium | 2026-07-16 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Easy | 2026-07-16 |
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-07-16 |
-| [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Hard | 2026-07-16 |
+| [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Medium | 2026-07-16 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-07-16 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-07-16 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-07-16 |

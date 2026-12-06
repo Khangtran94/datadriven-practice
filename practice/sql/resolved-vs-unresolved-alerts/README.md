@@ -2,7 +2,7 @@
 
 *Resolved versus open. By severity.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/resolved_vs_unresolved_alerts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/resolved_vs_unresolved_alerts)
 
 ## How it went
 
