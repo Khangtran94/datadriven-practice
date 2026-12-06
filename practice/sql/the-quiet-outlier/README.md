@@ -2,7 +2,7 @@
 
 *Ignore what the traffic does all day. Find the spike that barely showed up.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_outlier)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_outlier)
 
 ## How it went
 
