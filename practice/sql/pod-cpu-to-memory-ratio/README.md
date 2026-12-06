@@ -2,7 +2,7 @@
 
 *CPU versus memory. Resource efficiency.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/pod_cpu_to_memory_ratio)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/pod_cpu_to_memory_ratio)
 
 ## How it went
 
