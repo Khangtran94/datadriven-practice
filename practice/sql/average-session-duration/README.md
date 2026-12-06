@@ -2,7 +2,7 @@
 
 *How long do users actually stay?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_session_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_session_duration)
 
 ## How it went
 
