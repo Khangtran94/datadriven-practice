@@ -2,7 +2,7 @@
 
 *Among engaged users, which campaigns landed.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/campaign_click_rate)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/campaign_click_rate)
 
 ## How it went
 
