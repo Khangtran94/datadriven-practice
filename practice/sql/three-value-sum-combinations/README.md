@@ -2,7 +2,7 @@
 
 *Pick three. See what they add up to.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/three_value_sum_combinations)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/three_value_sum_combinations)
 
 ## How it went
 
