@@ -330,7 +330,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-08-23 |
 | [Infant Mortality](./practice/sql/infant-mortality) | SQL | Hard | 2026-08-20 |
 | [The Overwritten Hour](./practice/python/the-overwritten-hour) | Python | Medium | 2026-08-20 |
-| [Price Rank](./practice/sql/price-rank) | SQL | Medium | 2026-08-18 |
+| [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-08-18 |
 | [The Tally Counter](./practice/python/the-tally-counter) | Python | Easy | 2026-08-17 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-08-17 |
 | [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Medium | 2026-08-17 |
