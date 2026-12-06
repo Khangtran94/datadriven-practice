@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-09-27 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Easy | 2026-09-27 |
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Medium | 2026-09-26 |
-| [The Spaces Between](./practice/python/the-spaces-between) | Python | Medium | 2026-09-26 |
+| [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-09-26 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-09-26 |
 | [Group Average](./practice/python/group-average) | Python | Easy | 2026-09-25 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-09-25 |
