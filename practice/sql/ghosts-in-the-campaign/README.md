@@ -2,7 +2,7 @@
 
 *The holiday sale campaign. How did it do?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/ghosts_in_the_campaign)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/ghosts_in_the_campaign)
 
 ## How it went
 

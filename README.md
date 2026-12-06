@@ -575,7 +575,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Medium | 2026-07-09 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-07 |
-| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-07-07 |
+| [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-07-07 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-07 |
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-07-07 |
 | [Average Session Duration](./practice/sql/average-session-duration) | SQL | Hard | 2026-07-07 |
