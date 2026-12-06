@@ -2,7 +2,7 @@
 
 *One day of the week wins on signups.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/most_popular_signup_day)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/most_popular_signup_day)
 
 ## How it went
 
