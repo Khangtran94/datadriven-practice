@@ -2,7 +2,7 @@
 
 *Roll it back, then nail the next one.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/back_from_the_brink)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/back_from_the_brink)
 
 ## How it went
 
