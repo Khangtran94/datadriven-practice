@@ -462,7 +462,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-07-16 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-07-16 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-07-16 |
-| [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Medium | 2026-07-16 |
+| [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-07-16 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-07-16 |
 | [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-07-16 |
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Hard | 2026-07-16 |

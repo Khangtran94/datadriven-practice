@@ -2,7 +2,7 @@
 
 *Every provider sent an invoice. Every month tells a different story.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_cloud_bill)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_cloud_bill)
 
 ## How it went
 
