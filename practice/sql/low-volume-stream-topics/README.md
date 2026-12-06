@@ -2,7 +2,7 @@
 
 *Quiet topics in the stream.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/low_volume_stream_topics)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_volume_stream_topics)
 
 ## How it went
 
