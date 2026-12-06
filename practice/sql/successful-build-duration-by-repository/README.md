@@ -2,7 +2,7 @@
 
 *CI throughput, repo by repo.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/successful_build_duration_by_repository)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/successful_build_duration_by_repository)
 
 ## How it went
 
