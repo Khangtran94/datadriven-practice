@@ -2,7 +2,7 @@
 
 *Some products never moved a single unit. They still belong on the report.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/what_the_shelf_never_sold)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/what_the_shelf_never_sold)
 
 ## How it went
 
