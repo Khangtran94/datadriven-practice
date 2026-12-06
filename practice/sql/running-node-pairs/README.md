@@ -2,7 +2,7 @@
 
 *Two servers, same region, both alive.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/running_node_pairs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/running_node_pairs)
 
 ## How it went
 
