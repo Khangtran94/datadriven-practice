@@ -2,7 +2,7 @@
 
 *iOS engagement, device by device.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/ios_sessions_by_device_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/ios_sessions_by_device_type)
 
 ## How it went
 
