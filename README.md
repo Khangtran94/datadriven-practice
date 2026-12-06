@@ -1025,7 +1025,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-05-19 |
 | [Titles Ending With S](./practice/sql/titles-ending-with-s) | SQL | Easy | 2026-05-19 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-05-18 |
-| [The Above Average](./practice/sql/the-above-average) | SQL | Medium | 2026-05-18 |
+| [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-05-18 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-05-14 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |
 
