@@ -2,7 +2,7 @@
 
 *Success, failure, rollback - side by side.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/deploy_outcomes_by_service)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/deploy_outcomes_by_service)
 
 ## How it went
 
