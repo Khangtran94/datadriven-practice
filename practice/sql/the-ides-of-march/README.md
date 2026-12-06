@@ -2,7 +2,7 @@
 
 *Every endpoint has one March it would rather forget.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ides_of_march)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ides_of_march)
 
 ## How it went
 
