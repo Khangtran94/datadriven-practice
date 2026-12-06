@@ -410,7 +410,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Medium | 2026-07-17 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Medium | 2026-07-17 |
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-07-17 |
-| [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Easy | 2026-07-17 |
+| [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-07-17 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-07-17 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-07-16 |

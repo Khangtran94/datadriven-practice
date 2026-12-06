@@ -2,7 +2,7 @@
 
 *Key days. Key event volumes.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/event_count_on_key_days)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/event_count_on_key_days)
 
 ## How it went
 
