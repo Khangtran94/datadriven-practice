@@ -243,7 +243,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Committers in 2025](./practice/sql/top-committers-in-year-1) | SQL | Medium | 2026-08-31 |
 | [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-08-31 |
 | [Top Active Senders per Channel](./practice/sql/top-active-senders-per-channel) | SQL | Medium | 2026-08-31 |
-| [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Medium | 2026-08-31 |
+| [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-08-31 |
 | [The Biggest Fish](./practice/sql/the-biggest-fish) | SQL | Medium | 2026-08-31 |
 | [Top 2 Callers per Endpoint](./practice/sql/top-2-callers-per-endpoint) | SQL | Hard | 2026-08-31 |
 | [Top Earner Per Campaign](./practice/sql/top-earner-per-campaign) | SQL | Hard | 2026-08-31 |

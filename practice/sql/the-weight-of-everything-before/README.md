@@ -2,7 +2,7 @@
 
 *Every purchase carries the ones that came before it. Trace the climb.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_everything_before)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_everything_before)
 
 ## How it went
 
