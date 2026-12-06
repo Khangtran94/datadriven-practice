@@ -2,7 +2,7 @@
 
 *Customers move, products relaunch, and some stores have no address. Reshape the tables so nothing gets forgotten.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/every_line_remembered)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/every_line_remembered)
 
 ## How it went
 

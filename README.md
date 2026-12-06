@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Easy | 2026-11-01 |
 | [Average Sessions Per User](./practice/spark/average-sessions-per-user) | Spark | Hard | 2026-10-31 |
 | [The Roster](./practice/spark/the-roster) | Spark | Easy | 2026-10-31 |
-| [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Medium | 2026-10-31 |
+| [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-10-31 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
 | [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-10-29 |
 | [Metric Definition Reverse Engineering](./practice/data_modeling/metric-definition-reverse-engineering) | Data Modeling | Medium | 2026-10-29 |
