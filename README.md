@@ -836,7 +836,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Super Reviewers](./practice/sql/super-reviewers) | SQL | Medium | 2026-06-23 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-06-23 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-06-23 |
-| [Who's Looking](./practice/sql/who-s-looking) | SQL | Easy | 2026-06-23 |
+| [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-06-23 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-06-23 |
 | [The Elevator Trace](./practice/python/the-elevator-trace) | Python | Medium | 2026-06-23 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-06-23 |
