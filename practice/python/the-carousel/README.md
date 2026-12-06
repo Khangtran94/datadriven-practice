@@ -2,7 +2,7 @@
 
 *Keep moving, same ride.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_carousel)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_carousel)
 
 ## How it went
 
