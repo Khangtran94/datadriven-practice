@@ -2,7 +2,7 @@
 
 *The storage nodes hold the critical data.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/storage_node_lookup)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/storage_node_lookup)
 
 ## How it went
 
