@@ -747,7 +747,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-06-30 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-06-30 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-06-30 |
-| [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Medium | 2026-06-30 |
+| [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-06-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Easy | 2026-06-30 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-06-30 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-06-30 |

@@ -2,7 +2,7 @@
 
 *Every provider has a top-line cost. Find the one right behind it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/in_the_shadow_of_the_peak)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/in_the_shadow_of_the_peak)
 
 ## How it went
 
