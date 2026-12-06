@@ -2,7 +2,7 @@
 
 *Broken down by region. Broken down by type.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/nodes_by_region_and_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/nodes_by_region_and_type)
 
 ## How it went
 
