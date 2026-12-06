@@ -2,7 +2,7 @@
 
 *The 10 endpoints nobody wants to call.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_10_slowest_endpoints)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_10_slowest_endpoints)
 
 ## How it went
 
