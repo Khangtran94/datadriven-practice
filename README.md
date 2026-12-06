@@ -697,7 +697,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Hard | 2026-07-02 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Easy | 2026-07-02 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-07-02 |
-| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Medium | 2026-07-02 |
+| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-07-02 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-07-02 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-07-02 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-07-02 |
