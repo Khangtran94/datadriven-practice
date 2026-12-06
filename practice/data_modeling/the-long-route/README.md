@@ -2,7 +2,7 @@
 
 *A package splits, reroutes, and (maybe) arrives.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_long_route)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_long_route)
 
 ## How it went
 
