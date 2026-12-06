@@ -2,7 +2,7 @@
 
 *A clean roster for the all-hands.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/filtered_user_roster)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/filtered_user_roster)
 
 ## How it went
 
