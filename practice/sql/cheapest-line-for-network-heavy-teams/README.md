@@ -2,7 +2,7 @@
 
 *Among the network spenders, the smallest single line.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/cheapest_line_for_network_heavy_teams)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/cheapest_line_for_network_heavy_teams)
 
 ## How it went
 
