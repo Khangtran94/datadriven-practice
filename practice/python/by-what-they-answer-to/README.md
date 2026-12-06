@@ -2,7 +2,7 @@
 
 *Every name reports to its first letter. Sort the roll call as it comes in.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/by_what_they_answer_to)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/by_what_they_answer_to)
 
 ## How it went
 
