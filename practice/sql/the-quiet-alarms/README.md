@@ -2,7 +2,7 @@
 
 *Low severity. High volume. Worth a look.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_quiet_alarms)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_alarms)
 
 ## How it went
 

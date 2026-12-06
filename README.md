@@ -776,7 +776,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Medium | 2026-06-29 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-06-29 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-06-29 |
-| [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Medium | 2026-06-29 |
+| [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-06-29 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-06-29 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-06-29 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-06-29 |
