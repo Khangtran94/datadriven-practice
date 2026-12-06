@@ -541,7 +541,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Power Users](./practice/sql/power-users) | SQL | Medium | 2026-07-14 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Easy | 2026-07-14 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-07-14 |
-| [Product Transaction Counts](./practice/sql/product-transaction-counts) | SQL | Medium | 2026-07-14 |
+| [Product Transaction Counts](./practice/sql/product-transaction-counts) | SQL | Easy | 2026-07-14 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-07-14 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-07-14 |

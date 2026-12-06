@@ -2,7 +2,7 @@
 
 *Show how many transactions each product has, sorted by product ID.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/product_transaction_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_transaction_counts)
 
 ## How it went
 
