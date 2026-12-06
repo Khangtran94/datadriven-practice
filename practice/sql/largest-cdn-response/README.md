@@ -2,7 +2,7 @@
 
 *One edge location served something massive.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/largest_cdn_response)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/largest_cdn_response)
 
 ## How it went
 

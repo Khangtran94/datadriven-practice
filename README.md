@@ -386,7 +386,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Hard | 2026-07-21 |
 | [Best Accuracy to Training Time Ratio](./practice/sql/best-accuracy-to-training-time-ratio) | SQL | Medium | 2026-07-21 |
 | [Not All Fires Are Equal](./practice/sql/not-all-fires-are-equal) | SQL | Medium | 2026-07-21 |
-| [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Hard | 2026-07-21 |
+| [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-07-21 |
 | [The Shape of a Day](./practice/sql/the-shape-of-a-day) | SQL | Medium | 2026-07-21 |
 | [The Slow Lane](./practice/sql/the-slow-lane) | SQL | Hard | 2026-07-21 |
 | [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-07-21 |
