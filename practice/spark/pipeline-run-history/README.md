@@ -2,7 +2,7 @@
 
 *The lineage trail.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/pipeline_run_history)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/pipeline_run_history)
 
 ## How it went
 
