@@ -2,7 +2,7 @@
 
 *Timeout warnings. The postmortem trail.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/timeout_warning_logs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/timeout_warning_logs)
 
 ## How it went
 
