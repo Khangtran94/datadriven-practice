@@ -2,7 +2,7 @@
 
 *Every minute tracked. Every app accounted for.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/open_threads)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/open_threads)
 
 ## How it went
 
