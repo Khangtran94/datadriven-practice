@@ -2,7 +2,7 @@
 
 *Which error-service pair triggered the most resolved incidents*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_error_service_pair)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_error_service_pair)
 
 ## How it went
 
