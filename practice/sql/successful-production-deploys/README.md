@@ -2,7 +2,7 @@
 
 *The slowest rollouts speak first.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/successful_production_deploys)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/successful_production_deploys)
 
 ## How it went
 

@@ -761,7 +761,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-06-30 |
 | [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Easy | 2026-06-30 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-06-30 |
-| [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Easy | 2026-06-30 |
+| [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-06-30 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-06-30 |
 | [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-06-30 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-06-30 |
