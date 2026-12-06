@@ -2,7 +2,7 @@
 
 *Peak cost, team by team.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/highest_cost_per_team)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/highest_cost_per_team)
 
 ## How it went
 
