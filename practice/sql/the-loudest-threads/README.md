@@ -2,7 +2,7 @@
 
 *The code reviews that started a debate.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_threads)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_threads)
 
 ## How it went
 

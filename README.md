@@ -623,7 +623,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-07-07 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-07-07 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-07 |
-| [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Medium | 2026-07-07 |
+| [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-07-07 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-07-07 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-07-07 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-07-07 |
