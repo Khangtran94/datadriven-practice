@@ -858,7 +858,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-06-22 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-06-22 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-06-22 |
-| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Easy | 2026-06-22 |
+| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-06-22 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-06-22 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-06-22 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-06-22 |
