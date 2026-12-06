@@ -1005,7 +1005,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Double Vision](./practice/sql/double-vision) | SQL | Easy | 2026-05-25 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-05-25 |
 | [The Customer Who Changed](./practice/data_modeling/the-customer-who-changed) | Data Modeling | Hard | 2026-05-25 |
-| [Top Shelf](./practice/sql/top-shelf) | SQL | Easy | 2026-05-23 |
+| [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-05-23 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-05-22 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-05-22 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-05-22 |
