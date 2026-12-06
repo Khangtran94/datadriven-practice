@@ -607,7 +607,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-07-07 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-07-07 |
 | [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-07-07 |
-| [Products Without Sales](./practice/sql/products-without-sales) | SQL | Easy | 2026-07-07 |
+| [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-07-07 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-07-07 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-07-07 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-07-07 |

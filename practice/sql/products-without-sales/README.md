@@ -2,7 +2,7 @@
 
 *Listed but never sold.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/products_without_sales)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/products_without_sales)
 
 ## How it went
 
