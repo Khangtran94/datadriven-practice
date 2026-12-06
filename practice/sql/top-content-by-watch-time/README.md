@@ -2,7 +2,7 @@
 
 *Some content holds attention. Others get skipped.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_content_by_watch_time)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_content_by_watch_time)
 
 ## How it went
 
