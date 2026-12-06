@@ -2,7 +2,7 @@
 
 *Some months only looked busier. Find the ones that truly varied.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_2_active_push_days)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_2_active_push_days)
 
 ## How it went
 
