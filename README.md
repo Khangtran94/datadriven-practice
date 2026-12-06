@@ -831,7 +831,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
 | [Hottest Regions by CPU](./practice/sql/hottest-regions-by-cpu) | SQL | Medium | 2026-06-23 |
 | [Satisfaction by Platform](./practice/spark/satisfaction-by-platform) | Spark | Medium | 2026-06-23 |
-| [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Medium | 2026-06-23 |
+| [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-06-23 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-06-23 |
 | [Super Reviewers](./practice/sql/super-reviewers) | SQL | Hard | 2026-06-23 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-06-23 |

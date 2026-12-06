@@ -2,7 +2,7 @@
 
 *The rubric only pays in whole points.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/satisfaction_by_platform)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/satisfaction_by_platform)
 
 ## How it went
 
