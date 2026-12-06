@@ -2,7 +2,7 @@
 
 *They want a total. Give them the right schema first.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/a_number_for_the_seller)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/a_number_for_the_seller)
 
 ## How it went
 
