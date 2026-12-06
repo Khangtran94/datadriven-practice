@@ -2,7 +2,7 @@
 
 *Same services, same checks, same problems.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_usual_suspects)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_usual_suspects)
 
 ## How it went
 
