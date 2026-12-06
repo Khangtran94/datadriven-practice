@@ -2,7 +2,7 @@
 
 *Millions of clicks, mostly anonymous.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_anonymous_majority)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_anonymous_majority)
 
 ## How it went
 

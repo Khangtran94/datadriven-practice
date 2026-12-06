@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Metric Definition Reverse Engineering](./practice/data_modeling/metric-definition-reverse-engineering) | Data Modeling | Hard | 2026-10-29 |
 | [The League With Too Many Loyalties](./practice/data_modeling/the-league-with-too-many-loyalties) | Data Modeling | Hard | 2026-10-29 |
 | [Who Comes Back](./practice/data_modeling/who-comes-back) | Data Modeling | Medium | 2026-10-29 |
-| [The Anonymous Majority](./practice/data_modeling/the-anonymous-majority) | Data Modeling | Medium | 2026-10-28 |
+| [The Anonymous Majority](./practice/data_modeling/the-anonymous-majority) | Data Modeling | Easy | 2026-10-28 |
 | [Property Booking Platform](./practice/data_modeling/property-booking-platform) | Data Modeling | Medium | 2026-10-28 |
 | [Top 10 Model Accuracies](./practice/spark/top-10-model-accuracies) | Spark | Medium | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
