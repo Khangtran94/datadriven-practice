@@ -2,7 +2,7 @@
 
 *How many builds came from merges?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_merge_counter)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_merge_counter)
 
 ## How it went
 
