@@ -2,7 +2,7 @@
 
 *Some pods never restart. That could mean anything.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_stable_and_the_restless)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_stable_and_the_restless)
 
 ## How it went
 
