@@ -2,7 +2,7 @@
 
 *Who triggered what, and where?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/builds_per_author_per_branch)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/builds_per_author_per_branch)
 
 ## How it went
 

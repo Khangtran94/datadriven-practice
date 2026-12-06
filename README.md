@@ -689,7 +689,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-02 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-07-02 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-07-02 |
-| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Medium | 2026-07-02 |
+| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-07-02 |
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-07-02 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-07-02 |
