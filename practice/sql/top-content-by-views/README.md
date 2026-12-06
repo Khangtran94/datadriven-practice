@@ -2,7 +2,7 @@
 
 *Top five content items by views.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_content_by_views)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_content_by_views)
 
 ## How it went
 
