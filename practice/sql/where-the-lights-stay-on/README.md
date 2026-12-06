@@ -2,7 +2,7 @@
 
 *Every region promises reliability. See which ones keep it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_lights_stay_on)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_lights_stay_on)
 
 ## How it went
 
