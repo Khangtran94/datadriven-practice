@@ -682,7 +682,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-02 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-07-02 |
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-07-02 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Easy | 2026-07-02 |
+| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-07-02 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-07-02 |
 | [Least Viewed Content](./practice/sql/least-viewed-content) | SQL | Medium | 2026-07-02 |
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-07-02 |

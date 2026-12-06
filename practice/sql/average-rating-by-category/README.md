@@ -2,7 +2,7 @@
 
 *Category ratings. Some shine, some don't.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_rating_by_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_rating_by_category)
 
 ## How it went
 
