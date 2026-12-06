@@ -2,7 +2,7 @@
 
 *Attribute transactions to earliest touchpoint*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/first_interaction_credit)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_interaction_credit)
 
 ## How it went
 
