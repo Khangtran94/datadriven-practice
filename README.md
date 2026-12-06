@@ -415,7 +415,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-07-16 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-07-16 |
-| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-07-16 |
+| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-07-16 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-07-16 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-07-16 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-07-16 |
