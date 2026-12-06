@@ -2,7 +2,7 @@
 
 *Some endpoints carry the product. Others are barely touched.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/who_s_holding_up_traffic)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/who_s_holding_up_traffic)
 
 ## How it went
 

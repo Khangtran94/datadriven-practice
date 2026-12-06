@@ -732,7 +732,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-07-02 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-07-02 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Easy | 2026-07-02 |
-| [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Medium | 2026-07-02 |
+| [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Hard | 2026-07-02 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-07-02 |
 | [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Hard | 2026-07-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-07-02 |
