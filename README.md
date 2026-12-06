@@ -995,7 +995,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-05-29 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-05-28 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-05-26 |
-| [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-05-25 |
+| [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-05-25 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-05-25 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-05-25 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-05-25 |
