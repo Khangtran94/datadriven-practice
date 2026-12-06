@@ -2,7 +2,7 @@
 
 *Every quarter, a few names hold up the whole line. Name them.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_who_carry_us)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_carry_us)
 
 ## How it went
 
