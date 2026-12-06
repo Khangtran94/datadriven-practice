@@ -2,7 +2,7 @@
 
 *The bestsellers. By volume.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_products_by_quantity_sold)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_products_by_quantity_sold)
 
 ## How it went
 

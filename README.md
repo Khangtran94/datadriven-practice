@@ -450,7 +450,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Medium | 2026-07-16 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Easy | 2026-07-16 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-07-16 |
-| [Top Products by Quantity Sold](./practice/sql/top-products-by-quantity-sold) | SQL | Medium | 2026-07-16 |
+| [Top Products by Quantity Sold](./practice/sql/top-products-by-quantity-sold) | SQL | Easy | 2026-07-16 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-07-16 |
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-07-16 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-07-16 |
