@@ -2,7 +2,7 @@
 
 *Good code handles failure as gracefully as success.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_exception_handler)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_exception_handler)
 
 ## How it went
 
