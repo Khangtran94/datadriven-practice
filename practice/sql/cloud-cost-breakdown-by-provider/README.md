@@ -2,7 +2,7 @@
 
 *Cloud costs, provider by provider.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/cloud_cost_breakdown_by_provider)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/cloud_cost_breakdown_by_provider)
 
 ## How it went
 
