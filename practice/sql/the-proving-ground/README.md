@@ -2,7 +2,7 @@
 
 *One team, one framework. Let the accuracy numbers decide.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_proving_ground)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_proving_ground)
 
 ## How it went
 
