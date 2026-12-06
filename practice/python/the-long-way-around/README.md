@@ -2,7 +2,7 @@
 
 *Anyone can call the function. Order it by hand.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_long_way_around)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_way_around)
 
 ## How it went
 
