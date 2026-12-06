@@ -2,7 +2,7 @@
 
 *First impressions are formatted carefully.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/greeting_formatter_class)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/greeting_formatter_class)
 
 ## How it went
 

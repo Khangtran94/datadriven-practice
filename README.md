@@ -102,7 +102,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Medium | 2026-10-05 |
 | [Non-Bot Acknowledged Alerts](./practice/spark/non-bot-acknowledged-alerts) | Spark | Easy | 2026-10-03 |
 | [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-10-02 |
-| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Easy | 2026-10-02 |
+| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-09-30 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-09-30 |
