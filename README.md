@@ -722,7 +722,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-07-02 |
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Easy | 2026-07-02 |
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-07-02 |
-| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Medium | 2026-07-02 |
+| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-07-02 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-07-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-07-02 |
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-07-02 |

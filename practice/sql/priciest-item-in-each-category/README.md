@@ -2,7 +2,7 @@
 
 *Every aisle has a ceiling. Find who sits on it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/priciest_item_in_each_category)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/priciest_item_in_each_category)
 
 ## How it went
 
