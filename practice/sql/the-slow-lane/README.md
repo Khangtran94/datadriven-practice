@@ -2,7 +2,7 @@
 
 *Peak API load. The slow endpoints.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_slow_lane)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_slow_lane)
 
 ## How it went
 
