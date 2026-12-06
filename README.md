@@ -543,7 +543,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-07-14 |
 | [Product Transaction Counts](./practice/sql/product-transaction-counts) | SQL | Medium | 2026-07-14 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-07-14 |
-| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Easy | 2026-07-14 |
+| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-07-14 |
 | [The Spender Leaderboard](./practice/sql/the-spender-leaderboard) | SQL | Medium | 2026-07-13 |
 | [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-07-13 |

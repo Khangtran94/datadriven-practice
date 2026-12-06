@@ -2,7 +2,7 @@
 
 *Which departments are winning on satisfaction?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/peak_satisfaction)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/peak_satisfaction)
 
 ## How it went
 
