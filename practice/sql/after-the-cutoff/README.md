@@ -2,7 +2,7 @@
 
 *The calendar turned but prod kept moving. See which services never stopped shipping.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/after_the_cutoff)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/after_the_cutoff)
 
 ## How it went
 

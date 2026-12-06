@@ -724,7 +724,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-07-02 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Medium | 2026-07-02 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-07-02 |
-| [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Easy | 2026-07-02 |
+| [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-07-02 |
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-07-02 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-07-02 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-07-02 |
