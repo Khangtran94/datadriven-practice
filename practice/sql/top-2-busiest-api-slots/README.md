@@ -2,7 +2,7 @@
 
 *2 time slots per week. The busiest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_2_busiest_api_slots)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_2_busiest_api_slots)
 
 ## How it went
 
