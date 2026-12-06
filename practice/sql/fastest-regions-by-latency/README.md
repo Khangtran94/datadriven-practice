@@ -2,7 +2,7 @@
 
 *The fastest regions. Benchmarked.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/fastest_regions_by_latency)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/fastest_regions_by_latency)
 
 ## How it went
 
