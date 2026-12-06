@@ -2,7 +2,7 @@
 
 *Millions of matches. The leaderboard refreshes in 15 minutes.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/multiplayer_game_match_history)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/multiplayer_game_match_history)
 
 ## How it went
 
