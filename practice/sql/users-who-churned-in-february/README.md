@@ -2,7 +2,7 @@
 
 *Gone in February.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/users_who_churned_in_february)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_who_churned_in_february)
 
 ## How it went
 

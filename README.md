@@ -303,7 +303,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
 | [The Address That Changed](./practice/sql/the-address-that-changed) | SQL | Hard | 2026-08-24 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-08-24 |
-| [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Hard | 2026-08-24 |
+| [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-08-24 |
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-08-24 |
 | [Behind the Fleet](./practice/sql/behind-the-fleet) | SQL | Medium | 2026-08-24 |
 | [The Loudest Voices](./practice/sql/the-loudest-voices) | SQL | Medium | 2026-08-24 |
