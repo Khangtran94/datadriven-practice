@@ -2,7 +2,7 @@
 
 *Two top callers per endpoint.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_2_callers_per_endpoint)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_2_callers_per_endpoint)
 
 ## How it went
 
