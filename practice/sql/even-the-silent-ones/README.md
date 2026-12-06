@@ -2,7 +2,7 @@
 
 *The quietest accounts still belong in the numbers.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/even_the_silent_ones)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/even_the_silent_ones)
 
 ## How it went
 
