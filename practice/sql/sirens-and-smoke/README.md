@@ -2,7 +2,7 @@
 
 *Stale alerts. Still ringing.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/sirens_and_smoke)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/sirens_and_smoke)
 
 ## How it went
 

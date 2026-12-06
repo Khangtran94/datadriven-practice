@@ -435,7 +435,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-07-16 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-07-16 |
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Easy | 2026-07-16 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-07-16 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-07-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-07-16 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-07-16 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-07-16 |
