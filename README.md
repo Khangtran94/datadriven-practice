@@ -661,7 +661,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Easy | 2026-07-03 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-07-02 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-07-02 |
-| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-07-02 |
+| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-07-02 |
 | [Max Value Per Location](./practice/sql/max-value-per-location) | SQL | Easy | 2026-07-02 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-07-02 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-07-02 |
