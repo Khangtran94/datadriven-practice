@@ -998,7 +998,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-05-25 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-05-25 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-05-25 |
-| [Above Average](./practice/sql/above-average) | SQL | Easy | 2026-05-25 |
+| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-05-25 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-05-25 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-05-25 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-05-25 |
