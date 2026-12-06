@@ -755,7 +755,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-06-30 |
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-06-30 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-06-30 |
-| [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Medium | 2026-06-30 |
+| [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-06-30 |
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Hard | 2026-06-30 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-06-30 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-06-30 |
