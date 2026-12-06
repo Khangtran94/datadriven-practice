@@ -2,7 +2,7 @@
 
 *Every reply is an edge. Draw it both ways.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/symmetric_reply_network)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/symmetric_reply_network)
 
 ## How it went
 
