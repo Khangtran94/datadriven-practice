@@ -2,7 +2,7 @@
 
 *Some days are noisier than others.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_noise_lives)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_noise_lives)
 
 ## How it went
 
