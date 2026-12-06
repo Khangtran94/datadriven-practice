@@ -2,7 +2,7 @@
 
 *A single dip resets the clock. Find the longest the machine held steady.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/unbroken)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/unbroken)
 
 ## How it went
 
