@@ -2,7 +2,7 @@
 
 *Some events span seasons.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_perennials)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_perennials)
 
 ## How it went
 
