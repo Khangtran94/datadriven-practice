@@ -2,7 +2,7 @@
 
 *Duplicated messages from the alerts topic.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/duplicated_user_event_messages)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/duplicated_user_event_messages)
 
 ## How it went
 
