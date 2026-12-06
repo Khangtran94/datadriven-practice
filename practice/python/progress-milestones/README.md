@@ -2,7 +2,7 @@
 
 *Progress at every 10% increment. Keep the receipts.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/progress_milestones)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/progress_milestones)
 
 ## How it went
 
