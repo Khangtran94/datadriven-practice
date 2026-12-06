@@ -2,7 +2,7 @@
 
 *Who is underperforming and who is excelling?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/department_snapshot)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/department_snapshot)
 
 ## How it went
 

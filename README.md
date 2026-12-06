@@ -943,7 +943,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Medium | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-06-12 |
-| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Medium | 2026-06-12 |
+| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-06-12 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-06-12 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-06-12 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-06-12 |
