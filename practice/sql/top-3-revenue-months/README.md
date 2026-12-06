@@ -2,7 +2,7 @@
 
 *The 3 best months on record.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_3_revenue_months)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_3_revenue_months)
 
 ## How it went
 
