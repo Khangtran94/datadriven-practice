@@ -2,7 +2,7 @@
 
 *They came back and bought again.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/returning_buyers)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/returning_buyers)
 
 ## How it went
 
