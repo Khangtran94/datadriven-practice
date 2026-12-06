@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Total Cost by Category](./practice/spark/total-cost-by-category) | Spark | Easy | 2026-09-29 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
 | [Disabled Feature Flags](./practice/spark/disabled-feature-flags) | Spark | Easy | 2026-09-28 |
-| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-09-27 |
+| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-09-27 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-09-27 |
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Hard | 2026-09-26 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-09-26 |

@@ -2,7 +2,7 @@
 
 *One string hides a street, a city, a state, and a zip.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_address_surgeon)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_address_surgeon)
 
 ## How it went
 
