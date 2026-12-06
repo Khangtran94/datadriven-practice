@@ -886,7 +886,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-06-22 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-06-22 |
 | [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-06-22 |
-| [Quality Gate](./practice/python/quality-gate) | Python | Easy | 2026-06-22 |
+| [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-06-22 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-06-22 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-06-22 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-06-22 |
