@@ -2,7 +2,7 @@
 
 *13 weeks. This is how the team spent them.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/q_by_q)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/q_by_q)
 
 ## How it went
 
