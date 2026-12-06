@@ -2,7 +2,7 @@
 
 *One signup window. One cohort. Who joined the club?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/february_year_2_signups)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/february_year_2_signups)
 
 ## How it went
 
