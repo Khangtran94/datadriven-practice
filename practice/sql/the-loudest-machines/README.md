@@ -2,7 +2,7 @@
 
 *Every server keeps a diary. Find the ones that never stop writing.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_machines)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_machines)
 
 ## How it went
 
