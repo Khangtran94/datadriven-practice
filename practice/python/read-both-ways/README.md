@@ -2,7 +2,7 @@
 
 *Placeholders hide in plain sight. The symmetric ones give themselves away.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/read_both_ways)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/read_both_ways)
 
 ## How it went
 

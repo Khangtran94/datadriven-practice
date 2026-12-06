@@ -106,7 +106,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Medium | 2026-10-01 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-09-30 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-09-30 |
-| [Read Both Ways](./practice/python/read-both-ways) | Python | Easy | 2026-09-30 |
+| [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-09-30 |
 | [Open and Shut](./practice/python/open-and-shut) | Python | Medium | 2026-09-29 |
 | [Total Cost by Category](./practice/spark/total-cost-by-category) | Spark | Easy | 2026-09-29 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
