@@ -2,7 +2,7 @@
 
 *Every slot in the catalog is a bet. See which format keeps winning it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/what_fills_the_feed)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/what_fills_the_feed)
 
 ## How it went
 

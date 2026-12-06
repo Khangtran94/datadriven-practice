@@ -561,7 +561,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Easy | 2026-07-09 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-07-09 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-07-09 |
-| [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Medium | 2026-07-09 |
+| [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-07-09 |
 | [Where the Exports Land](./practice/sql/where-the-exports-land) | SQL | Medium | 2026-07-09 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-07-09 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-07-09 |
