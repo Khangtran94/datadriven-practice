@@ -405,7 +405,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-07-17 |
 | [The Undone](./practice/sql/the-undone) | SQL | Hard | 2026-07-17 |
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Medium | 2026-07-17 |
-| [Completion Rate](./practice/sql/completion-rate) | SQL | Medium | 2026-07-17 |
+| [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-07-17 |
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-07-17 |
 | [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-07-17 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-07-17 |
