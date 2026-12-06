@@ -2,7 +2,7 @@
 
 *The cohort is in. Time to count who made it through the door.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/this_year_s_class)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/this_year_s_class)
 
 ## How it went
 
