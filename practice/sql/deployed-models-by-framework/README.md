@@ -2,7 +2,7 @@
 
 *Which frameworks are actually in production?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/deployed_models_by_framework)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/deployed_models_by_framework)
 
 ## How it went
 

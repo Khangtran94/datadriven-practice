@@ -568,7 +568,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-07-09 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-07-09 |
-| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Easy | 2026-07-09 |
+| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-07-09 |
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-07-09 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-07-09 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-07-09 |
