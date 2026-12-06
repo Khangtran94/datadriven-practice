@@ -2,7 +2,7 @@
 
 *More builds than commits. Something is off.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/repos_with_more_builds_than_commits)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/repos_with_more_builds_than_commits)
 
 ## How it went
 
