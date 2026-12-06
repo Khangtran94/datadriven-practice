@@ -2,7 +2,7 @@
 
 *Half the data. The first half.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_half_of_page_views)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/first_half_of_page_views)
 
 ## How it went
 
