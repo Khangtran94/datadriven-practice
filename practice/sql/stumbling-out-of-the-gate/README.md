@@ -2,7 +2,7 @@
 
 *Some model versions never recover from a bad opening run.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/stumbling_out_of_the_gate)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/stumbling_out_of_the_gate)
 
 ## How it went
 

@@ -268,7 +268,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-08-27 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Medium | 2026-08-26 |
 | [Going Once](./practice/sql/going-once) | SQL | Medium | 2026-08-26 |
-| [Stumbling Out of the Gate](./practice/sql/stumbling-out-of-the-gate) | SQL | Medium | 2026-08-26 |
+| [Stumbling Out of the Gate](./practice/sql/stumbling-out-of-the-gate) | SQL | Hard | 2026-08-26 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-08-26 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-08-26 |
 | [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-08-26 |
