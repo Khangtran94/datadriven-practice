@@ -2,7 +2,7 @@
 
 *Reps, sets, streaks, and personal bests. Gym rats love their stats.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/personal_best)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/personal_best)
 
 ## How it went
 
