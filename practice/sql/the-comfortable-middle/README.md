@@ -2,7 +2,7 @@
 
 *Above average but not extreme.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_comfortable_middle)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_comfortable_middle)
 
 ## How it went
 
