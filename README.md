@@ -556,7 +556,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-07-09 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-07-09 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Easy | 2026-07-09 |
-| [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Easy | 2026-07-09 |
+| [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-07-09 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-07-09 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-07-09 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-07-09 |
