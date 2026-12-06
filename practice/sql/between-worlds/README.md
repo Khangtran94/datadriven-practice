@@ -2,7 +2,7 @@
 
 *iOS today, Android tomorrow.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/between_worlds)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/between_worlds)
 
 ## How it went
 
