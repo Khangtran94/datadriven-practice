@@ -2,7 +2,7 @@
 
 *Mobile versus desktop. Who stays longer?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/mobile_vs_desktop_session_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/mobile_vs_desktop_session_duration)
 
 ## How it went
 
