@@ -869,7 +869,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-06-22 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Easy | 2026-06-22 |
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-06-22 |
-| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Easy | 2026-06-22 |
+| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-06-22 |
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Hard | 2026-06-22 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-06-22 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-06-22 |

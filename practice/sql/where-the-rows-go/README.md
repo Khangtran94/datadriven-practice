@@ -2,7 +2,7 @@
 
 *Every run loses a little on the way. Measure what makes it through.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_rows_go)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_rows_go)
 
 ## How it went
 
