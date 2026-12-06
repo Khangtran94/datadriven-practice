@@ -290,7 +290,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones Who Return](./practice/sql/the-ones-who-return) | SQL | Medium | 2026-08-26 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-08-26 |
 | [Where the Year Leans](./practice/sql/where-the-year-leans) | SQL | Medium | 2026-08-26 |
-| [When It Rains](./practice/sql/when-it-rains) | SQL | Medium | 2026-08-26 |
+| [When It Rains](./practice/sql/when-it-rains) | SQL | Hard | 2026-08-26 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-08-26 |
 | [Quiet Failures](./practice/sql/quiet-failures) | SQL | Medium | 2026-08-26 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-08-26 |

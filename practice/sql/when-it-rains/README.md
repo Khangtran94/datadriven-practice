@@ -2,7 +2,7 @@
 
 *The worst failures never arrive alone.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/when_it_rains)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/when_it_rains)
 
 ## How it went
 
