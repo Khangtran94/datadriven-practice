@@ -2,7 +2,7 @@
 
 *The biggest bills catch every eye. The overspend hiding just beneath them does not.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/below_the_peaks)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/below_the_peaks)
 
 ## How it went
 
