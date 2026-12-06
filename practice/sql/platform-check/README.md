@@ -2,7 +2,7 @@
 
 *When a session drags on, the platform it ran on is the first suspect.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/platform_check)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/platform_check)
 
 ## How it went
 
