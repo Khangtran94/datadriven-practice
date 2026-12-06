@@ -2,7 +2,7 @@
 
 *Five-star listing. Three-star reality.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/property_booking_platform)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/property_booking_platform)
 
 ## How it went
 
