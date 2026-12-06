@@ -1,6 +1,6 @@
 # The Rate That Was
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_rate_that_was)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_rate_that_was)
 
 ## How it went
 
