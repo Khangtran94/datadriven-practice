@@ -2,7 +2,7 @@
 
 *Most models are fine. The bottom 10% are not.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/off_target)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/off_target)
 
 ## How it went
 
