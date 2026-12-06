@@ -2,7 +2,7 @@
 
 *Some hosts wear many hats. Count the machines, not the mentions.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_standing_fleet)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_standing_fleet)
 
 ## How it went
 

@@ -919,7 +919,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Medium | 2026-06-19 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-06-19 |
 | [Unique Visitors](./practice/sql/unique-visitors) | SQL | Easy | 2026-06-19 |
-| [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Easy | 2026-06-19 |
+| [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-06-19 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-06-19 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-06-19 |
 | [The Full Picture](./practice/spark/the-full-picture) | Spark | Hard | 2026-06-19 |
