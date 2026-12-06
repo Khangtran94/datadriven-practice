@@ -2,7 +2,7 @@
 
 *Repeated readings are noise. The value seen a single time is the signal.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/once_and_only_once)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/once_and_only_once)
 
 ## How it went
 

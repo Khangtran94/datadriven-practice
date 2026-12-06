@@ -311,7 +311,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-08-24 |
 | [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Medium | 2026-08-24 |
 | [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Medium | 2026-08-24 |
-| [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Hard | 2026-08-24 |
+| [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-08-24 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-08-24 |
 | [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-08-24 |
 | [Top Regions by High CPU Nodes](./practice/sql/top-regions-by-high-cpu-nodes) | SQL | Easy | 2026-08-24 |
