@@ -793,7 +793,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-06-26 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Medium | 2026-06-26 |
 | [The Blind Multiplier](./practice/python/the-blind-multiplier) | Python | Medium | 2026-06-26 |
-| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Easy | 2026-06-25 |
+| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-06-25 |
 | [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-06-25 |
 | [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-06-25 |
 | [Models With Variable Accuracy](./practice/sql/models-with-variable-accuracy) | SQL | Medium | 2026-06-25 |
