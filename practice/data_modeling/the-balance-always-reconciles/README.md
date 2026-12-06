@@ -2,7 +2,7 @@
 
 *Money out, payments back. The balance has to be exact.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_balance_always_reconciles)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_balance_always_reconciles)
 
 ## How it went
 
