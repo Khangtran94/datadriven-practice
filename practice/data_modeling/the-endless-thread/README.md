@@ -2,7 +2,7 @@
 
 *Follows, likes, replies to replies. It never stops.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_endless_thread)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_endless_thread)
 
 ## How it went
 
