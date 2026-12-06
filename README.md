@@ -863,7 +863,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-06-22 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-06-22 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-06-22 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-06-22 |
+| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-06-22 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-06-22 |
 | [Content Duration Snapshot](./practice/spark/content-duration-snapshot) | Spark | Easy | 2026-06-22 |
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-06-22 |
