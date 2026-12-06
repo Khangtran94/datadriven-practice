@@ -2,7 +2,7 @@
 
 *The fastest build ever. When did it happen?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_one_that_flew)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_one_that_flew)
 
 ## How it went
 
