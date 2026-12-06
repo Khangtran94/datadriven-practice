@@ -2,7 +2,7 @@
 
 *The holidays are coming. See where each category's money moves, month by month.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_rush)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/before_the_rush)
 
 ## How it went
 
