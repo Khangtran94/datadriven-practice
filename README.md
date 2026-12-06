@@ -589,7 +589,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Turned Away](./practice/sql/turned-away) | SQL | Medium | 2026-07-07 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Hard | 2026-07-07 |
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-07-07 |
-| [The Green Light](./practice/sql/the-green-light) | SQL | Easy | 2026-07-07 |
+| [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-07-07 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-07-07 |
 | [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-07-07 |
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-07-07 |

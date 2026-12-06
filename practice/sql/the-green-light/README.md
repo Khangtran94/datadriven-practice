@@ -2,7 +2,7 @@
 
 *Success hides behind a dozen spellings. Find who actually shipped.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_green_light)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_green_light)
 
 ## How it went
 
