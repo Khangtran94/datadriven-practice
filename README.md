@@ -127,7 +127,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Bonus Round](./practice/python/the-bonus-round) | Python | Medium | 2026-09-24 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-24 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-09-24 |
-| [The Order Enforcer](./practice/python/the-order-enforcer) | Python | Easy | 2026-09-24 |
+| [The Order Enforcer](./practice/python/the-order-enforcer) | Python | Medium | 2026-09-24 |
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-09-24 |
 | [The Column Transformer](./practice/python/the-column-transformer) | Python | Hard | 2026-09-24 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-09-24 |
