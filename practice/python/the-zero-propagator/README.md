@@ -2,7 +2,7 @@
 
 *One zero can change the whole picture.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_zero_propagator)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_zero_propagator)
 
 ## How it went
 

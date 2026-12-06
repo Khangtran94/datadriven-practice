@@ -178,7 +178,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Medium | 2026-09-16 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-09-16 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-09-16 |
-| [The Zero Propagator](./practice/python/the-zero-propagator) | Python | Medium | 2026-09-16 |
+| [The Zero Propagator](./practice/python/the-zero-propagator) | Python | Hard | 2026-09-16 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-09-15 |
 | [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-09-15 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-09-14 |
