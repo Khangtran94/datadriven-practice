@@ -2,7 +2,7 @@
 
 *30 days of engagement. Quick snapshot.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/30_day_page_view_counts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/30_day_page_view_counts)
 
 ## How it went
 
