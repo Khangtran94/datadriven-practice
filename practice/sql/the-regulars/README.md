@@ -2,7 +2,7 @@
 
 *Some users drift off after one visit. Find the ones who kept coming back.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_regulars)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_regulars)
 
 ## How it went
 

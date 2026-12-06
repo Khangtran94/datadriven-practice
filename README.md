@@ -672,7 +672,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-07-02 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Medium | 2026-07-02 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Medium | 2026-07-02 |
-| [The Regulars](./practice/sql/the-regulars) | SQL | Hard | 2026-07-02 |
+| [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-07-02 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-07-02 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-07-02 |
 | [Top Users by Session Time](./practice/sql/top-users-by-session-time) | SQL | Easy | 2026-07-02 |
