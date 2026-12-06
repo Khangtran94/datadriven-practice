@@ -2,7 +2,7 @@
 
 *Dollars in, value out. What's the ratio?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cost_efficiency_ratio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cost_efficiency_ratio)
 
 ## How it went
 
