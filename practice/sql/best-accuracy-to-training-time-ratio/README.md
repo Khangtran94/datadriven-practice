@@ -2,7 +2,7 @@
 
 *Fast to train. Accurate too. Which model?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/best_accuracy_to_training_time_ratio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/best_accuracy_to_training_time_ratio)
 
 ## How it went
 
