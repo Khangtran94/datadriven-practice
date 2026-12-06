@@ -2,7 +2,7 @@
 
 *The noisiest services.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/services_with_most_error_occurrences)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/services_with_most_error_occurrences)
 
 ## How it went
 
