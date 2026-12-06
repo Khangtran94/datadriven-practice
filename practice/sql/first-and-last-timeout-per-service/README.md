@@ -2,7 +2,7 @@
 
 *First timeout. Last timeout. Each service.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_and_last_timeout_per_service)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/first_and_last_timeout_per_service)
 
 ## How it went
 

@@ -509,7 +509,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-07-14 |
 | [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Medium | 2026-07-14 |
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Easy | 2026-07-14 |
-| [First and Last Timeout Per Service](./practice/sql/first-and-last-timeout-per-service) | SQL | Medium | 2026-07-14 |
+| [First and Last Timeout Per Service](./practice/sql/first-and-last-timeout-per-service) | SQL | Easy | 2026-07-14 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-07-14 |
 | [The Fast Lane](./practice/sql/the-fast-lane) | SQL | Medium | 2026-07-14 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-07-14 |
