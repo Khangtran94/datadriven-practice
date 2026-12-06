@@ -2,7 +2,7 @@
 
 *Which campaigns are earning their keep?*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/active_campaigns)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/active_campaigns)
 
 ## How it went
 
