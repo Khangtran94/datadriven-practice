@@ -2,7 +2,7 @@
 
 *Volume is earned run by run. Find the jobs that carried the most.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_10_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_10_batch_jobs)
 
 ## How it went
 
