@@ -346,7 +346,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Easy | 2026-08-17 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Easy | 2026-08-17 |
 | [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Easy | 2026-08-17 |
-| [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-08-17 |
+| [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-08-17 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-08-17 |
 | [The Provinces](./practice/sql/the-provinces) | SQL | Easy | 2026-08-17 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-08-17 |
