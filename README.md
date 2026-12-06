@@ -741,7 +741,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-07-02 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-07-02 |
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-07-02 |
-| [Everyone Counts](./practice/sql/everyone-counts) | SQL | Easy | 2026-06-30 |
+| [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-06-30 |
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-06-30 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-06-30 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-06-30 |
