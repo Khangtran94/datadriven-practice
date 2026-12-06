@@ -504,7 +504,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Easy | 2026-07-14 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-07-14 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Medium | 2026-07-14 |
-| [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-07-14 |
+| [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-07-14 |
 | [Monthly Signup Counts](./practice/sql/monthly-signup-counts) | SQL | Easy | 2026-07-14 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-07-14 |
 | [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-07-14 |
