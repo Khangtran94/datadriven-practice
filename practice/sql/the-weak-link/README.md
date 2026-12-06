@@ -2,7 +2,7 @@
 
 *Build failures happen. Which repos break the most?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weak_link)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weak_link)
 
 ## How it went
 
