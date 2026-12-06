@@ -2,7 +2,7 @@
 
 *Not every dollar counts the same. Close the quarter.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_the_cloud)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_the_cloud)
 
 ## How it went
 
