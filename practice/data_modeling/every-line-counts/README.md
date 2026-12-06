@@ -2,7 +2,7 @@
 
 *Every beep at the register. Coupons, returns, all of it.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/every_line_counts)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/every_line_counts)
 
 ## How it went
 

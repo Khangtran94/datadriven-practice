@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Build Success vs Failure by Repo](./practice/spark/build-success-vs-failure-by-repo) | Spark | Medium | 2026-10-13 |
 | [The Weight of the Cloud](./practice/sql/the-weight-of-the-cloud) | SQL | Medium | 2026-10-12 |
 | [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Medium | 2026-10-12 |
-| [Every Line Counts](./practice/data_modeling/every-line-counts) | Data Modeling | Medium | 2026-10-12 |
+| [Every Line Counts](./practice/data_modeling/every-line-counts) | Data Modeling | Hard | 2026-10-12 |
 | [Lateral Paths](./practice/data_modeling/lateral-paths) | Data Modeling | Medium | 2026-10-12 |
 | [The No-Show](./practice/data_modeling/the-no-show) | Data Modeling | Medium | 2026-10-12 |
 | [The Credits Roll](./practice/data_modeling/the-credits-roll) | Data Modeling | Medium | 2026-10-12 |
