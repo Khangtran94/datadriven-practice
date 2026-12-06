@@ -2,7 +2,7 @@
 
 *The campaign fired thousands of pushes. Find what each open really cost.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_a_tap)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_price_of_a_tap)
 
 ## How it went
 
