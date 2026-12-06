@@ -2,7 +2,7 @@
 
 *Some models learn. Some just stop answering. Find out which ones finish what they start.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_runs_that_never_ended)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_runs_that_never_ended)
 
 ## How it went
 
