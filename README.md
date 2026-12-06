@@ -458,7 +458,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-07-16 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-07-16 |
-| [Net Lines](./practice/sql/net-lines) | SQL | Medium | 2026-07-16 |
+| [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-07-16 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-07-16 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-07-16 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-07-16 |

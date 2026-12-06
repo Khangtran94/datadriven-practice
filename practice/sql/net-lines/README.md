@@ -2,7 +2,7 @@
 
 *Some authors build. Others trim. The net tells the truth.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/net_lines)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/net_lines)
 
 ## How it went
 
