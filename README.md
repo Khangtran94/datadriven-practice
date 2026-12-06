@@ -694,7 +694,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-07-02 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Medium | 2026-07-02 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |
-| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Hard | 2026-07-02 |
+| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-07-02 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-07-02 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-07-02 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-07-02 |
