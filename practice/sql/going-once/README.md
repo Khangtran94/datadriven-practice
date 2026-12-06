@@ -2,7 +2,7 @@
 
 *The hammer falls. Who bid the most?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/going_once)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/going_once)
 
 ## How it went
 
