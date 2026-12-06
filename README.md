@@ -992,7 +992,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Progress Parade](./practice/python/the-progress-parade) | Python | Easy | 2026-06-01 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Easy | 2026-05-30 |
 | [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-05-29 |
-| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-05-29 |
+| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-05-29 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-05-28 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-05-26 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-05-25 |
