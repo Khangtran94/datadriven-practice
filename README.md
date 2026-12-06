@@ -851,7 +851,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-06-22 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Medium | 2026-06-22 |
 | [Pod CPU to Memory Ratio](./practice/sql/pod-cpu-to-memory-ratio) | SQL | Medium | 2026-06-22 |
-| [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Easy | 2026-06-22 |
+| [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-06-22 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-06-22 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-06-22 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-22 |
