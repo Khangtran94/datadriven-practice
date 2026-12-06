@@ -2,7 +2,7 @@
 
 *Every visit begins with three doors. Find the ones most often opened.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_threshold)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_threshold)
 
 ## How it went
 
