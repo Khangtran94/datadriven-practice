@@ -2,7 +2,7 @@
 
 *A grid pressed flat still remembers its corners.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/corner_to_corner)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/corner_to_corner)
 
 ## How it went
 
