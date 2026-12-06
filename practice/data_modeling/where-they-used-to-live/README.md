@@ -2,7 +2,7 @@
 
 *They moved. The data stayed behind.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/where_they_used_to_live)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/where_they_used_to_live)
 
 ## How it went
 
