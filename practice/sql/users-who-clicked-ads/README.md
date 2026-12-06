@@ -2,7 +2,7 @@
 
 *Ad clickers and their account details.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_who_clicked_ads)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_who_clicked_ads)
 
 ## How it went
 

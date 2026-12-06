@@ -424,7 +424,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Easy | 2026-07-16 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-07-16 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Medium | 2026-07-16 |
-| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Easy | 2026-07-16 |
+| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-07-16 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-07-16 |
 | [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-07-16 |
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-07-16 |
