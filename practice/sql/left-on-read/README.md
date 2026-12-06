@@ -2,7 +2,7 @@
 
 *Every campaign fights for the tap. Find the ones the field is leaving behind.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/left_on_read)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/left_on_read)
 
 ## How it went
 
