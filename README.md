@@ -957,7 +957,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-06-12 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-06-11 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Easy | 2026-06-11 |
-| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Easy | 2026-06-11 |
+| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-06-11 |
 | [The Weight of Things](./practice/sql/the-weight-of-things) | SQL | Medium | 2026-06-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-06-10 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-06-10 |

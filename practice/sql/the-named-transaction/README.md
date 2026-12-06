@@ -2,7 +2,7 @@
 
 *Transaction IDs are useless without context. Bring in the product names.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_named_transaction)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_named_transaction)
 
 ## How it went
 
