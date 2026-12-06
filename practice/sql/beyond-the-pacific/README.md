@@ -2,7 +2,7 @@
 
 *Some services never crossed into Asia-Pacific. Those are the ones to price.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/beyond_the_pacific)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/beyond_the_pacific)
 
 ## How it went
 

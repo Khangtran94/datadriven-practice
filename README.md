@@ -175,7 +175,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-09-17 |
 | [The Subscription Ghost](./practice/sql/the-subscription-ghost) | SQL | Medium | 2026-09-17 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Medium | 2026-09-17 |
-| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Medium | 2026-09-16 |
+| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-09-16 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-09-16 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-09-16 |
 | [The Zero Propagator](./practice/python/the-zero-propagator) | Python | Hard | 2026-09-16 |
