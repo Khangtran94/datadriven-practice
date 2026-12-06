@@ -2,7 +2,7 @@
 
 *Some found the new path without ever walking the old one.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_path_not_taken)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_path_not_taken)
 
 ## How it went
 
