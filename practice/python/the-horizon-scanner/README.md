@@ -2,7 +2,7 @@
 
 *For each position, what is coming up ahead?*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_horizon_scanner)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_horizon_scanner)
 
 ## How it went
 

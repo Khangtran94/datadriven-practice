@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Medium | 2026-09-21 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-09-21 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-09-20 |
-| [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Medium | 2026-09-19 |
+| [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-09-19 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-18 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-09-18 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-09-17 |
