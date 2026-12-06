@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Hard | 2026-09-17 |
 | [The Weekly Pulse](./practice/sql/the-weekly-pulse) | SQL | Medium | 2026-09-17 |
 | [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-09-17 |
-| [The Subscription Ghost](./practice/sql/the-subscription-ghost) | SQL | Medium | 2026-09-17 |
+| [The Subscription Ghost](./practice/sql/the-subscription-ghost) | SQL | Hard | 2026-09-17 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-09-17 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-09-16 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-09-16 |

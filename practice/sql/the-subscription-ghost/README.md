@@ -2,7 +2,7 @@
 
 *Some charges come back to haunt the same card a month later.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_subscription_ghost)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_subscription_ghost)
 
 ## How it went
 
