@@ -962,7 +962,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-06-10 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-06-10 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-06-10 |
-| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-06-10 |
+| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-10 |
 | [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Easy | 2026-06-10 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-06-09 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-06-09 |
