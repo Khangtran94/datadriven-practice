@@ -2,7 +2,7 @@
 
 *However deep the nesting, every voice arrives in its own turn.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/single_file)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/single_file)
 
 ## How it went
 
