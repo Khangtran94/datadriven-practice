@@ -2,7 +2,7 @@
 
 *Pull what's useful. Skip what you know.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_resume_sifter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_resume_sifter)
 
 ## How it went
 
