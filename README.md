@@ -638,7 +638,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-07-07 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-07-07 |
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Easy | 2026-07-07 |
-| [Second Fiddle](./practice/sql/second-fiddle) | SQL | Hard | 2026-07-07 |
+| [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-07-07 |
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-07-07 |
 | [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Easy | 2026-07-06 |
 | [The Integer Sieve](./practice/python/the-integer-sieve) | Python | Easy | 2026-07-06 |

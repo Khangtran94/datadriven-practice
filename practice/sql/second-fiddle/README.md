@@ -2,7 +2,7 @@
 
 *The spotlight finds number one. The story is in what comes right after.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/second_fiddle)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/second_fiddle)
 
 ## How it went
 
