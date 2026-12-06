@@ -951,7 +951,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-06-12 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-12 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-06-12 |
-| [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Easy | 2026-06-12 |
+| [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-06-12 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-06-12 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-06-12 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-06-12 |

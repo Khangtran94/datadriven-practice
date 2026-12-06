@@ -2,7 +2,7 @@
 
 *Which channels are ghost towns?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_talking_stops)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_talking_stops)
 
 ## How it went
 
