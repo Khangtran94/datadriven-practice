@@ -2,7 +2,7 @@
 
 *Sessions plus searches. The full engagement picture.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/user_engagement_summary)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/user_engagement_summary)
 
 ## How it went
 
