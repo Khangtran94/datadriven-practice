@@ -657,7 +657,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-07-03 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-07-03 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-07-03 |
-| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Easy | 2026-07-03 |
+| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-07-03 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-07-03 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-07-02 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-07-02 |
