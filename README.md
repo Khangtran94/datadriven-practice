@@ -772,7 +772,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Medium | 2026-06-30 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-06-30 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Medium | 2026-06-30 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-06-29 |
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-06-29 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-06-29 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-06-29 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-06-29 |
