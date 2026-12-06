@@ -2,7 +2,7 @@
 
 *Categories with nothing on the shelf. Empty aisles.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/unmatched_categories)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/unmatched_categories)
 
 ## How it went
 

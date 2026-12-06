@@ -810,7 +810,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-06-25 |
 | [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Medium | 2026-06-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-06-25 |
-| [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Easy | 2026-06-25 |
+| [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-06-25 |
 | [Higher Than Supervisor](./practice/sql/higher-than-supervisor) | SQL | Medium | 2026-06-25 |
 | [Department Spend Gap](./practice/sql/department-spend-gap) | SQL | Medium | 2026-06-25 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-06-25 |
