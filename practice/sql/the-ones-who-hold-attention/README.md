@@ -2,7 +2,7 @@
 
 *Time on screen is the real vote. Find the creators earning it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_hold_attention)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_who_hold_attention)
 
 ## How it went
 
