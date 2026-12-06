@@ -2,7 +2,7 @@
 
 *Every product has a last sale. When was it?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_final_sale)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_final_sale)
 
 ## How it went
 

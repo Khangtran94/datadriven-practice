@@ -817,7 +817,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Repeat Offenders of the Search Bar](./practice/sql/repeat-offenders-of-the-search-bar) | SQL | Easy | 2026-06-25 |
 | [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Easy | 2026-06-25 |
 | [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-06-25 |
-| [The Final Sale](./practice/sql/the-final-sale) | SQL | Medium | 2026-06-25 |
+| [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-06-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-06-25 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-06-25 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-06-25 |
