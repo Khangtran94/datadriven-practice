@@ -716,7 +716,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Medium | 2026-07-02 |
 | [Top Content by Watch Time](./practice/sql/top-content-by-watch-time) | SQL | Medium | 2026-07-02 |
 | [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Easy | 2026-07-02 |
-| [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Medium | 2026-07-02 |
+| [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-07-02 |
 | [Frequent Message Senders](./practice/sql/frequent-message-senders) | SQL | Easy | 2026-07-02 |
 | [Nodes by Region and Type](./practice/sql/nodes-by-region-and-type) | SQL | Easy | 2026-07-02 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-07-02 |
