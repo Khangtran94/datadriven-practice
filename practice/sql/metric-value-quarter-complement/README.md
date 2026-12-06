@@ -2,7 +2,7 @@
 
 *2 metrics that accidentally match.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/metric_value_quarter_complement)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/metric_value_quarter_complement)
 
 ## How it went
 

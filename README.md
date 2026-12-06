@@ -759,7 +759,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Medium | 2026-06-30 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Easy | 2026-06-30 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-06-30 |
-| [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Easy | 2026-06-30 |
+| [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Medium | 2026-06-30 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-06-30 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-06-30 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-06-30 |
