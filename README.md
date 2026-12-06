@@ -894,7 +894,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-22 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-06-22 |
-| [The Only Difference](./practice/python/the-only-difference) | Python | Easy | 2026-06-22 |
+| [The Only Difference](./practice/python/the-only-difference) | Python | Hard | 2026-06-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-06-22 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-06-22 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-06-22 |

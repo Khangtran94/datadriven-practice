@@ -2,7 +2,7 @@
 
 *Two versions of the same line. Surface only what changed.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_only_difference)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_only_difference)
 
 ## How it went
 
