@@ -473,7 +473,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-07-16 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Medium | 2026-07-16 |
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-07-16 |
-| [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-07-16 |
+| [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-07-16 |
 | [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-07-16 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-07-16 |
 | [Session Pulse](./practice/sql/session-pulse) | SQL | Medium | 2026-07-16 |
