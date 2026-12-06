@@ -2,7 +2,7 @@
 
 *Some frontiers already stand ready. Find the ones that do.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_well_defended_borders)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_well_defended_borders)
 
 ## How it went
 
