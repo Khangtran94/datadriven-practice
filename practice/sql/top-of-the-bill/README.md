@@ -2,7 +2,7 @@
 
 *Every cloud bill has a headliner or two. Find them.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_of_the_bill)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_of_the_bill)
 
 ## How it went
 
