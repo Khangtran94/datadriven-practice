@@ -2,7 +2,7 @@
 
 *One value appears more than the rest.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/find_mode)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/find_mode)
 
 ## How it went
 

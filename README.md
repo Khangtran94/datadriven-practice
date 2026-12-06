@@ -784,7 +784,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-06-28 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-06-28 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Medium | 2026-06-26 |
-| [Find Mode](./practice/python/find-mode) | Python | Medium | 2026-06-26 |
+| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-26 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-26 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-06-26 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-06-26 |
