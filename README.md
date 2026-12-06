@@ -484,7 +484,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Easy | 2026-07-16 |
 | [The Ides of March](./practice/sql/the-ides-of-march) | SQL | Medium | 2026-07-16 |
 | [When They Opened](./practice/sql/when-they-opened) | SQL | Medium | 2026-07-16 |
-| [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Easy | 2026-07-16 |
+| [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-07-16 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-07-16 |
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-07-16 |
 | [Month With Fewest Deploys](./practice/sql/month-with-fewest-deploys) | SQL | Medium | 2026-07-16 |

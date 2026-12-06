@@ -2,7 +2,7 @@
 
 *A push isn't a win until a thumb taps it.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/did_anyone_actually_read_it)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/did_anyone_actually_read_it)
 
 ## How it went
 
