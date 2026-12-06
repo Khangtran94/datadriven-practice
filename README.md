@@ -1014,7 +1014,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Medium | 2026-05-22 |
 | [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-22 |
 | [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Easy | 2026-05-21 |
-| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Medium | 2026-05-21 |
+| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-05-21 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-05-21 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-05-21 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-20 |
