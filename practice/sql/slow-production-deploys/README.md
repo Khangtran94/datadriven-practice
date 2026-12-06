@@ -2,7 +2,7 @@
 
 *Production deploys that took way too long.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/slow_production_deploys)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/slow_production_deploys)
 
 ## How it went
 
