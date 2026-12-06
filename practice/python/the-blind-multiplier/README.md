@@ -2,7 +2,7 @@
 
 *Compute the result of everything around you - without seeing yourself.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_blind_multiplier)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_blind_multiplier)
 
 ## How it went
 
