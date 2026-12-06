@@ -2,7 +2,7 @@
 
 *Each value belongs in exactly one spot.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_placement_fixer)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_placement_fixer)
 
 ## How it went
 
