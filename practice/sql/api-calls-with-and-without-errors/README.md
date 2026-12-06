@@ -2,7 +2,7 @@
 
 *Some calls succeed. Some do not. Break it down.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/api_calls_with_and_without_errors)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/api_calls_with_and_without_errors)
 
 ## How it went
 

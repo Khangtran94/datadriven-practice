@@ -468,7 +468,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-07-16 |
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-07-16 |
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-07-16 |
-| [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Medium | 2026-07-16 |
+| [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-07-16 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-07-16 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-07-16 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-07-16 |
