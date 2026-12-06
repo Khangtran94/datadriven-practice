@@ -357,7 +357,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Medium | 2026-08-06 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Easy | 2026-08-05 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-08-05 |
-| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Medium | 2026-08-05 |
+| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-08-05 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-08-05 |
 | [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-08-05 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-08-05 |

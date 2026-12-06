@@ -2,7 +2,7 @@
 
 *The spread in data quality scores.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/dq_score_spread)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/dq_score_spread)
 
 ## How it went
 
