@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Every Line Counts](./practice/data_modeling/every-line-counts) | Data Modeling | Medium | 2026-10-12 |
 | [Lateral Paths](./practice/data_modeling/lateral-paths) | Data Modeling | Medium | 2026-10-12 |
 | [The No-Show](./practice/data_modeling/the-no-show) | Data Modeling | Easy | 2026-10-12 |
-| [The Credits Roll](./practice/data_modeling/the-credits-roll) | Data Modeling | Hard | 2026-10-12 |
+| [The Credits Roll](./practice/data_modeling/the-credits-roll) | Data Modeling | Medium | 2026-10-12 |
 | [The Quarter Turn](./practice/python/the-quarter-turn) | Python | Easy | 2026-10-12 |
 | [Platform Speed](./practice/spark/platform-speed) | Spark | Medium | 2026-10-12 |
 | [Two Wallets](./practice/data_modeling/two-wallets) | Data Modeling | Hard | 2026-10-09 |

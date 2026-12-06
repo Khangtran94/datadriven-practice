@@ -2,7 +2,7 @@
 
 *Searchable from every angle. Design it so nothing gets lost.*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_credits_roll)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_credits_roll)
 
 ## How it went
 
