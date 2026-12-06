@@ -2,7 +2,7 @@
 
 *The campaigns getting all the clicks.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/campaigns_with_most_clicks)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/campaigns_with_most_clicks)
 
 ## How it went
 
