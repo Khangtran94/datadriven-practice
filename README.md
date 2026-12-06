@@ -940,7 +940,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Active Campaigns](./practice/spark/active-campaigns) | Spark | Easy | 2026-06-15 |
 | [Keep Most Recent Record](./practice/sql/keep-most-recent-record) | SQL | Medium | 2026-06-15 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-06-15 |
-| [Category Buyers](./practice/sql/category-buyers) | SQL | Medium | 2026-06-14 |
+| [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-06-12 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-06-12 |

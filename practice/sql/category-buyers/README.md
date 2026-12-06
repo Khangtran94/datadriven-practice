@@ -2,7 +2,7 @@
 
 *Which categories have the broadest reach?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/category_buyers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/category_buyers)
 
 ## How it went
 
