@@ -703,7 +703,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Hard | 2026-07-02 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Easy | 2026-07-02 |
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-07-02 |
-| [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Medium | 2026-07-02 |
+| [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-07-02 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-07-02 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-07-02 |
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-07-02 |

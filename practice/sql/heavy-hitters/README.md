@@ -2,7 +2,7 @@
 
 *Some repos never sleep.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_hitters)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/heavy_hitters)
 
 ## How it went
 
