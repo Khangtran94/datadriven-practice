@@ -2,7 +2,7 @@
 
 *Each service versus its region's average.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/where_you_stand)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/where_you_stand)
 
 ## How it went
 
