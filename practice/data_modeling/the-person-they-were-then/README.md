@@ -1,6 +1,6 @@
 # The Person They Were Then
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_person_they_were_then)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_person_they_were_then)
 
 ## How it went
 
