@@ -2,7 +2,7 @@
 
 *Box office totals decide who makes the top of the marquee.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_silver_screen_summit)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_silver_screen_summit)
 
 ## How it went
 

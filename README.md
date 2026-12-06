@@ -640,7 +640,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Easy | 2026-07-07 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Hard | 2026-07-07 |
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Medium | 2026-07-07 |
-| [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Medium | 2026-07-06 |
+| [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Easy | 2026-07-06 |
 | [The Integer Sieve](./practice/python/the-integer-sieve) | Python | Easy | 2026-07-06 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-07-05 |
 | [The Multiplier Rush](./practice/python/the-multiplier-rush) | Python | Hard | 2026-07-04 |
