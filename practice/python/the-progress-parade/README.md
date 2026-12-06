@@ -2,7 +2,7 @@
 
 *Just tell them how far along you are.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_progress_parade)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_progress_parade)
 
 ## How it went
 
