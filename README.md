@@ -399,7 +399,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Medium | 2026-07-17 |
 | [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Hard | 2026-07-17 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-07-17 |
-| [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Hard | 2026-07-17 |
+| [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Medium | 2026-07-17 |
 | [The Weak Link](./practice/sql/the-weak-link) | SQL | Hard | 2026-07-17 |
 | [The A/B Verdict](./practice/sql/the-a-b-verdict) | SQL | Medium | 2026-07-17 |
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-07-17 |

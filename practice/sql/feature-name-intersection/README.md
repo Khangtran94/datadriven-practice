@@ -2,7 +2,7 @@
 
 *Training names versus serving names. The overlap.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/feature_name_intersection)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/feature_name_intersection)
 
 ## How it went
 
