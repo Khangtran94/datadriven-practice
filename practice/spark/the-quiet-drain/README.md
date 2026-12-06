@@ -2,7 +2,7 @@
 
 *Some AWS services quietly drain the budget.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_drain)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_drain)
 
 ## How it went
 
