@@ -720,7 +720,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Frequent Message Senders](./practice/sql/frequent-message-senders) | SQL | Medium | 2026-07-02 |
 | [Nodes by Region and Type](./practice/sql/nodes-by-region-and-type) | SQL | Medium | 2026-07-02 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-07-02 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Easy | 2026-07-02 |
+| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-07-02 |
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-07-02 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-07-02 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-07-02 |
