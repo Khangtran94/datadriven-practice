@@ -2,7 +2,7 @@
 
 *Session metrics, content item by item.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/content_session_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_session_counts)
 
 ## How it went
 
