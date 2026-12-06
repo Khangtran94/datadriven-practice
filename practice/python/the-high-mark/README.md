@@ -2,7 +2,7 @@
 
 *Scan the list. Report the max.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_high_mark)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_high_mark)
 
 ## How it went
 

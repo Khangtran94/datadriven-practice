@@ -839,7 +839,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Easy | 2026-06-23 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-06-23 |
 | [The Elevator Trace](./practice/python/the-elevator-trace) | Python | Medium | 2026-06-23 |
-| [The High Mark](./practice/python/the-high-mark) | Python | Easy | 2026-06-23 |
+| [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-06-23 |
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-06-23 |
 | [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-23 |
