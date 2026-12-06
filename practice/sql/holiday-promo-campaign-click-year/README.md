@@ -2,7 +2,7 @@
 
 *One year, the holiday campaign exploded.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/holiday_promo_campaign_click_year)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/holiday_promo_campaign_click_year)
 
 ## How it went
 
