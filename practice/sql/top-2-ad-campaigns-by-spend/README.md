@@ -2,7 +2,7 @@
 
 *Two campaigns. Most of the budget.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_2_ad_campaigns_by_spend)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_2_ad_campaigns_by_spend)
 
 ## How it went
 
