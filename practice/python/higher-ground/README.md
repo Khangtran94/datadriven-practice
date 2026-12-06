@@ -2,7 +2,7 @@
 
 *Somewhere the ground stops climbing.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/higher_ground)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/higher_ground)
 
 ## How it went
 

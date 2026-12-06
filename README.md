@@ -375,7 +375,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Same-Day Session and Transaction Correlation](./practice/sql/same-day-session-and-transaction-correlation) | SQL | Hard | 2026-07-27 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Medium | 2026-07-25 |
 | [The Carousel](./practice/python/the-carousel) | Python | Easy | 2026-07-23 |
-| [Higher Ground](./practice/python/higher-ground) | Python | Medium | 2026-07-22 |
+| [Higher Ground](./practice/python/higher-ground) | Python | Hard | 2026-07-22 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-07-21 |
 | [Top Framework by Deployments](./practice/sql/top-framework-by-deployments) | SQL | Hard | 2026-07-21 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-07-21 |
