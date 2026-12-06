@@ -2,7 +2,7 @@
 
 *Customers who have never ordered.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/customers_without_orders)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/customers_without_orders)
 
 ## How it went
 
