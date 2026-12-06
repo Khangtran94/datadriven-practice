@@ -2,7 +2,7 @@
 
 *The category average is one thing. These beat it.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/above_category_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_category_average)
 
 ## How it went
 
