@@ -2,7 +2,7 @@
 
 *Dead inventory inflating storage costs.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unsold_product_categories)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/unsold_product_categories)
 
 ## How it went
 
