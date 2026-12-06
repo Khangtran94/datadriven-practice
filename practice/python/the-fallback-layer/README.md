@@ -2,7 +2,7 @@
 
 *When the live values come back empty, something has to stand in.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_fallback_layer)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_fallback_layer)
 
 ## How it went
 
