@@ -2,7 +2,7 @@
 
 *Names on receipts, not just IDs.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/purchase_log)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/purchase_log)
 
 ## How it went
 
