@@ -2,7 +2,7 @@
 
 *How many registered users have never made a single purchase*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_without_purchases)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_without_purchases)
 
 ## How it went
 
