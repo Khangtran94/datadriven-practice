@@ -2,7 +2,7 @@
 
 *The single best-performing model.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_accuracy_model)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_accuracy_model)
 
 ## How it went
 

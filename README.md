@@ -898,7 +898,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-06-22 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-06-22 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-06-22 |
-| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Medium | 2026-06-21 |
+| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-06-21 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-06-21 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-06-20 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-06-20 |
