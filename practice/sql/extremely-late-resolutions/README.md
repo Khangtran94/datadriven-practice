@@ -2,7 +2,7 @@
 
 *20 minutes past the SLA. Still unresolved.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/extremely_late_resolutions)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/extremely_late_resolutions)
 
 ## How it went
 
