@@ -2,7 +2,7 @@
 
 *The most active repos in the org. No ties left behind.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_repos_by_commit_volume)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_repos_by_commit_volume)
 
 ## How it went
 
