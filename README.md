@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Property Booking Platform](./practice/data_modeling/property-booking-platform) | Data Modeling | Hard | 2026-10-28 |
 | [Top 10 Model Accuracies](./practice/spark/top-10-model-accuracies) | Spark | Easy | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Easy | 2026-10-28 |
-| [The Float](./practice/data_modeling/the-float) | Data Modeling | Medium | 2026-10-27 |
+| [The Float](./practice/data_modeling/the-float) | Data Modeling | Easy | 2026-10-27 |
 | [The Slow Yes](./practice/data_modeling/the-slow-yes) | Data Modeling | Medium | 2026-10-27 |
 | [The Other Seat](./practice/data_modeling/the-other-seat) | Data Modeling | Hard | 2026-10-27 |
 | [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Medium | 2026-10-27 |
