@@ -124,7 +124,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Easy | 2026-09-24 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-09-24 |
 | [The Scramble Check](./practice/python/the-scramble-check) | Python | Easy | 2026-09-24 |
-| [The Bonus Round](./practice/python/the-bonus-round) | Python | Medium | 2026-09-24 |
+| [The Bonus Round](./practice/python/the-bonus-round) | Python | Easy | 2026-09-24 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-24 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-09-24 |
 | [The Order Enforcer](./practice/python/the-order-enforcer) | Python | Medium | 2026-09-24 |

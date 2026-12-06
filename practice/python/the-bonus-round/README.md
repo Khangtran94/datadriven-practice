@@ -2,7 +2,7 @@
 
 *Consecutive matching dice rolls trigger a special scoring rule.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_bonus_round)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_bonus_round)
 
 ## How it went
 
