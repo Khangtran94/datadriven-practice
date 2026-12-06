@@ -2,7 +2,7 @@
 
 *Sellers want buyers. Buyers want deals.*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/deal_flow)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/deal_flow)
 
 ## How it went
 
