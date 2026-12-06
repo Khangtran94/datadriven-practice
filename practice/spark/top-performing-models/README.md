@@ -2,7 +2,7 @@
 
 *The models that actually perform.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/top_performing_models)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/top_performing_models)
 
 ## How it went
 
