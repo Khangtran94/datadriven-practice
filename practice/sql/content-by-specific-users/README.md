@@ -2,7 +2,7 @@
 
 *3 creators. What did they publish?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_by_specific_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/content_by_specific_users)
 
 ## How it went
 
