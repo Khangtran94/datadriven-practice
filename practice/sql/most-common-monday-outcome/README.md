@@ -2,7 +2,7 @@
 
 *Mondays have a pattern.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/most_common_monday_outcome)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/most_common_monday_outcome)
 
 ## How it went
 
