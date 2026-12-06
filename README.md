@@ -155,7 +155,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Easy | 2026-09-21 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-09-21 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-09-21 |
-| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Medium | 2026-09-21 |
+| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-09-21 |
 | [Fastest Page View to Click](./practice/sql/fastest-page-view-to-click) | SQL | Hard | 2026-09-21 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-21 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-09-21 |
