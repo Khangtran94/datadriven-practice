@@ -599,7 +599,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Non-Draft Content](./practice/sql/non-draft-content) | SQL | Easy | 2026-07-07 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-07-07 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-07-07 |
-| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Easy | 2026-07-07 |
+| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-07-07 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-07-07 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-07-07 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-07-07 |
