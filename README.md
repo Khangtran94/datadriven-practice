@@ -928,7 +928,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Latest Migration Output per Author](./practice/sql/latest-migration-output-per-author) | SQL | Medium | 2026-06-19 |
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-06-18 |
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-06-18 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-06-17 |
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-06-17 |
 | [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-06-17 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-06-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-17 |
