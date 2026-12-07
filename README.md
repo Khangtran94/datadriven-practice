@@ -27,6 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Once Is Enough](./practice/spark/once-is-enough) | Spark | Easy | 2026-12-07 |
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-12-02 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-12-02 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
