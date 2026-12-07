@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - "weekly/**"
+      - "index.html"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
