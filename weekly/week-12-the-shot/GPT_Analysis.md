@@ -32,9 +32,9 @@ The official DOC contains 17 shot_counts rows, 3 scrap_tickets rows, 15 jobs row
 | J920092 | P-13767 | 1528 | 6112 | 0 | 2026-11-06T08:17:00Z | 1.32 |
 | J983065 | P-55174 | 863 | 3452 | 148 | 2026-11-06T09:18:00Z | 1.43 |
 | J807218 | P-53357 | 1765 | 14120 | 0 | 2026-11-06T17:14:00Z | 1.78 |
-| J855224 | P-84451 | 8? | 3720 | 0 | 2026-11-06T23:49:00Z | 0.80 |
+| J855224 | P-84451 | 465 | 3720 | 0 | 2026-11-06T23:49:00Z | 0.80 |
 
-The last row's shots value must be checked against the official DOC before publication; the source DOC sample states 465. The table above is intended as a concise reading aid, not a replacement for the exact sample panel.
+All six rows are transcribed from Section 2 of Week_12_DOC.md.
 
 ## 3. Governing business rules
 

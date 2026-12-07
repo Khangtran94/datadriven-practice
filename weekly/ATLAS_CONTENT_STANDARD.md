@@ -194,7 +194,9 @@ Do not change the existing Supabase project, OAuth configuration, table schema, 
 The current repository's technology assignment is:
 
 - **Python:** Weeks 01–04 and 10–11.
-- **SQL + DAG:** Weeks 05–09.
+- **SQL + DAG:** Weeks 05–09 and 12.
+
+Week 12 is assigned to SQL + DAG because its official brief and starter define a scheduled SQL DAG over durable source histories; this is a documented stack change, not a visual-template preference.
 
 Use this mapping when choosing the learning template. If a future challenge changes its implementation stack, update this inventory and document the reason before changing that week's template.
 
