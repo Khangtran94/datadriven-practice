@@ -27,6 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-12-07 |
 | [Services at Median Uptime](./practice/sql/services-at-median-uptime) | SQL | Hard | 2026-12-07 |
 | [What Won't Convert](./practice/python/what-won-t-convert) | Python | Medium | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
