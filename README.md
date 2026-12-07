@@ -27,6 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Won't Convert](./practice/python/what-won-t-convert) | Python | Medium | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-07 |
 | [Once Is Enough](./practice/spark/once-is-enough) | Spark | Easy | 2026-12-07 |
