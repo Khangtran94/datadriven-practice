@@ -78,7 +78,7 @@ Use the technology that the weekly challenge actually requires. Do not change th
 | Weeks | Technology | Required wording for stages 3–5 |
 |---|---|---|
 | 01–04, 10–11 | Python | **Naive Python Execution**, **Correct Python Execution**, **Step-by-Step Python Solution** |
-| 05–09 | SQL + DAG | **Naive SQL Execution**, **Correct SQL Execution**, **Step-by-Step SQL/DAG Solution** |
+| 05–09, 12 | SQL + DAG | **Naive SQL Execution**, **Correct SQL Execution**, **Step-by-Step SQL/DAG Solution** |
 
 For Python challenges, teach parsing, normalization, state, keying, merging, emission and finalization where relevant. Use Python code and show the incorrect and corrected behavior separately.
 
