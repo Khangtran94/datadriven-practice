@@ -1,6 +1,6 @@
 # Multiplayer Game Match History
 
-*Millions of matches. The leaderboard refreshes in 15 minutes.*
+*Millions of matches a day. The board can trail by an hour.*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/multiplayer_game_match_history)
 
