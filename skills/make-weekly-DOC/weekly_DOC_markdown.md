@@ -33,10 +33,29 @@ Keep each section exactly once and in that order.
 - Retrieve these fields from the challenge brief; do not omit them, paraphrase them, or substitute the tagline for the challenge or mess.
 - These introductory headings do not count as additional numbered sections. Keep the five numbered sections below exactly once and in the required order.
 
-### Section 1: Inputs and sample rows
+### Section 1: Inputs, source inventory and sample rows
 
-- Describe every raw table or stream: its purpose, row volume, retention or scope, documented columns and types, and other relevant details from the brief.
-- Put each actual input sample table in this section, directly with its corresponding input description.
+Start this section with a dedicated subsection:
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+Create one inventory row for every raw table, file, stream, or other independently landed input described by the official brief. Use exactly these columns:
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+
+- **Table:** use the exact source name from the brief.
+- **Contents and retention:** summarize the source's purpose and documented landing/generation frequency, update behavior, retention policy, or scope. Preserve distinctions such as rolling-window retention, daily snapshot overwrite, append-only history, and event-driven file creation when the brief states them.
+- **Full-table rows:** include a full-table row count only when the brief explicitly provides it. Otherwise write `Not specified in DOC`.
+- **Sample rows:** count the exact number of sample input rows shown for that source in the brief. Do not estimate or count illustrative examples as source sample rows.
+- If the brief does not specify a source's contents, frequency, update behavior, retention, or full-table row count, write `Not specified in DOC` for that detail. Do not infer operational policies or counts from filenames, sample dates, code, or likely design.
+- Keep full-table counts distinct from sample counts. Never present a sample count as a full-table count.
+- Include every source even when its metadata is incomplete; do not omit a source because some details are unknown.
+- For a source represented by multiple files or partitions, follow the brief's stated counting grain. Explain the grain when a single count could be ambiguous.
+- If the brief contains the information but the generated DOC does not, retrieve and verify the brief again and correct the DOC. Use `Not specified in DOC` only when the brief itself does not specify the detail.
+- This inventory is a compact overview; it does not replace the complete source descriptions and sample records below.
+
+After the inventory, describe every raw table or stream and put each actual input sample table directly with its corresponding input description.
 - For database tables, use the documented column names and column order. Preserve sample row order and values. Display SQL/source nulls as `NULL` and preserve source-specific null markers (such as `\N`) when they are literal sample values.
 - For JSON-object stream inputs, make a table using the union of keys present across the sample records. Keep fields in first-seen order. Show `*not present*` when a JSON key is absent and `NULL` when it is present with JSON null. Preserve other field values as represented in the source.
 - For HL7 or other multiline records, use a Markdown table with wrapper fields as columns and the message in a cell. Separate message segments with `<br>` and preserve segment contents. Keep optional or extra wrapper fields rather than dropping them.
@@ -64,6 +83,9 @@ Include the run dates and timing, data window, execution model, language/runtime
 
 ## Validation before finishing
 
+- Check that the SOURCE INVENTORY includes every independently landed source and uses the exact four required columns.
+- Check each inventory sample count against the actual documented input rows and keep it distinct from any full-table row count.
+- Check that unknown source metadata is explicitly marked `Not specified in DOC`, and that no brief-documented metadata was accidentally omitted.
 - Check sample row counts against the brief for every input and the target.
 - Check that each Markdown table has a consistent number of columns in its header, separator, and every data row.
 - Check that raw samples use the documented columns/order and expected rows use the target-schema order.
