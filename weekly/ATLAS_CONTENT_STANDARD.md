@@ -21,9 +21,23 @@ The sample-data section must appear before the condition browser so learners can
 
 ## 3. Documented sample data section
 
-Use one shared section with the heading **Documented sample data**, and always divide it into these parts:
+Use one shared section with the heading **Documented sample data**, and always divide it into these parts, in this exact order:
 
-### A. COLUMN DICTIONARY
+### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+- Include one inventory row for every source table, file, stream or other independently landed input described by the official documentation.
+- Use the shared columns: **Table**, **Contents and retention**, **Full-table rows**, and **Sample rows**.
+- **Table:** use the exact source name from the documentation.
+- **Contents and retention:** summarize what the source contains and its documented landing/generation frequency, update behavior, and retention policy. Preserve distinctions such as rolling-window retention, daily snapshot overwrite, append-only history, and event-driven file creation when the documentation states them.
+- **Full-table rows:** report the documented full-table row count only when the official documentation provides it. Otherwise write `Not specified in DOC`.
+- **Sample rows:** report the exact number of sample input rows shown for that source in the documented sample. Count rows from the documentation; do not estimate from screenshots, examples elsewhere, or implementation code.
+- If the documentation does not specify a source's contents, frequency, update behavior or retention, state `Not specified in DOC` for that detail. Do not infer operational policies from filenames, sample dates, code, or the challenge's likely design.
+- Keep full-table row counts distinct from sample row counts. Never present a sample count as a full-table count.
+- Include source tables even when their retention or full-table row count is unknown. Do not omit a source merely because its metadata is incomplete.
+- For a source with multiple files or partitions, follow the official documentation's stated counting grain. Explain the grain briefly when a single count could be ambiguous.
+- The inventory is a compact source overview; it does not replace the complete source records in subsection C.
+
+### B. COLUMN DICTIONARY
 
 - Show every source table/stream and the target schema.
 - Use the exact field names, types, nullability and meanings from the brief.
@@ -31,7 +45,7 @@ Use one shared section with the heading **Documented sample data**, and always d
 - For JSONL or semi-structured sources, show the documented envelope fields and explicitly identify collector/bookkeeping extras.
 - Do not infer fields or types from an implementation when the brief defines them.
 
-### B. SOURCE RECORDS
+### C. SOURCE RECORDS
 
 - Show every documented sample input row for every source, not a hand-picked subset.
 - Preserve source table names, actual column headers, original row order, duplicate rows, nulls, literal strings such as `"NULL"`, absent fields, leading zeros, whitespace-sensitive values, timestamp text, and numeric formatting.
@@ -39,7 +53,7 @@ Use one shared section with the heading **Documented sample data**, and always d
 - For JSONL, preserve the documented record values and show optional/extras when they occur in the sample.
 - When a source is too wide, use a horizontally scrollable table; do not omit columns or rows to make it fit.
 
-### C. EXPECTED TARGET OUTPUT
+### D. EXPECTED TARGET OUTPUT
 
 - Show the complete documented expected output, every row and every target column, in the exact schema order.
 - Preserve strict types and formatting, including integer versus text, decimal scale, timestamp timezone/precision, booleans, nulls, and exact key values.
