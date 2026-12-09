@@ -119,6 +119,7 @@ The technology-specific wording is the only intended difference in the six-stage
 Before publishing a weekly Atlas:
 
 - [ ] Challenge title, domain, objective and DATA SOURCE match the official brief.
+- [ ] The challenge overview contains the exact `THE CHALLENGE · WEEK XX` kicker above the challenge title, plus the separate technology/domain pill.
 - [ ] The corresponding Week_X_DOC.md contains the SOURCE INVENTORY generated under weekly_DOC_markdown.md, and it has been checked against the official brief.
 - [ ] Source inventory includes every documented source, its documented contents/retention behavior, full-table row count when available, and exact sample row count; unknown metadata is marked `Not specified in DOC` only when the official brief does not specify it.
 - [ ] Any metadata present in the official brief but missing or incorrectly marked unknown in Week_X_DOC.md has been corrected in the DOC before Atlas generation.
@@ -221,6 +222,10 @@ Week 12 is assigned to SQL + DAG because its official brief and starter define a
 Every Atlas page must display one concise challenge label in the format:
 
 `TECHNOLOGY · BUSINESS DOMAIN`
+
+### Required challenge section kicker
+
+Every Atlas page must also display the exact section kicker `THE CHALLENGE · WEEK XX`, using a zero-padded week number (for example, `THE CHALLENGE · WEEK 07`). Place it inside the challenge-overview heading, immediately above the challenge title, using the shared `.brief-kicker` treatment. The kicker is separate from the `TECHNOLOGY · BUSINESS DOMAIN` pill; both must be visible. Do not omit the kicker on pages whose header or introduction uses a different layout. Keep the week number synchronized with the page's actual week and title.
 
 - The technology must match the official brief, starter, and the technology assignment above. Use exactly `PYTHON` or `SQL / DAG` as appropriate.
 - The business domain must summarize the business scenario in the official challenge brief. Cross-check it against the corresponding `Week_X_DOC.md` and README; do not infer it from a folder name, table name, or file format alone.
