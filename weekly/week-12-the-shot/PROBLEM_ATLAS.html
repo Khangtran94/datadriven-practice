@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Week 12 · The Shot | Problem Atlas</title>
-<meta name="description" content="A practical guide to normalizing telecommunications call-detail records across switch generations.">
+<meta name="description" content="A practical guide to reconstructing production runs from machine counters, scrap bookings and job snapshots.">
 <style>
 :root{color-scheme:dark;--bg:#081326;--panel:#101f38;--panel2:#152846;--line:#28466c;--ink:#edf4ff;--text:#edf4ff;--blue:#55aaff;--cyan:#42e2c0;--teal:#42e2c0;--green:#35d9a5;--red:#ff6475;--amber:#ffbd59;--muted:#9eb3cf}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,sans-serif}main{max-width:1450px;margin:auto;padding:28px 24px 60px}
@@ -121,6 +121,8 @@ header{border-color:var(--line)}
 @media(max-width:850px){.hero{display:block}}
 @media(max-width:560px){.condition-ribbon{top:6px;padding:7px 11px;font-size:10px;letter-spacing:.04em;gap:8px}}
 
+
+.brief-type{display:inline-block;margin:10px 0 2px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#c5d8f4;background:#173456;border:1px solid #31577b;padding:6px 10px;border-radius:20px}
 </style><style id="atlas-reference-paragraph-style">
 section.references{position:relative;margin:26px 0 14px!important;padding:16px 0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important} section.references::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:100vw;border-top:1px solid var(--line,#29466d)}
 .references-title{display:block;margin:0 0 8px!important;font-size:14px!important;font-weight:850!important;color:var(--text,#ecf4fc)!important}
@@ -140,7 +142,8 @@ section.references{position:relative;margin:26px 0 14px!important;padding:16px 0
 </head><body><main>
 <header><div class="topline"><span class="week">WEEK 12</span><span>DATA ENGINEERING</span><span>·</span><span>THE SHOT</span></div><h1>Week 12 · The Shot</h1>
 <p class="intro">Reconstruct one production summary per job from machine counters, scrap bookings and nightly job snapshots. Learn durable history, interval logic, temporal cavities, counter epochs and unit-aware scrap accounting.</p>
-<div class="source-line"><strong>DATA SOURCE</strong><span>JSONL call-detail records (CDRs) emitted by legacy circuit switches and newer SIP / session-border-controller systems · 1,000,000 source lines</span></div>
+<div class="brief-type">SQL / DAG · PLASTIC MANUFACTURING</div>
+<div class="source-line"><strong>DATA SOURCE</strong><span>Three raw tables: shot_counts, scrap_tickets and jobs · machine-counter reads, operator scrap bookings and nightly job snapshots</span></div>
 <div class="metrics"><div class="metric"><b>24</b> source conditions</div><div class="metric"><b>1,000,000</b> JSON lines</div><div class="metric"><b>6</b> output fields</div><div class="metric"><b>512 MB</b> memory budget · <b>10 min</b> runtime cap</div></div>
 <div class="progress"><i id="fill"></i></div><div id="count" class="note"></div></header>
 <section class="atlas-account" aria-label="Account and cloud progress">
