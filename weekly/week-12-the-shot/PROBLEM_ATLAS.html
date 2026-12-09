@@ -143,7 +143,56 @@ section.references{position:relative;margin:26px 0 14px!important;padding:16px 0
 </style>
 </head><body><main>
 <header><div class="topline"><span class="week">WEEK 12</span><span>DATA ENGINEERING</span><span>·</span><span>THE SHOT</span></div><h1>Problem Atlas</h1><p class="intro">Thirty operational data conditions, taught through structured source data, failure-versus-correct execution results, implementation steps and validation cases.</p>
-<section class="problem-brief" aria-label="Challenge overview"><div class="brief-heading"><div><span class="brief-kicker">THE CHALLENGE · WEEK 12</span><h2>The Shot</h2></div><span class="brief-type">SQL / DAG · PLASTIC MANUFACTURING</span></div><p class="brief-summary">Reconstruct one production summary per job from machine counters, scrap bookings and nightly job snapshots. Learn durable history, interval logic, temporal cavities, counter epochs and unit-aware scrap accounting.</p><div class="source-line"><strong>DATA SOURCE</strong><span>Three raw tables: shot_counts, scrap_tickets and jobs · machine-counter reads, operator scrap bookings and nightly job snapshots</span></div><div class="brief-visual diagram"><h2>Challenge flow · source history to production summary</h2><p class="intro">shot_counts + scrap_tickets + jobs → canonicalization and durable histories → machine-local intervals + effective-dated cavities + unit-aware scrap → job_output.</p><p class="note">The three source tables have different retention and update behavior. Durable history must be built before their landing windows expire.</p></div></section>
+<section class="problem-brief" aria-label="Challenge overview"><div class="brief-heading"><div><span class="brief-kicker">THE CHALLENGE · WEEK 12</span><h2>The Shot</h2></div><span class="brief-type">SQL / DAG · PLASTIC MANUFACTURING</span></div><p class="brief-summary">Reconstruct one production summary per job from machine counters, scrap bookings and nightly job snapshots. Learn durable history, interval logic, temporal cavities, counter epochs and unit-aware scrap accounting.</p><div class="source-line"><strong>DATA SOURCE</strong><span>Three raw tables: shot_counts, scrap_tickets and jobs · machine-counter reads, operator scrap bookings and nightly job snapshots</span></div><div class="brief-visual diagram">
+<h2>Challenge flow · source history to production summary</h2>
+<svg viewBox="0 0 1200 300" role="img" aria-label="Three raw tables flow through canonicalization and durable histories, then machine-local intervals, effective-dated cavities and unit-aware scrap, producing job_output.">
+<defs><marker id="shot-flow-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L9 5 L0 10" fill="none" stroke="#42e2c0" stroke-width="1.8"/></marker></defs>
+<rect x="8" y="8" width="1184" height="284" rx="18" fill="#0c1d32" stroke="#29466d"/>
+<text x="145" y="38" text-anchor="middle" fill="#9fd2ff" font-size="16" font-weight="800">THREE RAW TABLES</text>
+<text x="445" y="38" text-anchor="middle" fill="#ffd28a" font-size="16" font-weight="800">PERSISTENT HISTORY</text>
+<text x="790" y="38" text-anchor="middle" fill="#c5a8ff" font-size="16" font-weight="800">PRODUCTION LOGIC</text>
+<text x="1080" y="38" text-anchor="middle" fill="#8de8c5" font-size="16" font-weight="800">TARGET</text>
+<g transform="translate(28 58)">
+<rect width="235" height="204" rx="13" fill="#132f4d" stroke="#55aaff" stroke-width="2"/>
+<rect x="13" y="13" width="209" height="48" rx="7" fill="#1d466b"/>
+<text x="25" y="33" font-size="14" font-weight="800">shot_counts</text><text x="25" y="50" class="sub">machine counter reads</text>
+<rect x="13" y="76" width="209" height="48" rx="7" fill="#1d466b"/>
+<text x="25" y="96" font-size="14" font-weight="800">scrap_tickets</text><text x="25" y="113" class="sub">operator scrap bookings</text>
+<rect x="13" y="139" width="209" height="48" rx="7" fill="#1d466b"/>
+<text x="25" y="159" font-size="14" font-weight="800">jobs</text><text x="25" y="176" class="sub">nightly job snapshots</text>
+</g>
+<path d="M274 160 H315" stroke="#42e2c0" stroke-width="4" fill="none" marker-end="url(#shot-flow-arrow)"/>
+<g transform="translate(330 72)">
+<rect width="230" height="176" rx="13" fill="#302844" stroke="#bd9cff" stroke-width="2"/>
+<text x="115" y="34" text-anchor="middle" font-size="15" font-weight="800">CANONICALIZE</text>
+<text x="115" y="61" text-anchor="middle" class="sub">normalize keys · timestamps</text>
+<path d="M20 82 H210" stroke="#8069a8" stroke-width="1"/>
+<text x="115" y="111" text-anchor="middle" font-size="15" font-weight="800">BUILD DURABLE</text>
+<text x="115" y="132" text-anchor="middle" font-size="15" font-weight="800">HISTORIES</text>
+<text x="115" y="155" text-anchor="middle" class="sub">survive rolling retention</text>
+</g>
+<path d="M570 160 H610" stroke="#42e2c0" stroke-width="4" fill="none" marker-end="url(#shot-flow-arrow)"/>
+<g transform="translate(625 58)">
+<rect width="325" height="204" rx="13" fill="#282943" stroke="#a98be8" stroke-width="2"/>
+<rect x="13" y="13" width="299" height="49" rx="7" fill="#393354"/>
+<text x="27" y="34" font-size="14" font-weight="800">MACHINE-LOCAL INTERVALS</text><text x="27" y="51" class="sub">counter deltas · elapsed time · resets</text>
+<rect x="13" y="77" width="299" height="49" rx="7" fill="#393354"/>
+<text x="27" y="98" font-size="14" font-weight="800">EFFECTIVE-DATED CAVITIES</text><text x="27" y="115" class="sub">use the job snapshot valid at each shot</text>
+<rect x="13" y="141" width="299" height="49" rx="7" fill="#393354"/>
+<text x="27" y="162" font-size="14" font-weight="800">UNIT-AWARE SCRAP</text><text x="27" y="179" class="sub">combine pcs + kg using part weight</text>
+</g>
+<path d="M960 160 H1000" stroke="#42e2c0" stroke-width="4" fill="none" marker-end="url(#shot-flow-arrow)"/>
+<g transform="translate(1015 88)">
+<rect width="160" height="145" rx="13" fill="#123e38" stroke="#35d9a5" stroke-width="2"/>
+<text x="80" y="37" text-anchor="middle" font-size="17" font-weight="800">job_output</text>
+<path d="M17 54 H143" stroke="#2d8878" stroke-width="1"/>
+<text x="80" y="80" text-anchor="middle" font-size="13">1 row / production job</text>
+<text x="80" y="103" text-anchor="middle" class="sub">7 target fields</text>
+<text x="80" y="125" text-anchor="middle" class="sub">shots · parts · scrap</text>
+</g>
+</svg>
+<p class="note">Durable histories preserve source records beyond the rolling landing windows; interval and effective-date rules then produce one production-job summary.</p>
+</div></section>
 <div class="metrics"><div class="metric"><b>24</b> source conditions</div><div class="metric"><b>3</b> raw tables</div><div class="metric"><b>7</b> output fields</div><div class="metric"><b>512 MB</b> memory budget · <b>10 min</b> runtime cap</div></div>
 <div class="progress"><i id="fill"></i></div><div id="count" class="note"></div></header>
 <section class="atlas-account" aria-label="Account and cloud progress">
