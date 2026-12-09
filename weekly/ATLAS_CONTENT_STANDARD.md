@@ -10,12 +10,11 @@ The Atlas is the visual learning guide for a weekly data-engineering challenge. 
 
 Every weekly Atlas must use the same content sequence:
 
-1. **Challenge overview** — week number, title, domain, concise business context, target objective, and DATA SOURCE.
-2. **Challenge flow** — a source → processing / business rules → target diagram or equivalent concise explanation.
-3. **Documented sample data** — a visible, dedicated section containing the actual sample from `Week_X_DOC.md`.
-4. **Condition handling assessment** — only when a verified assessment exists; identify its source and avoid implying code inspection proves measured recovery.
-5. **Learning conditions** — the week’s condition-specific lessons, retaining the six-section learning structure below.
-6. **References and provenance** — link the documentation and identify which examples are documented versus illustrative.
+1. **Challenge overview** — week number, title, domain, concise business context, target objective, DATA SOURCE, and (when applicable) the source-to-target challenge-flow diagram. These elements form one unified overview card; the diagram is embedded after DATA SOURCE, not rendered as a separate section.
+2. **Documented sample data** — a visible, dedicated section containing the actual sample from `Week_X_DOC.md`.
+3. **Condition handling assessment** — only when a verified assessment exists; identify its source and avoid implying code inspection proves measured recovery.
+4. **Learning conditions** — the week’s condition-specific lessons, retaining the six-section learning structure below.
+5. **References and provenance** — link the documentation and identify which examples are documented versus illustrative.
 
 The sample-data section must appear before the condition browser so learners can inspect the complete contract before opening individual conditions.
 
