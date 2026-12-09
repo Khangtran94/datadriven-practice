@@ -211,14 +211,39 @@ Do not change the existing Supabase project, OAuth configuration, table schema, 
 
 ## 10. Technology assignment and page inventory
 
-The current repository's technology assignment is:
-
 - **Python:** Weeks 01–04 and 10–11.
 - **SQL + DAG:** Weeks 05–09 and 12.
 
 Week 12 is assigned to SQL + DAG because its official brief and starter define a scheduled SQL DAG over durable source histories; this is a documented stack change, not a visual-template preference.
 
-Use this mapping when choosing the learning template. If a future challenge changes its implementation stack, update this inventory and document the reason before changing that week's template.
+### Required challenge label
+
+Every Atlas page must display one concise challenge label in the format:
+
+`TECHNOLOGY · BUSINESS DOMAIN`
+
+- The technology must match the official brief, starter, and the technology assignment above. Use exactly `PYTHON` or `SQL / DAG` as appropriate.
+- The business domain must summarize the business scenario in the official challenge brief. Cross-check it against the corresponding `Week_X_DOC.md` and README; do not infer it from a folder name, table name, or file format alone.
+- Use the following canonical labels for the existing weeks. Keep wording consistent across the Atlas pages; update this table only when a future official brief introduces a new challenge.
+
+| Week | Required label |
+|---|---|
+| 01 | `PYTHON · JSON STREAM` |
+| 02 | `PYTHON · MEDIA METADATA` |
+| 03 | `PYTHON · SMART-METER FEED` |
+| 04 | `PYTHON · HL7 / HOSPITAL` |
+| 05 | `SQL / DAG · PAYMENTS` |
+| 06 | `SQL / DAG · CONTAINER TERMINAL` |
+| 07 | `SQL / DAG · TRANSIT` |
+| 08 | `SQL / DAG · AD INVENTORY & BILLING` |
+| 09 | `SQL / DAG · ORDER & CHARGE RECONCILIATION` |
+| 10 | `PYTHON · AVIATION WEATHER` |
+| 11 | `PYTHON · TELECOMMUNICATIONS` |
+| 12 | `SQL / DAG · PLASTIC MANUFACTURING` |
+
+- Place the label in the Challenge overview, alongside the challenge title/type, using the shared `brief-type` visual treatment where that component exists. On pages using a different header structure, retain the same label wording and pill treatment near the introduction.
+- The label is authored Atlas content, not a value dynamically fetched from DataDriven MCP. Its factual source is the official challenge brief, with DOC/README cross-checks.
+- The label must not replace or duplicate the separate `DATA SOURCE` description. The latter names the actual source records/tables and must be checked independently against the official documentation.
 
 ## 11. References and provenance — single-paragraph format
 
