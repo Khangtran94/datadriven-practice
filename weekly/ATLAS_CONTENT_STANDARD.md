@@ -116,6 +116,7 @@ The technology-specific wording is the only intended difference in the six-stage
 Before publishing a weekly Atlas:
 
 - [ ] Challenge title, domain, objective and DATA SOURCE match the official brief.
+- [ ] Source inventory includes every documented source, its documented contents/retention behavior, full-table row count when available, and exact sample row count; unknown metadata is marked `Not specified in DOC`.
 - [ ] Column dictionary includes all source and target fields.
 - [ ] Every documented source sample row is present.
 - [ ] Every expected target row and column is present.
@@ -169,7 +170,7 @@ Use Inter where available, with a system sans-serif fallback. Use the same dark 
 Keep the same visual treatment for:
 - Week label, page title, introduction and challenge overview.
 - Source-to-target challenge-flow diagram.
-- Documented sample-data panel and its three subsections.
+- Documented sample-data panel and its four subsections: SOURCE INVENTORY, COLUMN DICTIONARY, SOURCE RECORDS and EXPECTED TARGET OUTPUT.
 - Condition list, search/filter toolbar, progress indicator and condition detail.
 - Six consistently styled condition sections with the same dot-led section headings and spacing.
 - Separate business-context and technical-root-cause cards when both concepts are available in the source material; never invent a missing explanation merely to fill a card.
