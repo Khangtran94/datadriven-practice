@@ -6,6 +6,16 @@
 
 You're a data engineer at a port's container terminal. The terminal charges each shipping line for every day a container sits in its yard, and billing needs one clean row per visit, a container's stay from ship to gate. Each night, a job copies 3 raw tables out of 2 source systems. The yard system provides unit_visit, a change log with a row for every visit that changed or was charged that night, and line_operator, a nightly snapshot of the shipping lines. Billing's tariff feed provides tariff_rate, a rate table that arrives in full on the first night; after that, only the rows that changed arrive. Write the DAG that builds billing's storage charges for the period ending 2026-10-19, from the nightly loads between 2026-09-25 and 2026-10-24.
 
+## 1) Raw tables
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| unit_visit | Nightly change log of visits changed or charged that night; keeps the last 7 nights. | 290,765 | 17 |
+| tariff_rate | Rate table copied whole on the first night, then only changed rates on change nights; keeps the last 2 nights. | 24 | 2 |
+| line_operator | Nightly snapshot of the whole shipping-lines table; keeps only the latest copy. | 9,213 | 30 |
+
 ## Result
 
 | | |

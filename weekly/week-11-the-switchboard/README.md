@@ -6,6 +6,14 @@
 
 You're a data engineer at a phone company. Every call a customer places leaves a record on the switch that carried it: who called whom, when, and how the call ended. A collection job logs each record as 1 JSON line, and billing needs 1 clean row per call from that log. Write the code that turns the log into that table.
 
+## 1) Raw input
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| Switch-record stream (source name not specified in DOC) | Collection log with 1 JSON line per switch record; restarted switches may resend recent files. Retention policy: Not specified in DOC. | 1,000,000 | 10 |
+
 ## Result
 
 | | |

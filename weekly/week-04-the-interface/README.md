@@ -6,6 +6,14 @@
 
 You're a data engineer at a hospital. Every lab result reaches it as an HL7 message: 1 result per message, text segments, | between the fields, filed under the specimen's accession number. An interface engine logs each message as 1 JSON line, and the quality team needs 1 clean row per result from that log. Write the code that turns the log into that table.
 
+## 1) Raw input
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| Interface-engine log (source name not specified in DOC) | Log of HL7 results; 1 JSON line per logged message. Retention policy and log frequency: Not specified in DOC. | 1,000,000 | 10 |
+
 ## Result
 
 | | |

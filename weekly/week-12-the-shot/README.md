@@ -6,6 +6,16 @@
 
 You're a data engineer at a company that molds plastic parts. A machine closes a mold, fills it with plastic and opens it again: 1 cycle, called a shot, makes 1 part in each hollow of the mold, called a cavity. Planning needs 1 clean row per job, a run of 1 part: its shots, the parts it made, the scrap, when it started and how long it ran. The machine controllers provide shot_counts, a log of each machine's shot counter, read every 2 hours and whenever the job on the machine changes. The quality tablets provide scrap_tickets, a log with a row each time an operator books scrap against a job. The planning system provides jobs, a nightly snapshot of the jobs on the floor. Write the DAG that builds planning's table of the jobs run from 2026-11-06 to 2026-12-05.
 
+## 1) Raw tables
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| shot_counts | Machine-counter log, read every 2 hours and when jobs change; 1 UTC-day file copied the next morning; keeps the last 3 nights. | 61,909 | 17 |
+| scrap_tickets | Log of operator scrap bookings; 1 UTC-day file copied the next morning; keeps the last 3 nights. | 9,410 | 3 |
+| jobs | Nightly snapshot of jobs on the floor; keeps only the latest copy. | 28,683 | 15 |
+
 ## Result
 
 | | |

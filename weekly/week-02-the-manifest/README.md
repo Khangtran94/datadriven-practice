@@ -6,6 +6,14 @@
 
 You're a data engineer at a video streaming service. Every title is encoded into several quality levels, called renditions, and a feed has logged 1 JSON line per rendition since 2020. Before a launch weekend, the delivery team needs 1 clean row per rendition to decide what to cache near viewers, and the feed is the only record of what was made. Write the code that turns it into that table.
 
+## 1) Raw input
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| Rendition feed (source name not specified in DOC) | Feed of 1 JSON line per rendition, recorded since 2020. Retention policy: Not specified in DOC. | 1,000,000 | 10 |
+
 ## Result
 
 | | |

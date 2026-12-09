@@ -6,6 +6,14 @@
 
 You're a data engineer at an electric utility. Each half hour, every smart meter reports the energy it used and its register, the total it has counted since it was installed. A feed forwards each report as 1 JSON line, and billing needs 1 clean row per meter per half hour from it. Write the code that turns the feed into that table.
 
+## 1) Raw input
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| Meter feed (source name not specified in DOC) | Feed of 1 JSON line per smart-meter report, sent every half hour. Retention policy: Not specified in DOC. | 1,000,000 | 10 |
+
 ## Result
 
 | | |

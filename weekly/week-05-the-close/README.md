@@ -6,6 +6,16 @@
 
 You're a data engineer at a card payments company. Every night, a job copies the day's changes from its database into 3 raw tables, which keep only recent copies. Finance is closing its books through 2026-10-12 and needs 1 clean row per payment. Write the DAG that builds that table from 2026-09-18 to 2026-10-17: it runs on the schedule you set, and each run sees only what the raw tables hold then.
 
+## 1) Raw tables
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| raw_payments | Nightly change log, copied for payments that changed that day; landing keeps the last 7 nights. | 281,166 | 11 |
+| raw_fx_rates | Nightly published currency rates, 1 row per currency per business day; landing keeps the last 2 nights. | 350 | 14 |
+| raw_merchants | Whole merchants table copied every night; landing keeps only the latest copy. | 18,487 | 24 |
+
 ## Result
 
 | | |

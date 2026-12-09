@@ -6,6 +6,15 @@
 
 You're a data engineer at a search engine that shows a few ads above and below its results, each slot sold at auction the moment someone searches. Advertisers pay only for clicks, and the inventory team, which sells that ad space, needs 1 clean row per ad shown: whose it was, where it sat, and what it billed. Each night, a job copies 2 raw tables out of 2 systems. The ad server provides ad_events, a log with a row for every ad shown, every click on one, and every verdict its click-fraud filter reached about a click. Billing provides accounts, a nightly snapshot of the advertiser accounts that are open. Write the DAG that builds the inventory team's table of ads shown from 2026-10-09 to 2026-11-07; billing's month ended 2026-10-31.
 
+## 1) Raw tables
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| ad_events | Daily log of ads served, clicks, and fraud verdicts; 1 UTC-day file copied the next morning; keeps the last 3 nights. | 285,128 | 12 |
+| accounts | Nightly snapshot of open advertiser accounts; keeps only the latest copy. | 14,872 | 28 |
+
 ## Result
 
 | | |

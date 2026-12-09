@@ -6,6 +6,16 @@
 
 You're a data engineer at a grocery delivery app. A customer orders from a store's shelves in the app, a shopper walks the aisles picking each item and scanning it into the bags, and a driver brings them to the door. Finance needs 1 clean row per order: whether it was delivered, how many items it charged, what they cost, and the tip. The order service provides order_events, a live table with a row each time an order is placed, changed or delivered. The shopper app provides scans, a log with a row for every item scanned into an order. The merchandising system provides prices, a nightly snapshot of the stores' price list. Write the DAG that builds finance's table of the orders placed from 2026-10-16 to 2026-11-14.
 
+## 1) Raw tables
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| order_events | Live order-service table of order and tip changes; old rows are deleted; keeps only the last 6 hours. | 42,594 | 20 |
+| scans | Daily log of items scanned into orders; 1 UTC-day file copied the next morning; keeps the last 3 nights. | 223,859 | 10 |
+| prices | Nightly snapshot of the stores' whole price list; keeps only the latest copy. | 33,555 | 28 |
+
 ## Result
 
 | | |

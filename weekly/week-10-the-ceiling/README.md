@@ -6,6 +6,14 @@
 
 You're a data engineer at an airline. Every airport reports its weather about once an hour as a METAR, a short line of code that pilots read. Collectors logged each METAR as 1 JSON line, and the dispatch team needs 1 clean row per report to study the delays around New Year. Write the code that turns the log into that table.
 
+## 1) Raw input
+
+#### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
+
+| Table | Contents and retention | Full-table rows | Sample rows |
+|---|---|---:|---:|
+| Weather-report stream (source name not specified in DOC) | Collector log of METAR/SPECI reports; covers each airport's files for the same 4 days. Retention policy: Not specified in DOC. | 1,000,000 | 10 |
+
 ## Result
 
 | | |
