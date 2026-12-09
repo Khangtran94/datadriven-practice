@@ -21,7 +21,9 @@ The sample-data section must appear before the condition browser so learners can
 
 ## 3. Documented sample data section
 
-Use one shared section with the heading **Documented sample data**, and always divide it into these parts, in this exact order:
+Use one shared section with the heading **Documented sample data**, and always divide it into these parts, in this exact order.
+
+The corresponding `Week_X_DOC.md` must itself contain the SOURCE INVENTORY required below, generated from the official brief according to `skills/make-weekly-DOC/weekly_DOC_markdown.md`. Treat that DOC inventory as the immediate source for the Atlas inventory. Before building the Atlas, verify that the DOC inventory is consistent with the official brief. If the brief specifies metadata that the DOC omitted or marked unknown, correct the DOC first; do not carry the omission into the Atlas. Mark a detail `Not specified in DOC` only when the official brief itself does not specify it.
 
 ### A. SOURCE INVENTORY — TABLE RETENTION AND SAMPLE COUNTS
 
@@ -103,6 +105,7 @@ The technology-specific wording is the only intended difference in the six-stage
 ## 6. Accuracy and consistency rules
 
 - The official brief and `Week_X_DOC.md` take precedence over README summaries, reference code, and prior Atlas wording.
+- The SOURCE INVENTORY in `Week_X_DOC.md` is the immediate source for the Atlas inventory, but it must be verified against the official brief. If the DOC omits a fact that the brief documents, correct the DOC before updating the Atlas; do not label that fact `Not specified in DOC`.
 - Do not modify challenge code, starter files, target schemas, sample data or scoring rules while editing Atlas content unless separately requested.
 - Do not fabricate missing sample rows, expected values, source fields, condition coverage, scores or hidden-data behavior.
 - Keep `DATA SOURCE` in English and describe the actual source-to-target lineage.
@@ -116,7 +119,9 @@ The technology-specific wording is the only intended difference in the six-stage
 Before publishing a weekly Atlas:
 
 - [ ] Challenge title, domain, objective and DATA SOURCE match the official brief.
-- [ ] Source inventory includes every documented source, its documented contents/retention behavior, full-table row count when available, and exact sample row count; unknown metadata is marked `Not specified in DOC`.
+- [ ] The corresponding Week_X_DOC.md contains the SOURCE INVENTORY generated under weekly_DOC_markdown.md, and it has been checked against the official brief.
+- [ ] Source inventory includes every documented source, its documented contents/retention behavior, full-table row count when available, and exact sample row count; unknown metadata is marked `Not specified in DOC` only when the official brief does not specify it.
+- [ ] Any metadata present in the official brief but missing or incorrectly marked unknown in Week_X_DOC.md has been corrected in the DOC before Atlas generation.
 - [ ] Column dictionary includes all source and target fields.
 - [ ] Every documented source sample row is present.
 - [ ] Every expected target row and column is present.
