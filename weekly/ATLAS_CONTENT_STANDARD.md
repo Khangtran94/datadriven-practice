@@ -16,7 +16,7 @@ Every weekly Atlas must use the same content sequence:
 4. **Learning conditions** — the week’s condition-specific lessons, retaining the six-section learning structure below.
 5. **References and provenance** — link the documentation and identify which examples are documented versus illustrative.
 
-The sample-data section must appear before the condition browser so learners can inspect the complete contract before opening individual conditions.
+The sample-data section must appear before the condition browser so learners can inspect the complete contract before opening individual conditions. The shared page-header sequence is: week breadcrumb, page title, short introduction, then the unified Challenge Overview. Account/sign-in controls, metrics and learning-progress controls must not appear before or interrupt that sequence; place them after the overview. A source-to-target or architecture diagram that belongs to the challenge explanation must be inside the overview card immediately after DATA SOURCE and before its requirements/summary footer. Do not leave such a diagram in a later standalone section. Do not invent a diagram when the official brief and existing Atlas content do not call for one.
 
 ## 3. Documented sample data section
 
