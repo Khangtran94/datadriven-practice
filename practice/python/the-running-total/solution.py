@@ -1,7 +1,5 @@
 def prefix_sum(nums):
   total = []
-  new = 0
-  for i in nums:
-    new += i
-    total.append(new)
+  for i in range(len(nums)):
+    total.append(sum(nums[:i+1]))
   return total
