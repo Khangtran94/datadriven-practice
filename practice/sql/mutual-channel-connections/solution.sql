@@ -1,7 +1,5 @@
-SELECT distinct sender_id
+SELECT sender_id
 FROM chat_msgs
-WHERE channel = '#engineering'
-INTERSECT
-SELECT distinct sender_id
-FROM chat_msgs
-WHERE channel = '#data-team'
+WHERE channel IN ('#engineering','#data-team')
+GROUP BY 1
+HAVING COUNT(DISTINCT channel) = 2
