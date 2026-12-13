@@ -1,6 +1,6 @@
 # The Freshest Record
 
-*Duplicates everywhere. Only the most recent version of the truth survives.*
+*Old trouble keeps flaring up. Only what was never seen before earns a page.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_freshest_record)
 
