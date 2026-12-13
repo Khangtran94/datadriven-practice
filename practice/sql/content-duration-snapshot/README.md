@@ -1,6 +1,6 @@
 # Content Duration Snapshot
 
-*A popularity snapshot by duration.*
+*The longest runs earn the front page; nothing gets left off the list.*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/content_duration_snapshot)
 
