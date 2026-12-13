@@ -1,6 +1,6 @@
 # Recent Price Drops
 
-*The price just dropped. Who noticed?*
+*Some sit on the shelf, some just left it. Find them all.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/recent_price_drops)
 
