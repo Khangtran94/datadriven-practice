@@ -1,6 +1,6 @@
 # Three-Value Sum Combinations
 
-*Pick three. See what they add up to.*
+*Pick 3. See what they add up to.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/three_value_sum_combinations)
 
