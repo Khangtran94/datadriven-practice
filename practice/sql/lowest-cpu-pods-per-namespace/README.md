@@ -1,6 +1,6 @@
 # Lowest CPU Pods per Namespace
 
-*The five lightest pods per namespace.*
+*The 5 lightest pods per namespace.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/lowest_cpu_pods_per_namespace)
 
