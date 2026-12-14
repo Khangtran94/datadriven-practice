@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-14 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
-| [The Rotated Array](./practice/python/the-rotated-array) | Python | Medium | 2026-12-08 |
+| [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-12-08 |
 | [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-12-07 |
 | [Services at Median Uptime](./practice/sql/services-at-median-uptime) | SQL | Hard | 2026-12-07 |
