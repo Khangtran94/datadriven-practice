@@ -1,3 +1,4 @@
-SELECT COUNT(*) AS query_count
+SELECT user_id, COUNT(*) AS keyboard_searches
 FROM search_queries
-WHERE LOWER(search_term) LIKE '%monitor%'
+WHERE search_term ILIKE '%mechanical keyboard%'
+GROUP BY 1
