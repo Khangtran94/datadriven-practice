@@ -28,6 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Additive Chain](./practice/python/the-additive-chain) | Python | Easy | 2026-12-14 |
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-14 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
