@@ -669,7 +669,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-07-03 |
 | [Top Lessons Each Month](./practice/sql/top-lessons-each-month) | SQL | Hard | 2026-07-03 |
 | [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-07-03 |
-| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-07-03 |
+| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-07-03 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-07-03 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-07-03 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-07-03 |
