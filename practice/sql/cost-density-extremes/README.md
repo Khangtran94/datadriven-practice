@@ -2,7 +2,7 @@
 
 *Some regions pack more cost per node than others.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/cost_density_extremes)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cost_density_extremes)
 
 ## How it went
 

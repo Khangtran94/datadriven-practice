@@ -268,7 +268,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-08-27 |
 | [Top Error-Service Pair](./practice/sql/top-error-service-pair) | SQL | Hard | 2026-08-27 |
 | [The Open Question](./practice/sql/the-open-question) | SQL | Hard | 2026-08-27 |
-| [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Medium | 2026-08-27 |
+| [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-08-27 |
 | [Many Eyes](./practice/sql/many-eyes) | SQL | Hard | 2026-08-27 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-08-27 |
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-08-27 |
