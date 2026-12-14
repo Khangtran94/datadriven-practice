@@ -2,7 +2,7 @@
 
 *Traffic has a rhythm across the hours. Find where it runs busiest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_shape_of_a_day)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_shape_of_a_day)
 
 ## How it went
 
