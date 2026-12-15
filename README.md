@@ -28,6 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Same Aisle](./practice/spark/the-same-aisle) | Spark | Medium | 2026-12-15 |
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-15 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-15 |
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-15 |
