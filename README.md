@@ -28,6 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Names Without Receipts](./practice/sql/names-without-receipts) | SQL | Medium | 2026-12-15 |
 | [Still on the Shelf](./practice/spark/still-on-the-shelf) | Spark | Medium | 2026-12-15 |
 | [The Same Aisle](./practice/spark/the-same-aisle) | Spark | Medium | 2026-12-15 |
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-15 |
