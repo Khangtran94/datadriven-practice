@@ -28,6 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-14 |
 | [The Letter Census](./practice/python/the-letter-census) | Python | Medium | 2026-12-14 |
