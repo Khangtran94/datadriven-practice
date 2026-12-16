@@ -320,3 +320,24 @@ Before publishing or updating any week, run this regression gate and fix every f
 - [ ] **Technical validity:** HTML structure is balanced, JavaScript parses, all internal links resolve, there are no duplicate IDs, and the page works at desktop and mobile widths.
 
 Do not consider a week ready to publish merely because it looks correct in a screenshot. The content, links, interaction behavior and regression checks above are all release requirements.
+
+## 7. HTML document integrity and cross-week isolation
+
+Every PROBLEM_ATLAS.html is one standalone HTML document. Never append or embed another week's complete page.
+
+Before editing:
+- Fetch the exact target week's current file and its current SHA.
+- Confirm the target folder, week number, title and week-specific slug from authoritative files.
+- Use other weeks only as visual/content references. Never use their entire HTML as the target file's base or concatenate their page-level markup, styles, scripts, initialization or condition data.
+- Preserve only the target week's own authentication/progress-sync configuration. Keep its slug, localStorage/progress keys, Supabase identifiers, page title, breadcrumb, footer, sample data and condition data week-specific.
+
+Before committing, verify:
+1. Exactly one doctype, one <html> pair, one <head> pair and one <body> pair.
+2. No nested or second HTML document and no content after the final </html> except whitespace.
+3. No duplicate Supabase library include, initialization block, auth/progress handler, page-level script, condition array, DOM ID or event listener.
+4. The configured week slug/title and all sample/condition content match the target week.
+5. Search the entire final HTML for the previous week's slug, title, distinctive headings and sample identifiers. Any unexplained cross-week match blocks publication.
+6. Inspect the complete diff against the fetched target file. Explain every changed block; reject unexplained large copied sections or wholesale replacement.
+7. Re-fetch the committed file and repeat the structural and cross-week checks on the repository version.
+
+If any check fails, do not commit. Rebuild from the correct target-week sources and rerun the checks. Report checks that could not be performed as unverified. Do not repair an existing week unless the user explicitly authorizes that specific update.
