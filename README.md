@@ -28,6 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Count by Severity Tier](./practice/spark/alert-count-by-severity-tier) | Spark | Easy | 2026-12-16 |
 | [Names Without Receipts](./practice/spark/names-without-receipts) | Spark | Medium | 2026-12-15 |
 | [Names Without Receipts](./practice/sql/names-without-receipts) | SQL | Medium | 2026-12-15 |
 | [Still on the Shelf](./practice/spark/still-on-the-shelf) | Spark | Medium | 2026-12-15 |
