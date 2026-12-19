@@ -1,6 +1,6 @@
 # Metric Value Quarter Complement
 
-*2 metrics that accidentally match.*
+*Last year's numbers, exactly as recorded.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/metric_value_quarter_complement)
 
