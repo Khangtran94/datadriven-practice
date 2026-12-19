@@ -1,6 +1,6 @@
 # Best Accuracy to Training Time Ratio
 
-*Fast to train. Accurate too. Which model?*
+*Which models need another round of training?*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/best_accuracy_to_training_time_ratio)
 
