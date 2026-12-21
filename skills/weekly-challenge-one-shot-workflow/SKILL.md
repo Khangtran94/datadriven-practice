@@ -23,14 +23,14 @@ Never overwrite an existing artifact merely because the user invoked the workflo
 4. Identify every named condition and reconcile its count against all authoritative source files.
 5. If the official challenge source or essential files are unavailable, do not invent missing facts. Complete only independent tasks that remain evidence-supported and report the blocker precisely.
 
-## Phase 1 — Canonical weekly documentation
+## Phase 1 — User-provided weekly documentation (no generation)
 
-Create `Week_N_DOC.md` using `skills/make-weekly-DOC/weekly_DOC_markdown.md` when it does not already exist.
+The user will provide `Week_N_DOC.md` personally. **Never create, draft, regenerate, or overwrite this file as part of the one-shot workflow.**
 
-- Preserve the official tagline, challenge description, mess description, complete source inventory, all documented sample input rows, target schema, every expected sample output row, business notes, and schedule/runtime constraints.
-- Verify inventory metadata against the official brief. Keep full-table counts distinct from sample counts; mark unknowns only when the brief itself is silent.
-- Preserve null versus absent fields, literal null markers, ordering, types, timestamps, precision, identifiers, and exact values.
-- Never fabricate hidden-dataset rows, expected outputs, retention policies, counts, or business rules.
+- Locate and read the exact `Week_N_DOC.md` supplied by the user before creating the Challenge Overview or Problem Atlas.
+- Treat it as the canonical weekly documentation for source inventory, sample inputs, target schema, expected sample outputs, notes, and schedule. Cross-check against the official README/brief and repository source files; report discrepancies rather than silently changing the user's DOC.
+- If the DOC is not present or cannot be accessed, stop DOC-dependent work and ask the user to provide it. Continue only tasks that are genuinely independent of DOC content and remain supported by authoritative source evidence.
+- Preserve the DOC unchanged. If a correction appears necessary, explain the discrepancy and ask the user to update the DOC; do not edit it.
 
 ## Phase 2 — Challenge learning overview
 
@@ -97,7 +97,7 @@ If a gate cannot be executed, record it as unverified. Do not claim deployment o
 
 ## Phase 7 — Checkpoints and Git publishing
 
-- Commit each logical deliverable or phase separately when practical: DOC, overview/analysis, PostgreSQL companion, Atlas, taxonomy map/browser, homepage, and final QA ledger.
+- Commit each logical deliverable or phase separately when practical: overview/analysis, PostgreSQL companion, Atlas, taxonomy map/browser, homepage, and final QA ledger. The user-provided Week_N_DOC.md is read-only and is never a workflow deliverable or commit target.
 - After each completed checkpoint, record the commit SHA and scope in a week-specific rollout/checkpoint ledger so it can be reverted independently.
 - Never force-push or rewrite Git history. Correct defects with new commits or targeted reverts.
 - Work on the latest main branch state. Fetch before edits; use current blob SHAs; on conflicts, re-fetch and reconcile before retrying.
