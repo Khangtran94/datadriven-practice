@@ -40,19 +40,19 @@
 | Category | Count |
 |---|---:|
 | DSR-01 | 12 |
-| DSR-02 | 31 |
+| DSR-02 | 32 |
 | DSR-03 | 73 |
-| DSR-04 | 43 |
-| BDT-01 | 26 |
+| DSR-04 | 44 |
+| BDT-01 | 25 |
 | BDT-02 | 18 |
 | BDT-03 | 7 |
 | BDT-04 | 33 |
 | BDT-05 | 37 |
-| BDT-06 | 18 |
+| BDT-06 | 19 |
 | DPI-01 | 14 |
 | DPI-02 | 15 |
 | DPI-03 | 37 |
-| DPI-04 | 14 |
+| DPI-04 | 12 |
 | DPI-05 | 2 |
 
 ## Condition-level mapping
@@ -473,10 +473,10 @@ One row per condition. `Why` states the classification principle applied to the 
 
 | ID | Condition | Legacy topic | Primary | Secondary | Why |
 |---:|---|---|---|---|---|
-| 1 | The OS under its own name | Platform | **BDT-01** | DSR-03 | The condition maps source-specific labels, codes, or vocabulary to a canonical domain meaning. |
+| 1 | The OS under its own name | Platform | **BDT-01** | — | Operating-system and platform labels map to the canonical platform enum. |
 | 2 | Times in other units | Timestamps | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
-| 3 | Build number glued on | App version | **DPI-04** | BDT-05 | The condition requires preserving or selecting the correct historical version/snapshot rather than overwriting history with current state. |
-| 4 | The wait in a key of its own | Event time | **DSR-03** | — | The condition's primary concern is canonical value representation; this default is flagged for manual review. |
+| 3 | Build number glued on | App version | **DSR-03** | — | The release/build pair is parsed into a canonical semantic-version value. |
+| 4 | The wait in a key of its own | Event time | **DSR-04** | — | The device queue wait is a time-duration input used to reconstruct the event instant. |
 | 5 | Upper case ids | Event identity | **DSR-03** | — | UUID casing is normalized without changing the underlying identifier. |
 | 6 | Names from a tracking plan | Event names | **BDT-01** | DSR-03 | The condition maps source-specific labels, codes, or vocabulary to a canonical domain meaning. |
 | 7 | The flag as text | Debug filtering | **BDT-06** | BDT-01 | The condition determines whether a record is eligible, valid, billable, or excluded under a business rule. |
@@ -486,9 +486,9 @@ One row per condition. `Why` states the classification principle applied to the 
 | 11 | An id that is no id | Device identity | **BDT-02** | — | The all-zero/withheld advertising ID must not be treated as a real device identity. |
 | 12 | Times written as text | Timestamps | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
 | 13 | An anonymous id as the user | User identity | **BDT-02** | — | A device/install identity must resolve to the signed-in user only under the documented attribution rule. |
-| 14 | Pixel GET lines | Alternate transport | **DSR-03** | — | The condition's primary concern is canonical value representation; this default is flagged for manual review. |
+| 14 | Pixel GET lines | Alternate transport | **DSR-02** | — | A pixel GET request is decoded from an alternate transport representation. |
 | 15 | The user id as a float | User identity | **DSR-03** | — | A numeric user ID must be represented as the canonical text identifier without precision/notation loss. |
-| 16 | Only a build number | App version | **DPI-04** | BDT-05 | The condition requires preserving or selecting the correct historical version/snapshot rather than overwriting history with current state. |
+| 16 | Only a build number | App version | **DSR-03** | — | A build number alone is not a semantic app version and must not be mistaken for one. |
 | 17 | The phone clock is off | Event time | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
 | 18 | Thousands marks in an id | User identity | **DSR-03** | — | Locale-specific digit grouping must be removed before canonical ID comparison. |
 | 19 | A 12 hour clock | Timestamps | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
@@ -496,9 +496,9 @@ One row per condition. `Why` states the classification principle applied to the 
 | 21 | Named by a later sign in | Stateful identity | **BDT-02** | — | Earlier anonymous events are attributed to the user who next signs in on that device. |
 | 22 | navigator.platform on the web | Platform | **BDT-01** | DSR-03 | The condition maps source-specific labels, codes, or vocabulary to a canonical domain meaning. |
 | 23 | No send time at all | Event time | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
-| 24 | Sent hours or days late | Late data | **DPI-03** | DPI-04 | The condition tests late arrival, replay, correction, event ordering, or reprocessing semantics. |
+| 24 | Sent hours or days late | Late data | **DPI-03** | DSR-04 | Offline events arrive late; event time must be reconstructed separately from ingestion time. |
 | 25 | Sent again by a retry | Idempotency | **DPI-01** | — | The condition requires stable row/event identity and one logical record per unique key. |
-| 26 | Names off the list | Unknown events | **BDT-01** | DSR-03 | The condition maps source-specific labels, codes, or vocabulary to a canonical domain meaning. |
+| 26 | Names off the list | Unknown events | **BDT-06** | — | Events outside the supported analytics event contract are excluded from canonical activity. |
 | 27 | Numerals of another alphabet | Unicode digits | **DSR-03** | — | The condition normalizes primitive values, null/sentinel representations, numeric formats, units, or locale-dependent text. |
 | 28 | After someone signs out | Shared device | **BDT-02** | — | Shared-device events must resolve to the correct user across sign-out/sign-in boundaries. |
 | 29 | Turkish i and I | Unicode casing | **DSR-03** | — | The condition normalizes primitive values, null/sentinel representations, numeric formats, units, or locale-dependent text. |
@@ -506,7 +506,7 @@ One row per condition. `Why` states the classification principle applied to the 
 | 31 | Year 2569 or year 0008 | Calendar parsing | **DSR-04** | — | The condition tests parsing or canonicalizing a time/date representation, timestamp precision, timezone, or clock encoding. |
 | 32 | A UUID run together | Event identity | **DSR-03** | — | A hyphenless UUID is the same identifier after canonical formatting. |
 | 33 | A word where the user goes | Anonymous markers | **BDT-02** | — | Sentinel words must not become a fabricated user entity. |
-| 34 | Keys in camelCase | Field names | **DSR-01** | — | The condition concerns source field structure, schema selection, or the source/target data contract. |
+| 34 | Keys in camelCase | Field names | **DSR-01** | — | Legacy camelCase source keys map to the canonical target schema fields. |
 | 35 | User id as a number | User identity | **DSR-03** | — | Numeric user IDs must be serialized as canonical text identifiers. |
 
 ## Checkpoint validation
