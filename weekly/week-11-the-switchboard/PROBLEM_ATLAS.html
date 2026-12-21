@@ -141,7 +141,7 @@ section.references{position:relative;margin:26px 0 14px!important;padding:16px 0
 .expected-output pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:600px){.condition-ribbon{position:relative;top:auto}}
 </style>
-</head><body><main>
+<style>.tax-pill{display:inline-block;flex:0 0 auto;margin-left:6px;padding:2px 6px;border:1px solid #42627c;border-radius:999px;color:#a9d9ff;font-size:9px;font-weight:800;letter-spacing:.02em;white-space:nowrap}#taxonomy{min-width:230px}</style></head><body><main>
 <header><div class="topline"><span class="week">WEEK 11</span><span>DATA ENGINEERING</span><span>·</span><span>THE SWITCHBOARD</span></div><h1>Problem Atlas</h1><p class="intro">Thirty operational data conditions, taught through structured source data, failure-versus-correct execution results, implementation steps and validation cases.</p>
 <section class="problem-brief" aria-label="Challenge overview"><div class="brief-heading"><div><span class="brief-kicker">THE CHALLENGE · WEEK 11</span><h2>The Switchboard</h2></div><span class="brief-type">PYTHON · TELECOMMUNICATIONS</span></div><p class="brief-summary">A phone company has two generations of switches, each exporting call-detail records in its own dialect. Billing needs one clean row per customer-originated call. The engineering challenge is to recover the call's identity, parties, UTC pickup time, talk duration and outcome without losing calls or emitting duplicates.</p><div class="source-line"><strong>DATA SOURCE</strong><span>JSONL call-detail records (CDRs) emitted by legacy circuit switches and newer SIP / session-border-controller systems · 1,000,000 source lines</span></div><div class="brief-visual diagram"><h2>Challenge flow · from heterogeneous switch CDRs to one billing row per call</h2>
 <svg viewBox="0 0 1100 205" role="img" aria-label="Two generations of telecom switches produce inconsistent JSON call records. A parser and normalizer classify records, normalize phone numbers and UTC times, merge duplicate and multipart call IDs, then emit a six-field billing row.">
@@ -200,7 +200,7 @@ section.references{position:relative;margin:26px 0 14px!important;padding:16px 0
 <p class="assessment-note"><strong>Largest opportunities:</strong> high-frequency gaps include 10-digit national numbers (17.9%, 76%), local time with offset (17.9%, 76%), text causes (18.4%, 79%), and MOC aliases (3.9%, 45%). Billsec-only pickup reconstruction is also weak (6.0%, 46%).</p>
 <p class="assessment-note"><strong>Measurement source:</strong> Week 11 <code>README.md</code> → “Result” and “What the stream held”. Scored 29 November 2026. Work per record was 0.85× median; accuracy determines score first, with work per record used as a tie-breaker.</p>
 </section>
-<div class="toolbar"><input id="search" placeholder="Search conditions, fields, formats…" aria-label="Search conditions"><select id="cat" aria-label="Filter by category"><option value="">All categories</option></select><button id="clear">Clear filters</button><button id="reset">Reset progress</button></div>
+<div class="toolbar"><input id="search" placeholder="Search conditions, fields, formats…" aria-label="Search conditions"><select id="cat" aria-label="Filter by category"><option value="">All categories</option></select><select id="taxonomy" aria-label="Filter by primary taxonomy category"><option value="">All taxonomy categories</option><option value="DSR-01">DSR-01 · Schema & Type Contracts</option><option value="DSR-02">DSR-02 · Parsing & Serialization</option><option value="DSR-03">DSR-03 · Value Normalization</option><option value="DSR-04">DSR-04 · Time Representation</option><option value="BDT-01">BDT-01 · Domain Mapping & Classification</option><option value="BDT-02">BDT-02 · Identity & Entity Resolution</option><option value="BDT-03">BDT-03 · Relational Composition</option><option value="BDT-04">BDT-04 · Aggregation & Measurement</option><option value="BDT-05">BDT-05 · Temporal Business Rules</option><option value="BDT-06">BDT-06 · Eligibility & Exclusion</option><option value="DPI-01">DPI-01 · Identity Keys & Deduplication</option><option value="DPI-02">DPI-02 · Incremental Processing & Retention</option><option value="DPI-03">DPI-03 · Late Arrival, Replay & Ordering</option><option value="DPI-04">DPI-04 · History & Change Preservation</option><option value="DPI-05">DPI-05 · Completeness & Referential Integrity</option></select><button id="clear">Clear filters</button><button id="reset">Reset progress</button></div>
 <div class="layout"><nav class="list" id="list" aria-label="Week 11 conditions"></nav><article class="detail" id="detail"><div class="empty">Choose a condition to begin.</div></article></div>
 
 <section class="references" aria-label="References and provenance">
@@ -218,14 +218,17 @@ let selected = 1;
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const code = s => '<pre>'+esc(s.replace(/\\n/g,"\n"))+'</pre>';
 function table(rows){return '<table><thead><tr><th>Validation Scenario</th><th>Test Input</th><th>Expected Result</th></tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+const TAXONOMY_BY_ID={"1":{primary:"DSR-03",secondary:[]},"2":{primary:"DSR-04",secondary:[]},"3":{primary:"BDT-01",secondary:["DSR-03"]},"4":{primary:"DSR-02",secondary:[]},"5":{primary:"BDT-04",secondary:[]},"6":{primary:"DSR-03",secondary:[]},"7":{primary:"DSR-04",secondary:[]},"8":{primary:"BDT-01",secondary:["DSR-03"]},"9":{primary:"DSR-04",secondary:[]},"10":{primary:"DSR-03",secondary:[]},"11":{primary:"DSR-03",secondary:[]},"12":{primary:"DSR-01",secondary:[]},"13":{primary:"DSR-03",secondary:[]},"14":{primary:"DSR-03",secondary:[]},"15":{primary:"DSR-03",secondary:[]},"16":{primary:"DSR-03",secondary:[]},"17":{primary:"DSR-04",secondary:[]},"18":{primary:"DSR-03",secondary:[]},"19":{primary:"DSR-03",secondary:[]},"20":{primary:"DSR-02",secondary:[]},"21":{primary:"DPI-01",secondary:[]},"22":{primary:"DSR-03",secondary:[]},"23":{primary:"DSR-03",secondary:[]},"24":{primary:"BDT-01",secondary:["DSR-03"]}};
+const TAXONOMY_ITEMS=conditions;
+TAXONOMY_ITEMS.forEach((item,index)=>{if(item.id==null)item.id=index+1;const tax=TAXONOMY_BY_ID[String(item.id)];if(tax){item.primaryCategory=tax.primary;item.secondaryTags=tax.secondary;}});
 function render(){
- const q=$("search").value.trim().toLowerCase(),cat=$("cat").value;
- const shown=conditions.filter(c=>(!cat||c.topic===cat)&&(!q||JSON.stringify(c).toLowerCase().includes(q)));
+ const q=$("search").value.trim().toLowerCase(),cat=$("cat").value,tax=$("taxonomy").value;
+ const shown=conditions.filter(c=>(!cat||c.topic===cat)&&(!tax||c.primaryCategory===tax)&&(!q||JSON.stringify(c).toLowerCase().includes(q)));
  $("count").textContent=completed.size+" / "+conditions.length+" understood · "+shown.length+" shown";
  $("fill").style.width=(completed.size/conditions.length*100)+"%";
  $("list").replaceChildren();
  if(shown.length&&!shown.some(c=>c.id===selected)) selected=shown[0].id;
- for(const c of shown){const b=document.createElement("button");b.className="item"+(c.id===selected?" active":"");b.innerHTML='<span class="num">'+String(c.id).padStart(2,"0")+'</span><span class="name">'+esc(c.title)+'</span><span class="tick">'+(completed.has(c.id)?"✓":"○")+'</span>';b.addEventListener("click",()=>{selected=c.id;render()});$("list").appendChild(b)}
+ for(const c of shown){const b=document.createElement("button");b.className="item"+(c.id===selected?" active":"");b.innerHTML='<span class="num">'+String(c.id).padStart(2,"0")+'</span><span class="name">'+esc(c.title)+'</span><span class="tax-pill">'+(c.primaryCategory||'')+'</span><span class="tick">'+(completed.has(c.id)?"✓":"○")+'</span>';b.addEventListener("click",()=>{selected=c.id;render()});$("list").appendChild(b)}
  if(!shown.length){$("detail").innerHTML='<div class="empty">No matching conditions. Try another search or clear the filters.</div>';return}
  const c=conditions.find(x=>x.id===selected);
  const assessment=conditionHandled[c.id-1]?"Handled":"Needs work";
@@ -452,5 +455,8 @@ render();
     });
   }
 })();
+
+document.getElementById("taxonomy").addEventListener("change",render);
+document.getElementById("clear").addEventListener("click",()=>{document.getElementById("taxonomy").value="";render();});
 </script>
 </body></html>
