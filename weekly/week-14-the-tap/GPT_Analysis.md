@@ -3,7 +3,7 @@
 **Challenge type:** Python streaming / event normalization  
 **Scored submission:** handler.py  
 **Reference:** gold_submit.py  
-**Contract and measured results:** README.md and the official Week 14 brief  
+**Contract and measured results:** Week_14_DOC.md, README.md and the official Week 14 brief  
 **Evaluation:** 0.8539 · rank #2 of 9 · +150 points · 914,656 / 930,444 records recovered  
 **Work per record:** 4.5× median · **Statements:** 447
 
@@ -24,7 +24,7 @@ The most important correctness gaps visible in the submitted code are:
 5. **Device placeholder rejection is incomplete.** Only a few invalid IDs are blocked; the reference rejects a much broader set of shared, withheld and synthetic identifiers.
 6. **Anonymous user aliases are incomplete.** The challenge explicitly says some SDKs put the device ID or a $device-prefixed value in the user field before sign-in. The submitted _norm_user does not recognize those patterns.
 7. **The 10-minute eager attribution can finalize identity too early.** An anonymous event is emitted as soon as a next sign-in within 600 seconds is already visible. A later-arriving earlier sign-in can still be valid within the seven-day delivery window. The reference uses a watermark with a safety horizon before flushing held events.
-8. **The event-time contract includes queue_ms, but neither checked implementation contains that field.** This is a contract/reference parity gap, not a difference unique to the submission. It should be explicitly tested and resolved rather than silently assumed covered.
+8. **The README describes a queue_ms condition, but the declared Week_14_DOC.md source schema does not include that field.** Neither checked implementation handles it. This is a discrepancy between the condition narrative and the formal source-field list, not a confirmed field-level contract requirement; investigate against the actual condition evidence before adding parser behavior.
 
 The 4.5× median work-per-record figure is also worth addressing. The submitted history uses sorted per-device run lists and linear scans for next-user lookup; the reference uses binary search and a watermark-based flush. That is a plausible performance contributor, but the README does not identify a specific timeout or performance penalty, so it remains a complexity concern rather than a proven cause of score loss.
 
@@ -427,7 +427,7 @@ def _epoch_of(self, fields):
     return recv
 ~~~
 
-The reference _compute_time also accepts received, client and sent timestamps, but neither file contains queue_ms. This is therefore not a submission-vs-reference difference; it is a visible gap between the written brief and both checked implementations. The 75% recovery for this condition makes it important to investigate.
+The reference _compute_time also accepts received, client and sent timestamps, but neither file contains queue_ms. This is not a submission-vs-reference difference. The README's condition narrative says older mobile releases supplied queue_ms, while the declared source fields in Week_14_DOC.md omit it. The 75% recovery for this condition makes the discrepancy important to investigate, but it should not be described as part of the formal input schema until reconciled.
 
 **Proposed contract fallback**
 
@@ -437,7 +437,7 @@ if queue_ms is not None and 0 <= queue_ms <= MAX_WAIT * 1000:
     return math.floor(received_at - queue_ms / 1000)
 ~~~
 
-Apply this only when the documented queue_ms field is present and the client_ts/sent_at pair is unavailable or invalid. Confirm the unit from the field name/brief and reject negative or over-seven-day waits. Add a fixture where received_at is known and queue_ms is 30,000; expected event_time is 30 seconds earlier.
+Apply this only if the queue_ms field is confirmed in the condition's actual input records or an authoritative source specification, and the client_ts/sent_at pair is unavailable or invalid. Confirm the unit and reject negative or over-seven-day waits. Add a fixture where received_at is known and queue_ms is 30,000; expected event_time is 30 seconds earlier.
 
 ### 4.7 Device placeholders: the rejection list is too short
 
@@ -622,7 +622,7 @@ These are proposed tests derived from the brief and README. They were not run ag
 - A device ID and a user ID are different identity domains. A device-shaped value in user_id must not be treated as a signed-in account.
 - Event time and arrival time are different clocks. Use the device-side wait to correct drift, but wait for the late-arrival horizon before finalizing state that a later record can change.
 - Null is safer than a fabricated value. A build number is not an app release; a placeholder is not a device; an unknown event name should not be silently mapped to a different action.
-- A reference solution is evidence, not an infallible specification. The queue_ms condition is described by the README but absent from both checked implementations, so the contract must be tested independently.
+- A reference solution is evidence, not an infallible specification. The README describes queue_ms, but the declared Week_14_DOC.md source schema omits it and both checked implementations ignore it; reconcile the condition narrative with the actual source shape before treating it as a formal contract field.
 
 ---
 
