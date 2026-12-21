@@ -78,14 +78,14 @@ Use this group when the main challenge concerns keys, duplicates, completeness, 
 
 For learning and solution design, use this default order before applying downstream business rules:
 
-1. **DSR-04 — Time Representation:** parse timestamps, identify units and offsets, normalize precision and convert to the canonical timezone (normally UTC when the contract requires it).
+1. **DSR — Data Structure & Representation:** validate schema/types, parse source representations, normalize values and standardize time. DSR-04 is especially important for timestamp units, offsets, precision and canonical timezone; DSR-01 through DSR-03 cover the other structural and value-format requirements.
 2. **BDT-02 — Identity & Entity Resolution:** establish which real-world entity each usable identifier refers to, including temporal identity resolution when the source documents it.
 3. **DPI-01 — Identity Keys & Deduplication:** establish row-level identity, enforce the documented uniqueness rule and resolve duplicate records.
 4. **Business interpretation:** apply domain mappings, eligibility, temporal business rules, joins and calculations using the normalized and identified data.
 
 This is a **default processing priority**, not a rule that every condition must be forced into these categories or that every pipeline must execute these steps in a rigid sequence. Source parsing and basic value normalization may be prerequisites; some identity and deduplication decisions may be interdependent. Preserve the condition's true primary category, and use secondary tags where appropriate.
 
-The guiding principle is: **make source values comparable and interpretable first; establish entity and row identity next; apply business meaning after that.** If a business rule reveals a need to revise an earlier normalization or identity decision, document that dependency rather than hiding it inside the business transformation.
+The guiding principle is: **standardize the full source representation first (DSR-01–DSR-04, with special attention to time); establish real-world entity identity next (BDT-02); establish row identity and deduplicate after that (DPI-01); then apply downstream business meaning.** If a business rule reveals a need to revise an earlier normalization or identity decision, document that dependency rather than hiding it inside the business transformation.
 
 1. **Classify the condition, not the challenge.** A single challenge will normally span several categories.
 2. **Choose one primary category.** Ask: "If this condition fails, what is the main kind of correctness that is broken?"
@@ -110,7 +110,8 @@ The following pilot maps documented challenge requirements to the taxonomy. Thes
 |---|---|---|---|
 | Strict JSON field types and missing/null distinctions | DSR-01 | DSR-02 | The contract distinguishes source shape and JSON values. |
 | Collector records arrive as JSON lines; web may report through a 1-pixel image | DSR-02 | DSR-01 | The source representation/transport must be interpreted without changing the output contract. |
-| Lowercase event IDs and device IDs | DSR-03 | DPI-01 | Canonical ID formatting is the main task; IDs also participate in row identity. |
+| Lowercase event IDs in the required UUID format | DSR-03 | DPI-01 | Canonical formatting is required for exact event-key matching; row uniqueness is a separate DPI-01 concern. |
+| Lowercase device IDs and reject IDs that cannot identify one install | DSR-03 | BDT-02, DPI-05 | Normalize the identifier's representation, then resolve whether it identifies one device entity; unusable IDs become null. |
 | Event-name aliases mapped to the allowed snake-case enum | BDT-01 | DSR-03 | The central task is mapping source labels to domain-approved event names. |
 | Collector time less device wait; fallback to collector time | BDT-05 | DSR-04, DPI-03 | Event-time meaning depends on send/wait behavior; timestamps also require correct representation. |
 | Anonymous event attributed to the next sign-in on its device | BDT-02 | DPI-03, DPI-05 | The central task is identity resolution; delayed arrival/availability can affect whether attribution is possible. |
@@ -139,7 +140,7 @@ The following pilot maps documented challenge requirements to the taxonomy. Thes
 |---|---|---|---|
 | Event timestamps stored as microseconds since epoch | DSR-04 | DSR-01 | The timestamp unit and representation must be interpreted correctly. |
 | Event rows contain serve/click/invalid/valid types with overloaded detail | DSR-01 | BDT-01 | Source shape is unusual; event meaning determines how detail is interpreted. |
-| Account IDs formatted with dashes in the account snapshot but not consistently in events | DSR-03 | BDT-03 | Canonical key representation is needed before joining the account entity. |
+| Customer IDs appear with and without dashes across ad events; the account snapshot uses dashes and the target requires 10 digits without dashes | DSR-03 | BDT-03 | Canonicalize the account identifier before relating the impression to its account; the documented target representation is explicit. |
 | Account-local served date and month | BDT-05 | DSR-04 | The business date depends on the account's timezone, not simply UTC date. |
 | Use latest account copy before the ad, otherwise first copy | BDT-03 | BDT-05, DPI-04 | The transformation requires a temporal lookup against snapshot history. |
 | Clicked flag remains true even if the latest fraud verdict makes the click unbillable | BDT-01 | BDT-05 | Two target measures intentionally have different business semantics. |
