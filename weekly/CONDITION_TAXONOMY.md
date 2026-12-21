@@ -28,6 +28,24 @@ Do not force a condition into a category based only on its implementation. For e
 
 ---
 
+## 1A. Data preparation priority
+
+The following is the preferred **processing order** when a condition requires multiple dependent steps. It is not a rule that every condition must be classified into the first category.
+
+1. **DSR-04 — Time Representation:** parse source timestamps, identify units and offsets, normalize precision, and convert to the canonical timezone (normally UTC) before using the instant in downstream logic.
+2. **BDT-02 — Identity & Entity Resolution:** resolve source identifiers to the correct real-world entity, including aliases, merged identities, anonymous-to-known attribution, and time-dependent ownership when the condition's main question is *who does this record belong to?*
+3. **DPI-01 — Identity Keys & Deduplication:** establish the row-level identity/unique key and enforce one-row-per-key behavior after canonical values and entity identity are understood.
+4. **Remaining transformation and processing rules:** apply domain mapping, relational composition, temporal business rules, eligibility, aggregation, incremental/replay behavior, and history preservation as required.
+
+### Priority is not classification
+
+- A timestamp parse/conversion condition remains **DSR-04**, even if its output is later used by a business rule.
+- A badge-to-employee or anonymous-user-to-account resolution condition is **BDT-02**, even if a unique key is used to implement it.
+- A repeated row condition is **DPI-01** when the tested requirement is duplicate identity / one-row-per-key. Use **DPI-03** when the tested requirement is replay, late arrival, ordering, or reprocessing semantics. Use both only when the brief states two independently testable requirements.
+- If a condition tests a business date, effective period, shift assignment, or rate applicability, classify the business decision as **BDT-05**; add DSR-04 only if timestamp representation is a separate requirement.
+
+---
+
 ## 2. Category definitions
 
 ### DSR — Data Structure & Representation
