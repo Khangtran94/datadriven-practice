@@ -74,6 +74,19 @@ Use this group when the main challenge concerns keys, duplicates, completeness, 
 
 ## 3. Classification rules
 
+### Normalization-first processing priority
+
+For learning and solution design, use this default order before applying downstream business rules:
+
+1. **DSR-04 — Time Representation:** parse timestamps, identify units and offsets, normalize precision and convert to the canonical timezone (normally UTC when the contract requires it).
+2. **BDT-02 — Identity & Entity Resolution:** establish which real-world entity each usable identifier refers to, including temporal identity resolution when the source documents it.
+3. **DPI-01 — Identity Keys & Deduplication:** establish row-level identity, enforce the documented uniqueness rule and resolve duplicate records.
+4. **Business interpretation:** apply domain mappings, eligibility, temporal business rules, joins and calculations using the normalized and identified data.
+
+This is a **default processing priority**, not a rule that every condition must be forced into these categories or that every pipeline must execute these steps in a rigid sequence. Source parsing and basic value normalization may be prerequisites; some identity and deduplication decisions may be interdependent. Preserve the condition's true primary category, and use secondary tags where appropriate.
+
+The guiding principle is: **make source values comparable and interpretable first; establish entity and row identity next; apply business meaning after that.** If a business rule reveals a need to revise an earlier normalization or identity decision, document that dependency rather than hiding it inside the business transformation.
+
 1. **Classify the condition, not the challenge.** A single challenge will normally span several categories.
 2. **Choose one primary category.** Ask: "If this condition fails, what is the main kind of correctness that is broken?"
 3. **Use secondary tags sparingly.** Add them only when a second category represents a real, independently useful learning dimension.
@@ -162,6 +175,8 @@ The following pilot maps documented challenge requirements to the taxonomy. Thes
 ## 5. What the pilot tells us
 
 The three-group model can classify both Python and SQL/DAG requirements without creating separate taxonomies for each language.
+
+The agreed design priority is normalization-first: standardize time representation (DSR-04), resolve real-world identity (BDT-02), establish row keys and deduplicate (DPI-01), and then apply business interpretation. This is a preferred reasoning and processing order, not a forced taxonomy label or an inflexible execution dependency.
 
 The most useful distinction is not "Python vs SQL", but:
 
