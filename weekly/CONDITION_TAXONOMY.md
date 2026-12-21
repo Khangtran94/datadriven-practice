@@ -1,10 +1,10 @@
 # Problem Atlas — Condition Taxonomy
 
-**Status:** Pilot v0.1  
-**Scope:** Cross-week taxonomy for Python and SQL/DAG challenges  
+**Status:** v1.0 — rolled out across Weeks 01–14  
+**Scope:** Cross-week taxonomy for all 380 documented conditions across 14 Python, SQL and DAG challenges  
 **Purpose:** Classify the engineering problem tested by a condition, not the programming language or SQL feature used to implement it.
 
-This taxonomy is being piloted against Weeks 8, 11, 13 and 14. It is not yet a mandate to rewrite existing Atlas pages. The corresponding `Week_X_DOC.md` files remain the source of truth for challenge requirements.
+The taxonomy has been applied to all 380 documented conditions across Weeks 01–14. The corresponding `Week_X_DOC.md` files remain the source of truth for challenge requirements; the taxonomy is a classification layer and does not change those requirements.
 
 ---
 
@@ -213,7 +213,7 @@ Similarly, identity is not one single problem:
 - Resolving an ID to a real-world person/device/account → BDT-02.
 - Enforcing one row per key → DPI-01.
 
-### Known boundaries to review before broad rollout
+### Boundary rules applied during rollout
 
 1. **DPI-04 vs BDT-05:** History preservation is a pipeline responsibility; interpreting which historical value applies at a business instant is a downstream domain rule.
 2. **DPI-03 vs BDT-02:** Delayed sign-in/event arrival may affect anonymous attribution, but identity resolution remains the primary condition when the question is "who owns this event?"
@@ -222,20 +222,34 @@ Similarly, identity is not one single problem:
 
 ---
 
-## 6. Rollout recommendation
+## 6. Rollout and maintenance
 
-Do not rewrite all existing Atlas pages in one pass.
+The v1.0 taxonomy is now applied to all 380 conditions across the 14 existing weekly Atlas pages.
 
-1. Review this pilot and adjust category boundaries if needed.
-2. Treat the taxonomy as stable only after it works on more than these four selected weeks.
-3. Add a compact primary category and optional secondary tags to each condition in weekly Atlas pages.
-4. Add homepage filters only after the weekly condition metadata is consistent.
-5. Keep the six-stage learning structure in `ATLAS_CONTENT_STANDARD.md` unchanged; taxonomy labels supplement it and do not replace the learning sequence.
+- Every condition has one primary category and zero or more secondary tags.
+- Existing week-local condition IDs and legacy topics are preserved.
+- Each weekly Atlas provides a primary-category filter and visible category label while retaining its legacy topic filter and search.
+- The cross-week browser at [CONDITION_TAXONOMY.html](CONDITION_TAXONOMY.html) supports search and filtering by category and week.
+- The root homepage links to the cross-week browser.
+- The six-stage learning structure in `ATLAS_CONTENT_STANDARD.md` remains unchanged.
 
-## 7. Source documents used in this pilot
+For future weeks, classify from the official brief and `Week_X_DOC.md`, preserve the source contract, and add the new condition metadata to the shared mapping and Atlas browser. Do not create a new category for a one-off implementation detail. Treat later corrections as new Git commits so earlier checkpoints remain available.
 
+## 7. Source documents used
+
+- [Week 1 — The Handoff DOC](week-01-the-handoff/Week_1_DOC.md)
+- [Week 2 — The Manifest DOC](week-02-the-manifest/Week_2_DOC.md)
+- [Week 3 — The Register DOC](week-03-the-register/Week_3_DOC.md)
+- [Week 4 — The Interface DOC](week-04-the-interface/Week_4_DOC.md)
+- [Week 5 — The Close DOC](week-05-the-close/Week_5_DOC.md)
+- [Week 6 — The Dwell DOC](week-06-the-dwell/Week_6_DOC.md)
+- [Week 7 — The Timetable DOC](week-07-the-timetable/Week_7_DOC.md)
 - [Week 8 — The Auction DOC](week-08-the-auction/Week_8_DOC.md)
+- [Week 9 — The Basket DOC](week-09-the-basket/Week_9_DOC.md)
+- [Week 10 — The Ceiling DOC](week-10-the-ceiling/Week_10_DOC.md)
 - [Week 11 — The Switchboard DOC](week-11-the-switchboard/Week_11_DOC.md)
+- [Week 12 — The Shot DOC](week-12-the-shot/Week_12_DOC.md)
 - [Week 13 — The Timecard DOC](week-13-the-timecard/Week_13_DOC.md)
 - [Week 14 — The Tap DOC](week-14-the-tap/Week_14_DOC.md)
 - [Atlas content standard](ATLAS_CONTENT_STANDARD.md)
+- [Complete 380-condition mapping](CONDITION_TAXONOMY_MAP.md)
