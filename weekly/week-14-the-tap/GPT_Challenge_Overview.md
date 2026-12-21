@@ -28,7 +28,7 @@ The source is a collector log, not a relational table with a documented table na
 - Android app events, including older SDK releases.
 - Web app events, including a fallback one-pixel image request when scripts are blocked.
 
-The documented first sample record is:
+The complete ten-record sample input and expected output are transcribed in [Week_14_DOC.md](./Week_14_DOC.md). The first record is shown here as a worked example:
 
 ~~~json
 {
@@ -48,7 +48,7 @@ The documented first sample record is:
 
 For this record, the device-side wait is 30 seconds (sent_at minus client_ts). Subtracting that wait from the collector timestamp gives the event time 2026-12-07T13:00:26Z. The event ID is canonicalized to lowercase; the remaining values already match the output contract.
 
-The official page exposes a ten-record sample viewer. The repository does not contain a separate Week_14_DOC.md, and the text-accessible brief exposes the first sample record but not the other nine records. This overview reproduces only the visible documented record; it does not invent the remaining sample rows.
+The repository's `Week_14_DOC.md` now contains all ten sample input records and their ten expected target rows. Use that file as the local, line-by-line sample reference; this overview keeps one worked example to avoid duplicating the full sample tables.
 
 ## 3. Field normalization and event semantics
 
@@ -103,7 +103,7 @@ event_time  = received_at - device_wait
 
 The SDK may keep an event offline for up to seven days. Late uploads are therefore expected, and the stream can arrive out of event-time order. If no usable send-time pair exists, the collector timestamp is the safe fallback described by the brief.
 
-The input can express time as epoch seconds, milliseconds, microseconds or nanoseconds, ISO text, locale-formatted text, 12-hour text, or calendar-specific years. Parse values into one UTC timeline before ordering or assigning user identity. The brief also describes queue_ms as a standalone wait field for older releases; it is a separate documented case and should be explicitly validated rather than assumed to be covered by client_ts/sent_at logic.
+The input can express time as epoch seconds, milliseconds, microseconds or nanoseconds, ISO text, locale-formatted text, 12-hour text, or calendar-specific years. Parse values into one UTC timeline before ordering or assigning user identity. The README's hidden-condition inventory separately describes `queue_ms` as a standalone wait field, but `Week_14_DOC.md` does not list it among the documented source fields. Treat this as a discrepancy between the condition narrative and the declared input schema, not as an established field in the formal source contract.
 
 ## 5. Exclusions and collector artifacts
 
@@ -155,9 +155,10 @@ Scoring is cell-based: +1 for a correct value (including a correct null), 0 for 
 
 ## 9. References and provenance
 
-- [Official Week 14 challenge brief](https://datadriven.io/community/week-14) — source contract, sample viewer, output schema, analytics notes and scoring rules.
+- [Week_14_DOC.md](./Week_14_DOC.md) — repository's complete transcription of the source contract, all ten sample inputs, all ten expected rows, execution model and scoring rules.
+- [Official Week 14 challenge page](https://datadriven.io/community/week-14) — original challenge publication.
 - [Week 14 README](./README.md) — score, column accuracy, condition inventory and explanations of the hidden data conditions.
 - [handler.py](./handler.py) — the submitted implementation that was scored.
 - [gold_submit.py](./gold_submit.py) — reference implementation for comparison.
 
-There is no Week_14_DOC.md in the current repository folder. The overview therefore cites the official community brief and README directly and does not invent a documentation file or hidden sample rows.
+`Week_14_DOC.md` is now present and supplies the full ten-record sample set. The overview uses it as the local contract/sample reference and keeps the README separate as the source for scored condition measurements.
