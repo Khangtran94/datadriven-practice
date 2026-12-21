@@ -1,8 +1,8 @@
-# Condition Taxonomy Map — Rollout Checkpoint 1
+# Condition Taxonomy Map — v1.0 Rollout
 
-**Status:** Revised first-pass mapping inventory for all 380 conditions across Weeks 01–14.
+**Status:** v1.0 baseline mapping for all 380 conditions across Weeks 01–14. The three requested priority categories (DSR-04, BDT-02, DPI-01) received focused source-contract review; remaining business/processing categories are source-grounded baseline classifications and may be refined as the Atlas evolves.
 
-**Method:** Primary categories are assigned from the condition title and legacy topic, with documented context used as supporting evidence. The map preserves all condition IDs and week-local topics. It is a reviewable taxonomy proposal, not a claim about hidden data.
+**Method:** Primary categories are assigned from the condition title and legacy topic, with documented context used as supporting evidence. The map preserves all condition IDs and week-local topics. It is a documented classification layer, not a claim about hidden-data behavior or sample coverage.
 
 **Priority review applied:** DSR-04 timestamp representation, BDT-02 entity identity, and DPI-01 row/event uniqueness have been explicitly checked and corrected against the weekly contract notes. Identifier formatting remains DSR-03 (not entity resolution); business-effective dates remain BDT-05; duplicate retries remain DPI-01 unless the requirement is specifically replay/order semantics (DPI-03).
 
@@ -515,4 +515,9 @@ One row per condition. `Why` states the classification principle applied to the 
 - [x] 380 conditions mapped, matching the documented 14-week Atlas inventory.
 - [x] Every condition has exactly one valid primary category.
 - [x] Existing condition IDs and legacy topics preserved.
-- [ ] Manual source-DOC review and weekly Atlas integration are subsequent checkpoints.
+- [x] Priority review applied to DSR-04, BDT-02, and DPI-01 using the corresponding weekly DOC contract notes.
+- [x] Source-driven classification refinements applied to the remaining categories where the weekly DOC made the business rule explicit.
+- [x] All 14 weekly Atlas pages synchronized with this mapping.
+- [x] Primary-category filters and visible primary-category labels added to all 14 weekly Atlas pages.
+- [x] Cross-week taxonomy browser created with category/week filters.
+- [ ] Browser interaction and responsive behavior still require a real browser smoke test; no such test is claimed here.
