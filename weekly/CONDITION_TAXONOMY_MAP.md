@@ -4,6 +4,8 @@
 
 **Method:** Primary categories are assigned from the condition title and legacy topic, with documented context used as supporting evidence. The map preserves all condition IDs and week-local topics. It is a reviewable taxonomy proposal, not a claim about hidden data.
 
+**Priority review applied:** DSR-04 timestamp representation, BDT-02 entity identity, and DPI-01 row/event uniqueness have been explicitly checked and corrected against the weekly contract notes. Identifier formatting remains DSR-03 (not entity resolution); business-effective dates remain BDT-05; duplicate retries remain DPI-01 unless the requirement is specifically replay/order semantics (DPI-03).
+
 ## Classification guardrails
 
 - DSR-04: timestamp/date/clock representation and normalization only. Business date, shift, rate-effective period, and billing-calendar decisions are BDT-05.
@@ -38,20 +40,20 @@
 | Category | Count |
 |---|---:|
 | DSR-01 | 14 |
-| DSR-02 | 26 |
-| DSR-03 | 88 |
+| DSR-02 | 28 |
+| DSR-03 | 92 |
 | DSR-04 | 41 |
-| BDT-01 | 17 |
-| BDT-02 | 32 |
-| BDT-03 | 8 |
+| BDT-01 | 23 |
+| BDT-02 | 19 |
+| BDT-03 | 6 |
 | BDT-04 | 24 |
-| BDT-05 | 23 |
-| BDT-06 | 23 |
+| BDT-05 | 27 |
+| BDT-06 | 24 |
 | DPI-01 | 16 |
 | DPI-02 | 13 |
 | DPI-03 | 38 |
-| DPI-04 | 17 |
-| DPI-05 | 0 |
+| DPI-04 | 14 |
+| DPI-05 | 1 |
 
 ## Condition-level mapping
 
