@@ -69,3 +69,21 @@ Apply the shared 15-category condition taxonomy consistently to all 380 document
 - Preserve Supabase identifiers, local progress keys, and authentication configuration.
 - Do not modify `GPT_Analysis.md`.
 - Never infer hidden-dataset behavior or claim browser testing that was not run.
+
+
+## CP-10 — One-shot weekly workflow
+
+| Checkpoint | Scope | Commit | State |
+|---|---|---|---|
+| CP-10a | Add reusable end-to-end weekly workflow skill | `2d861906e55eaf1fc91434ec5934be51b17403ec` | Saved |
+| CP-10b | Integrate DOC skill with one-shot workflow authorization | `65fa934ccf6b84a9057f0c0cdd242e359c8ec7c4` | Saved |
+| CP-10c | Integrate challenge-review skill and explicit named-week approval override | `cc5c12012ba1049048b26b3502104303d36b8e48` | Saved |
+| CP-10d | Add one-shot workflow entry point to Atlas content standard | `5669d7d6d05179156d74ae10196d5f575883eb34` | Saved |
+
+The three ChatGPT automations (Weekly DE Problem Atlas, Weekly Challenge Deep Dive, and Weekly DE Challenge Review) were updated separately to delegate named-week "do all tasks" requests to the master skill. Their existing schedules, timezone settings, enabled/paused states, and other settings were preserved. These automation configuration changes are stored in ChatGPT, not as Git commits.
+
+### One-line invocation
+
+"Look for Week N and do all the tasks."
+
+This phrase authorizes the full named-week workflow and commits for newly created deliverables. It does not authorize overwriting existing artifacts or modifying unrelated weeks/files.
