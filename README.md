@@ -29,6 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Where the Fleet Lives](./practice/spark/where-the-fleet-lives) | Spark | Hard | 2026-12-16 |
 | [Alert Count by Severity Tier](./practice/spark/alert-count-by-severity-tier) | Spark | Easy | 2026-12-16 |
 | [Names Without Receipts](./practice/spark/names-without-receipts) | Spark | Medium | 2026-12-15 |
