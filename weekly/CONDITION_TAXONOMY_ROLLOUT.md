@@ -32,12 +32,10 @@ Apply the shared 15-category condition taxonomy consistently to all 380 document
 | CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 14 | `96e0d01c1616c50a3ea7d4aff7e5e85e10c84e1d` | Saved |
 | CP-05 | Cross-week taxonomy browser | `a8d528eca851ec35204a4556af7637b30000d20f` | Superseded by CP-05b |
 | CP-05b | Sync cross-week browser with final reviewed mapping | `a52cbd0bf56bc1a414b6619b74a752f975e002a2` | Saved |
-| CP-09 | Final structural and mapping consistency QA recorded | `9c65aaa177f9722aa88f3ec1ebc7485751d84de3` | Superseded by CP-10 |
-| CP-05 | Cross-week taxonomy browser | `a8d528eca851ec35204a4556af7637b30000d20f` | Saved |
 | CP-06 | Homepage taxonomy discovery link | `2ef873fcfed388e887e2d89977653edf1a02c4fd` | Saved |
 | CP-07 | Taxonomy v1.0 definitions and 14 source-DOC references | `4869c6e5e345c92796d9059faae0e6471c04b981` | Saved |
 | CP-08 | Atlas content standard updated for visible labels and dual filters | `ccea0fd43c82f53c317e7677532366b2a508aa94` | Saved |
-| CP-10 | Final mapping/browser/page sync verification | `a52cbd0bf56bc1a414b6619b74a752f975e002a2` | Saved |
+| CP-09 | Final mapping/browser/page sync verification | `77f187926b1aa7d691463e7d947938373e23913e` | Saved |
 
 ## Rollback policy
 
