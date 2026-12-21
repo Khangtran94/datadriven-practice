@@ -341,3 +341,36 @@ Before committing, verify:
 7. Re-fetch the committed file and repeat the structural and cross-week checks on the repository version.
 
 If any check fails, do not commit. Rebuild from the correct target-week sources and rerun the checks. Report checks that could not be performed as unverified. Do not repair an existing week unless the user explicitly authorizes that specific update.
+
+
+## 7. Cross-week condition taxonomy
+
+Every learning condition must use the shared taxonomy defined in [CONDITION_TAXONOMY.md](./CONDITION_TAXONOMY.md). The taxonomy classifies the engineering problem being tested, not the language, SQL function, or implementation pattern.
+
+### Required condition metadata
+
+- **Primary category:** exactly one canonical category ID (for example, `DSR-04`, `BDT-02`, or `DPI-01`).
+- **Secondary tags:** zero or more canonical category IDs, used only when a second concern is independently relevant to the condition.
+- **Legacy topic:** may remain as a human-readable, week-specific grouping, but it must not replace the canonical primary category.
+- **Condition title:** describe the problem being solved; do not rename conditions solely to fit a taxonomy label.
+
+### Classification rules
+
+1. Classify from the official brief and `Week_X_DOC.md`; use existing Atlas examples only as supporting context. Never infer a requirement from hidden data or a submission's observed score alone.
+2. Assign one primary category based on the condition's main failure mode. Add secondary tags only for independently testable cross-cutting requirements.
+3. Keep the processing-priority sequence distinct from category assignment: normalize time representation (DSR-04), resolve entity identity (BDT-02), establish row identity and deduplication (DPI-01), then apply the remaining business and processing rules where required.
+4. A condition about parsing/converting a timestamp is DSR-04; a condition about which business date, shift, week, or effective rate applies is BDT-05.
+5. A condition about resolving a record to a real-world entity is BDT-02; a condition about a stable row key or one-row-per-key behavior is DPI-01.
+6. Duplicate identity and replay semantics are distinct. Use DPI-01 for duplicate rows / uniqueness; use DPI-03 for late arrival, replay, ordering, or reprocessing behavior. Use both only when both requirements are independently tested.
+7. Preserve the existing condition IDs and progress-storage identifiers. Taxonomy rollout must not renumber conditions or change the Supabase progress key contract.
+8. The condition browser must allow filtering by canonical primary category. Existing search and legacy topic filters may remain available.
+9. A category must not be added to a condition unless the source requirement supports it. If a mapping is genuinely ambiguous, mark it for review in the rollout catalog instead of silently guessing.
+
+### Rollout and validation
+
+- Maintain a cross-week mapping inventory with week, condition ID, condition title, primary category, secondary tags, and source rationale.
+- Verify that every condition has exactly one valid primary category and that every secondary tag is a valid category ID.
+- Verify that the number of mapped conditions equals the number of condition records in that week's Atlas.
+- Check that category filters, search, selection, and local/cloud learning progress still work after page updates.
+- Do not claim browser interaction tests unless they were actually run.
+- Apply the taxonomy consistently to all existing and future weekly Atlas pages; do not modify challenge source requirements or rewrite unrelated learning content as part of classification.
