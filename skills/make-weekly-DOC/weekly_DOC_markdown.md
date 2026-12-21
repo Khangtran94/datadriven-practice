@@ -93,3 +93,8 @@ Include the run dates and timing, data window, execution model, language/runtime
 - Check that all five headings appear once and in the required order, and that no stale JSONL sample blocks remain when samples are intended to be tables.
 - Report the created file path and concise validation results.
 - Do not commit or push anything unless I explicitly ask.
+
+
+## Full weekly workflow integration
+
+When invoked as part of the user's "look for Week N and do all the tasks" / "process Week N" workflow, follow `skills/weekly-challenge-one-shot-workflow/SKILL.md`. That explicit named-week request authorizes committing a newly created `Week_N_DOC.md` as one checkpoint. For standalone DOC-generation requests that do not invoke the complete workflow, retain the normal rule above: do not commit unless the user explicitly asks. Never overwrite an existing DOC without explicit authorization to update that exact file.
