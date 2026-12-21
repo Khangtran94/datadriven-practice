@@ -349,9 +349,12 @@ Every learning condition must use the shared taxonomy defined in [CONDITION_TAXO
 
 ### Required condition metadata
 
-- **Primary category:** exactly one canonical category ID (for example, `DSR-04`, `BDT-02`, or `DPI-01`).
-- **Secondary tags:** zero or more canonical category IDs, used only when a second concern is independently relevant to the condition.
-- **Legacy topic:** may remain as a human-readable, week-specific grouping, but it must not replace the canonical primary category.
+- **Primary category:** exactly one canonical category ID (for example, `DSR-04`, `BDT-02`, or `DPI-01`), stored as `primaryCategory` in the Atlas condition metadata.
+- **Secondary tags:** zero or more canonical category IDs, stored as `secondaryTags` and used only when a second concern is independently relevant to the condition.
+- **Legacy topic:** preserve the existing human-readable, week-specific topic/category field and its filter; it must not replace the canonical primary category.
+- **Visible label:** show the primary category ID on each condition-list item; show secondary tags where present in the condition detail.
+- **Filters:** provide a separate primary-category filter while retaining search and the legacy topic/category filter. Clearing filters must reset both filters.
+- **Cross-week discovery:** link the root homepage to `CONDITION_TAXONOMY.html`, which searches all mapped conditions and filters by primary category and week.
 - **Condition title:** describe the problem being solved; do not rename conditions solely to fit a taxonomy label.
 
 ### Classification rules
