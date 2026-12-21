@@ -377,3 +377,8 @@ Every learning condition must use the shared taxonomy defined in [CONDITION_TAXO
 - Check that category filters, search, selection, and local/cloud learning progress still work after page updates.
 - Do not claim browser interaction tests unless they were actually run.
 - Apply the taxonomy consistently to all existing and future weekly Atlas pages; do not modify challenge source requirements or rewrite unrelated learning content as part of classification.
+
+
+## 14. New-week execution entry point
+
+For a newly released challenge, the end-to-end orchestration contract is `skills/weekly-challenge-one-shot-workflow/SKILL.md`. When the user names a new week and asks to do all tasks, use that workflow to coordinate the canonical DOC, challenge overview, submission analysis, optional PostgreSQL companion, Problem Atlas, taxonomy mapping/browser, homepage reconciliation, QA and rollback checkpoints. This entry point does not weaken the existing source-accuracy, no-overwrite, week-isolation, taxonomy, or verification requirements in this standard.
