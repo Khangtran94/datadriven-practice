@@ -2,7 +2,7 @@
 
 *Compute cumulative metric values within each department using window operations.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/department_running_totals)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/department_running_totals)
 
 ## How it went
 
