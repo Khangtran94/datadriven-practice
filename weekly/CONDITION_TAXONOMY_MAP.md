@@ -39,12 +39,12 @@
 
 | Category | Count |
 |---|---:|
-| DSR-01 | 12 |
+| DSR-01 | 13 |
 | DSR-02 | 32 |
-| DSR-03 | 73 |
+| DSR-03 | 74 |
 | DSR-04 | 44 |
 | BDT-01 | 25 |
-| BDT-02 | 18 |
+| BDT-02 | 16 |
 | BDT-03 | 7 |
 | BDT-04 | 33 |
 | BDT-05 | 37 |
@@ -221,7 +221,7 @@ One row per condition. `Why` states the classification principle applied to the 
 | 11 | A state that came days late | Late arrivals & replays | **DPI-03** | — | A state arriving days late must restate the affected billing result. |
 | 12 | A rate change during the stay | Tariffs & effective dates | **BDT-05** | DPI-04 | The condition decides which business date, shift, effective period, rate, or time-dependent rule applies. |
 | 13 | Line codes typed at the gate | Normalization & validation | **BDT-01** | — | Gate line codes map source vocabulary to canonical line meaning. |
-| 14 | Camel-case JSON keys | Booking references & JSON | **BDT-02** | DPI-05 | The condition resolves aliases, identifiers, or ownership to the correct real-world entity. |
+| 14 | Camel-case JSON keys | Booking references & JSON | **DSR-01** | — | Camel-case JSON field names are mapped to the canonical schema names. |
 | 15 | Visit keys with leading zeros | Normalization & validation | **DSR-03** | — | Visit-key leading zeros are part of canonical identifier formatting. |
 | 16 | A test line that went live | Shipping line snapshots | **BDT-05** | — | A shipping line's transition from test to live is an effective business state. |
 | 17 | A night with no line copy | Shipping line snapshots | **DPI-02** | — | A missing nightly line snapshot is a source completeness/retention issue. |
@@ -235,7 +235,7 @@ One row per condition. `Why` states the classification principle applied to the 
 | 25 | The same day sent twice | Storage charges & restatements | **DPI-03** | — | A repeated daily source delivery is a replay/restatement, not a new business day. |
 | 26 | Numbers with no check digit | Normalization & validation | **DSR-03** | — | The numeric identifier needs canonical check-digit representation. |
 | 27 | UTC formatted 3 ways | Timestamps & terminal days | **DSR-04** | — | Multiple UTC timestamp spellings must resolve to the same canonical instant. |
-| 28 | Blank refs holding text | Booking references & JSON | **BDT-02** | DPI-05 | The condition resolves aliases, identifiers, or ownership to the correct real-world entity. |
+| 28 | Blank refs holding text | Booking references & JSON | **DSR-03** | — | A blank reference containing a null marker must normalize to a true missing value. |
 | 29 | Epoch seconds as text | Timestamps & terminal days | **DSR-04** | — | Epoch seconds are parsed into a canonical timestamp instant. |
 | 30 | 2 rates for the same day | Tariffs & effective dates | **BDT-05** | — | Two rates on one day require the effective-rate rule to choose the applicable value. |
 | 31 | The same box on a second visit | Visit history & identity | **BDT-02** | — | The same box can refer to a distinct visit/entity relationship over time. |
