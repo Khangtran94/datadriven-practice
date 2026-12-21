@@ -29,6 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-21 |
 | [The Voracious Few](./practice/sql/the-voracious-few) | SQL | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Where the Fleet Lives](./practice/spark/where-the-fleet-lives) | Spark | Hard | 2026-12-16 |
