@@ -147,3 +147,8 @@ For SQL/DAG score-zero failures, use a similarly prominent explanation of the co
 - Do not create or edit any weekly `GPT_Analysis.md`, and do not commit or push analysis changes, until the user explicitly approves that analysis draft.
 - Creating or updating this reusable skill file does not authorize edits to weekly analysis files.
 - Never overwrite an existing analysis file, and never automatically resolve a case-only filename conflict.
+
+
+## Full weekly workflow authorization
+
+The approval rule above remains in force for standalone review/draft requests. However, when the user explicitly invokes the complete named-week workflow with wording such as "look for Week N and do all the tasks" or "process Week N", this is explicit approval to create and commit a new `GPT_Analysis.md` and any eligible new PostgreSQL companion SQL file for that named week without a separate draft-approval turn. Follow `skills/weekly-challenge-one-shot-workflow/SKILL.md` for the complete sequence and checkpoint policy. This does not authorize overwriting an existing analysis/companion file, resolving a case-only filename conflict automatically, or changing any other week.
