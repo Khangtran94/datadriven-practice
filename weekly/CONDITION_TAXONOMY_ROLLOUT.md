@@ -14,7 +14,26 @@ Apply the shared 15-category condition taxonomy consistently to all 380 document
 | CP-00a | Processing-priority clarification (DSR-04 → BDT-02 → DPI-01) | `147d2e0` (see Git history) | Saved |
 | CP-00b | Shared Atlas content standard | `32d778438d801c7d7ba166879538731de56d6c47` | Saved |
 | CP-01 | First complete mapping inventory, all 380 conditions | `67cf6bed6658b7429f34d301a45ff10d596c1e18` | Superseded by CP-02 |
-| CP-02 | Refined first-pass mapping inventory, all 380 conditions | `fe02a7615972536707a4ca1e98f6c5050e46f747` | Current mapping checkpoint |
+| CP-02 | Refined first-pass mapping inventory, all 380 conditions | `fe02a7615972536707a4ca1e98f6c5050e46f747` | Superseded by CP-03 |
+| CP-03 | Priority classification review + v1.0 mapping for all 380 conditions | `a6939e8819eeb65a9e6c8a84c8f552a53b34f27d` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 01 | `b6d406bc3979e2be359fcc84a2560de1b39d724d` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 02 | `29f4a8d8aca4a09a5ceddd074bbfa2c1e4fcb277` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 03 | `4a2cd7ead9c418da43b3834d07af65867bc79ce8` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 04 | `b81df839587ff2fb694c5bc9f66b272b15faad6f` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 05 | `3bada79b9d9b799aac3cf478faa7c5cf3bae4526` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 06 | `ecad2981319552c0f98f175fadbad7e39817b378` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 07 | `f049621b78d257e3a0d7dd44f18f6cfe738336c8` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 08 | `0eb3463f0804db17449ac7c043d89dada5ec8651` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 09 | `74b1940a5ebaa5e65c84fdb0c1ee81361f461b14` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 10 | `e4da0d5f7419670c5ad52e8a9e6e20c1e24f147a` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 11 | `7bc986b24427020a2a7aec3fed88fb8c5ed811bb` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 12 | `e4d803333102fd50a53ee63157501b98c4461f1c` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 13 | `487ac7d4492e46a3209154da08690b834d07db69` | Saved |
+| CP-04 | Weekly Atlas taxonomy metadata/filter integration — Week 14 | `96e0d01c1616c50a3ea7d4aff7e5e85e10c84e1d` | Saved |
+| CP-05 | Cross-week taxonomy browser | `a8d528eca851ec35204a4556af7637b30000d20f` | Saved |
+| CP-06 | Homepage taxonomy discovery link | `2ef873fcfed388e887e2d89977653edf1a02c4fd` | Saved |
+| CP-07 | Taxonomy v1.0 definitions and 14 source-DOC references | `4869c6e5e345c92796d9059faae0e6471c04b981` | Saved |
+| CP-08 | Atlas content standard updated for visible labels and dual filters | `ccea0fd43c82f53c317e7677532366b2a508aa94` | Saved |
 
 ## Rollback policy
 
@@ -29,12 +48,14 @@ Apply the shared 15-category condition taxonomy consistently to all 380 document
 - [x] Processing-priority clarification saved.
 - [x] Atlas content standard updated.
 - [x] All 14 weekly Atlas condition arrays inventoried (380 total).
-- [x] First-pass primary categories assigned to all 380 conditions.
-- [ ] Review primary classifications against official weekly DOCs, prioritizing DSR-04, BDT-02, and DPI-01.
-- [ ] Add taxonomy metadata to all 14 weekly Atlas pages.
-- [ ] Add primary-category filters without removing legacy-topic search/filter behavior.
-- [ ] Update homepage taxonomy discovery.
-- [ ] Run structural, count, link, and interaction-regression checks.
+- [x] All 380 conditions have one primary category and optional secondary tags in `CONDITION_TAXONOMY_MAP.md`.
+- [x] Priority review completed for DSR-04, BDT-02, and DPI-01; source-driven refinements applied to other categories.
+- [x] All 14 weekly Atlas pages have synchronized taxonomy metadata, visible primary labels, and a dedicated primary-category filter.
+- [x] Existing legacy-topic filters and search remain in place.
+- [x] Cross-week taxonomy browser created with category and week filters.
+- [x] Homepage links to the cross-week browser and retains the 380 / 14-week count.
+- [x] Static structure and mapping consistency checks passed: 380 mapping rows; each page's map matches its week inventory; 15 category options per page.
+- [ ] Real-browser interaction/responsive smoke test remains unverified; no browser test is claimed.
 
 ## Invariants
 
