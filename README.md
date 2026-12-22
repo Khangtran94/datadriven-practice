@@ -29,6 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-22 |
 | [Twice, No More](./practice/sql/twice-no-more) | SQL | Medium | 2026-12-21 |
 | [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-21 |
 | [The Voracious Few](./practice/sql/the-voracious-few) | SQL | Medium | 2026-12-21 |
