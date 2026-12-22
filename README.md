@@ -29,6 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Vowel Hunt](./practice/python/the-vowel-hunt) | Python | Easy | 2026-12-22 |
 | [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-12-22 |
 | [The Prolific Few](./practice/spark/the-prolific-few) | Spark | Medium | 2026-12-22 |
 | [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-22 |
