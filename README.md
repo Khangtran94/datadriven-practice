@@ -1048,7 +1048,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-05-22 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-05-22 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-05-22 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-05-22 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-05-22 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-05-22 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-05-22 |
 | [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-22 |
