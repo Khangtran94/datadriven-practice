@@ -592,7 +592,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-07-13 |
 | [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-07-13 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-07-13 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-07-09 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-07-09 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-07-09 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-07-09 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-07-09 |
