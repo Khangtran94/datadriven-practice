@@ -557,7 +557,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-07-14 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-07-14 |
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-07-14 |
-| [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-07-14 |
+| [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-07-14 |
 | [Overloaded Infrastructure Nodes](./practice/sql/overloaded-infrastructure-nodes) | SQL | Medium | 2026-07-14 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-07-14 |
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-07-14 |
