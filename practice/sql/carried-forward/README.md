@@ -1,8 +1,8 @@
-# Department Running Totals
+# Carried Forward
 
-*Compute cumulative metric values within each department using window operations.*
+*No department gets a fresh start*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/department_running_totals)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/carried_forward)
 
 ## How it went
 

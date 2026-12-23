@@ -864,7 +864,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-06-25 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-06-25 |
 | [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-06-25 |
-| [Department Running Totals](./practice/sql/department-running-totals) | SQL | Hard | 2026-06-25 |
+| [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-06-25 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-06-25 |
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-06-25 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
