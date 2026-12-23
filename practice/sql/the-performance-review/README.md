@@ -1,8 +1,8 @@
-# Batch Job Performance Tiers
+# The Performance Review
 
-*Every batch job gets a grade.*
+*A hundred million rows looks lazy*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/batch_job_performance_tiers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_performance_review)
 
 ## How it went
 
