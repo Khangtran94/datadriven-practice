@@ -594,7 +594,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-07-13 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-07-09 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-07-09 |
-| [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-07-09 |
+| [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-07-09 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-07-09 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-07-09 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-07-09 |
