@@ -871,7 +871,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Hottest Regions by CPU](./practice/sql/hottest-regions-by-cpu) | SQL | Hard | 2026-06-23 |
 | [Satisfaction by Platform](./practice/spark/satisfaction-by-platform) | Spark | Hard | 2026-06-23 |
 | [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-06-23 |
-| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-06-23 |
+| [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-06-23 |
 | [Super Reviewers](./practice/sql/super-reviewers) | SQL | Hard | 2026-06-23 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-06-23 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-06-23 |

@@ -1,8 +1,8 @@
-# Users Per Device Type
+# Screen Presence
 
-*Users per device. The split.*
+*What you're holding shapes the redesign*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_per_device_type)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/screen_presence)
 
 ## How it went
 
