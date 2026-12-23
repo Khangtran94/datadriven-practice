@@ -788,7 +788,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-06-30 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-06-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-06-30 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-06-30 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-06-30 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-06-30 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-06-30 |
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-06-30 |
