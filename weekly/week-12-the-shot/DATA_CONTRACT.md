@@ -47,14 +47,6 @@ shot_counts: machine counter reads every 2 hours and on job change, daily UTC fi
 | started_at | TIMESTAMP/TEXT | NOT NULL | First job read UTC ISO seconds |
 | run_hours | NUMERIC | NOT NULL | Elapsed time between qualifying reads, 2 decimals |
 
-| job | TEXT | KEY, NOT NULL | Exact production job number |
-| part | TEXT | NULL | Part number |
-| shots | INTEGER | NOT NULL | Counter distance across machines where job ran |
-| parts_made | INTEGER | NOT NULL | Shots × cavities active for each shot |
-| scrap_parts | INTEGER | NOT NULL | Scrap parts net of reversals; zero when none |
-| started_at | TIMESTAMP/TEXT | NOT NULL | First job read UTC ISO seconds |
-| run_hours | NUMERIC | NOT NULL | Elapsed time between qualifying reads, 2 decimals |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

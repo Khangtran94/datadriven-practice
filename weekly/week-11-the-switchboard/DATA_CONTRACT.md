@@ -46,13 +46,6 @@ One-million-line JSON collection stream of switch records, 10 sample. Network ha
 | talk_s | INTEGER | NULL | Whole seconds from pickup to release; 0 if never connected |
 | outcome | ENUM | NOT NULL | completed, busy, missed, failed |
 
-| call_id | TEXT | KEY, NOT NULL | Exact switch call ID |
-| caller | TEXT | NULL | E.164 + followed by digits only |
-| callee | TEXT | NULL | E.164 + followed by digits only |
-| connected_at | TIMESTAMP/TEXT | NULL | UTC ISO 8601 seconds |
-| talk_s | INTEGER | NULL | Whole seconds from pickup to release; 0 if never connected |
-| outcome | ENUM | NOT NULL | completed, busy, missed, failed |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

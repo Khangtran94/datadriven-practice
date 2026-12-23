@@ -47,14 +47,6 @@ JSON-lines collector stream, 1,000,000 records / 10 sample, covering four days. 
 | temp_c | NUMERIC/TEXT | NULL | Celsius string, exactly 1 decimal |
 | altimeter_hpa | NUMERIC/TEXT | NULL | hPa string, exactly 1 decimal |
 
-| station | TEXT | KEY, NOT NULL | Four-letter ICAO code |
-| observed_at | TEXT/TIMESTAMP | KEY, NOT NULL | UTC ISO 8601 timestamp |
-| wind_kt | INTEGER | NULL | Mean wind speed, nearest knot (not gust) |
-| visibility_m | INTEGER | NULL | Nearest meter, capped at 9999; statute miles × 1609.344 |
-| ceiling_ft | INTEGER | NULL | Lowest layer > half sky; vertical visibility for obscured sky |
-| temp_c | NUMERIC/TEXT | NULL | Celsius string, exactly 1 decimal |
-| altimeter_hpa | NUMERIC/TEXT | NULL | hPa string, exactly 1 decimal |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules
