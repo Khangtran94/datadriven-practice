@@ -1,8 +1,8 @@
-# Mobile vs Desktop Session Duration
+# Between Two Screens
 
-*Mobile versus desktop. Who stays longer?*
+*One of them kept you longer*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/mobile_vs_desktop_session_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/between_two_screens)
 
 ## How it went
 

@@ -295,7 +295,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Many Eyes](./practice/sql/many-eyes) | SQL | Hard | 2026-08-27 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-08-27 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-08-27 |
-| [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Hard | 2026-08-27 |
+| [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-08-27 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-08-27 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-08-27 |
 | [Top Users by Recent Spend](./practice/sql/top-users-by-recent-spend) | SQL | Medium | 2026-08-27 |
