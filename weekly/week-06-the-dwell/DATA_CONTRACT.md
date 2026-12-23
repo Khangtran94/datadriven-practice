@@ -48,15 +48,6 @@ unit_visit: visit change log, last 7 nights. tariff_rate: full initial load then
 | storage_in_period_usd | NUMERIC | NOT NULL | Portion charged up to close |
 | bill_to | TEXT | NULL | Uppercase bill_to for line on terminal day of discharge |
 
-| visit_gkey | TEXT | KEY, NOT NULL | Exact visit identity, not numeric |
-| unit_nbr | TEXT | NULL | ISO 6346, uppercase no spaces |
-| visit_state | ENUM | NULL | discharged, held, gated_out, transshipped |
-| gate_out_time | TIMESTAMP/TEXT | NULL | ISO 8601 UTC seconds precision |
-| booking_ref | TEXT | NULL | Last booking_ref from remarks JSON |
-| storage_usd | NUMERIC | NOT NULL | Sum of daily storage charges at effective rates |
-| storage_in_period_usd | NUMERIC | NOT NULL | Portion charged up to close |
-| bill_to | TEXT | NULL | Uppercase bill_to for line on terminal day of discharge |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

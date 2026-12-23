@@ -47,14 +47,6 @@ JSON-lines interface-engine log (1,000,000 lines / 10 sample) wrapping HL7 v2.5.
 | observed_at | TIMESTAMP/TEXT | NULL | OBR-7 collection time, UTC seconds precision |
 | status | ENUM/TEXT | NULL | final, preliminary, corrected |
 
-| accession | TEXT | KEY, NOT NULL | First OBR-3 component, uppercase trimmed |
-| test | ENUM/TEXT | KEY, NOT NULL | glucose, sodium, potassium, creatinine, hemoglobin, wbc |
-| patient_id | TEXT | NULL | 8-digit HOSP MR number |
-| value | NUMERIC/TEXT | NULL | Lab value string, exactly 2 decimals |
-| unit | TEXT | NULL | mg/dL, mmol/L, g/dL, 10*3/uL |
-| observed_at | TIMESTAMP/TEXT | NULL | OBR-7 collection time, UTC seconds precision |
-| status | ENUM/TEXT | NULL | final, preliminary, corrected |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

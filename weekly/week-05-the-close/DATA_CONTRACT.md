@@ -48,15 +48,6 @@ raw_payments: nightly payment change log, last 7 nights. raw_fx_rates: daily pub
 | order_ref | TEXT | NULL | Last known order_ref from metadata |
 | merchant_country | TEXT | NULL | Uppercase country on payment creation date |
 
-| payment_id | TEXT | KEY, NOT NULL | Exact unique payment identity |
-| status | ENUM | NULL | authorized, captured, failed, voided, disputed |
-| amount_usd | NUMERIC | NULL | USD amount, 2 decimals |
-| settled_usd | NUMERIC | NOT NULL | Total settled amount in USD, 2 decimals |
-| settled_in_period_usd | NUMERIC | NOT NULL | Settlement attributable to close period, USD, 2 decimals |
-| captured_at | TIMESTAMP/TEXT | NULL | ISO 8601 UTC seconds precision; NULL if never captured |
-| order_ref | TEXT | NULL | Last known order_ref from metadata |
-| merchant_country | TEXT | NULL | Uppercase country on payment creation date |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules
