@@ -1,8 +1,8 @@
-# The Exception Handler
+# A Messy Split
 
-*Good code handles failure as gracefully as success.*
+*This time zero has an alibi*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_exception_handler)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/a_messy_split)
 
 ## How it went
 

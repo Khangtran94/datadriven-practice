@@ -142,7 +142,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [When the Alarm Sounds](./practice/spark/when-the-alarm-sounds) | Spark | Medium | 2026-10-03 |
 | [Phantom Engineers](./practice/spark/phantom-engineers) | Spark | Easy | 2026-10-02 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-02 |
-| [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
+| [A Messy Split](./practice/python/a-messy-split) | Python | Hard | 2026-10-01 |
 | [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-09-30 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-09-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-09-30 |
