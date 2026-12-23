@@ -1,8 +1,8 @@
-# The Transaction Breakdown
+# Past Its Prime
 
-*Multiple time windows. One query. The business wants all of it at once.*
+*Our sales total hides its age*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_transaction_breakdown)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/past_its_prime)
 
 ## How it went
 
