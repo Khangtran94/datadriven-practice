@@ -1,8 +1,8 @@
-# Cart Sizes
+# Bought and Kept
 
-*Power buyers. Big carts.*
+*Returning customers come in two kinds*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cart_sizes)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/bought_and_kept)
 
 ## How it went
 
