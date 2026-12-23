@@ -1,8 +1,8 @@
-# User Devices
+# Signed In Elsewhere
 
-*Desktop, mobile, tablet. What does each user actually use?*
+*You have been seeing other screens*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/user_devices)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/signed_in_elsewhere)
 
 ## How it went
 
