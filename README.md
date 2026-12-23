@@ -846,7 +846,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-06-25 |
 | [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-06-25 |
 | [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-06-25 |
-| [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-06-25 |
+| [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-06-25 |
 | [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Easy | 2026-06-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-06-25 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-06-25 |
