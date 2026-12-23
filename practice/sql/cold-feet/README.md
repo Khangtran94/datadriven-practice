@@ -1,8 +1,8 @@
-# Users Without Sessions
+# Cold Feet
 
-*Account created. Never logged in.*
+*They picked a password and vanished*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_without_sessions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/cold_feet)
 
 ## How it went
 

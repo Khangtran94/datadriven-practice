@@ -784,7 +784,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-06-30 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-06-30 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-06-30 |
-| [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-06-30 |
+| [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-06-30 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-06-30 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-06-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-06-30 |
