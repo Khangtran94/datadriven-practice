@@ -1,8 +1,8 @@
-# Long Searches Containing 'er'
+# In So Many Words
 
-*Long queries with 'er'. A pattern?*
+*Just browsing takes far less typing*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/long_searches_containing_er)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/in_so_many_words)
 
 ## How it went
 
