@@ -914,7 +914,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-06-22 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-06-22 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-06-22 |
-| [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-06-22 |
+| [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-06-22 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-06-22 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-06-22 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-06-22 |
