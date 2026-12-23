@@ -1,8 +1,8 @@
-# Median Failure Rate by Table
+# Dirty Tables
 
-*Half the tables fail more than this.*
+*Cleanup starts with the repeat offender*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/median_failure_rate_by_table)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/dirty_tables)
 
 ## How it went
 
