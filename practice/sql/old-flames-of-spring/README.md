@@ -1,8 +1,8 @@
-# April and May Active Users
+# Old Flames of Spring
 
-*Spring cleaning for the user base. Who was actually around?*
+*We still think about that April*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/april_and_may_active_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/old_flames_of_spring)
 
 ## How it went
 
