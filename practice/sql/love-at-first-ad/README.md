@@ -1,8 +1,8 @@
-# First Interaction Credit
+# Love at First Ad
 
-*Attribute transactions to earliest touchpoint*
+*The second ad gets no credit*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_interaction_credit)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/love_at_first_ad)
 
 ## How it went
 
