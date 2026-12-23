@@ -1,8 +1,8 @@
-# Stock Status
+# Nothing Left to Sell
 
-*Human-readable availability labels.*
+*The store is advertising empty shelves*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/stock_status)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/nothing_left_to_sell)
 
 ## How it went
 
