@@ -1,8 +1,8 @@
-# The Cloud Bill
+# Cloud Cover Charge
 
-*Every provider sent an invoice. Every month tells a different story.*
+*Seeing three clouds gets expensive*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_cloud_bill)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cloud_cover_charge)
 
 ## How it went
 
