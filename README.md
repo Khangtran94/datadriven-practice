@@ -455,7 +455,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-07-16 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-07-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-07-16 |
-| [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-07-16 |
+| [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-07-16 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-07-16 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-07-16 |
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-07-16 |
