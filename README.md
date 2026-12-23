@@ -730,7 +730,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-07-02 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-07-02 |
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
-| [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-07-02 |
+| [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-07-02 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-07-02 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-07-02 |
