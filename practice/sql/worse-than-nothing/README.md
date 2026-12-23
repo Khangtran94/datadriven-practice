@@ -1,8 +1,8 @@
-# Early 2026 Data Pipelines
+# Worse Than Nothing
 
-*Which pipelines ran before the year turned mid.*
+*Zero rows would have been believable*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/early_year_data_pipelines)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/worse_than_nothing)
 
 ## How it went
 

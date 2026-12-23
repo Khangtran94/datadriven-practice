@@ -390,7 +390,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Provinces](./practice/sql/the-provinces) | SQL | Easy | 2026-08-17 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-08-17 |
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-08-17 |
-| [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-08-17 |
+| [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-08-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-08-10 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-08-08 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-06 |
