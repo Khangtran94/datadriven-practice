@@ -1,8 +1,8 @@
-# Frequent Message Senders
+# Something to Say
 
-*Someone is sending too many messages.*
+*You can't look busy sending blanks*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/frequent_message_senders)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/something_to_say)
 
 ## How it went
 
