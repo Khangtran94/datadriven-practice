@@ -1,8 +1,8 @@
-# First Time Learners Per Day
+# First Day of Class
 
-*Brand new users, day by day.*
+*Nobody is the new kid twice*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_time_learners_per_day)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_day_of_class)
 
 ## How it went
 

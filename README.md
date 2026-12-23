@@ -686,7 +686,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Hard | 2026-07-04 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-07-03 |
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-03 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-07-03 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-07-03 |
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-07-03 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-07-03 |
 | [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-07-03 |
