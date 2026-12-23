@@ -1,8 +1,8 @@
-# Top Lessons Each Month
+# The Crowded Podium
 
-*3 lessons a month earn the budget, and no equal gets left behind.*
+*Two pages tied and third vanished*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_lessons_each_month)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_crowded_podium)
 
 ## How it went
 
