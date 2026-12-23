@@ -1,8 +1,8 @@
-# Daily and Weekly Active Users
+# Here Today
 
-*Sessions pile up all day. People are what the growth team counts.*
+*You only count once a day*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/daily_and_weekly_active_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/here_today)
 
 ## How it went
 

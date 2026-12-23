@@ -751,7 +751,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-07-02 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-07-02 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-07-02 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-07-02 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-07-02 |
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-07-02 |
 | [Top Content by Watch Time](./practice/sql/top-content-by-watch-time) | SQL | Hard | 2026-07-02 |
 | [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Medium | 2026-07-02 |
