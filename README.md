@@ -900,7 +900,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-06-22 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-06-22 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-06-22 |
-| [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-06-22 |
+| [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-06-22 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-06-22 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-06-22 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-06-22 |
