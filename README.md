@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Letter Census](./practice/python/the-letter-census) | Python | Medium | 2026-12-14 |
 | [The Additive Chain](./practice/python/the-additive-chain) | Python | Easy | 2026-12-14 |
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-14 |
-| [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-14 |
+| [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |

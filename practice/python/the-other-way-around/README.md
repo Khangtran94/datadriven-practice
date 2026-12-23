@@ -1,8 +1,8 @@
-# The Mirror Index
+# The Other Way Around
 
-*Every value remembers who pointed to it.*
+*In this dictionary meanings come first*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_index)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_other_way_around)
 
 ## How it went
 
