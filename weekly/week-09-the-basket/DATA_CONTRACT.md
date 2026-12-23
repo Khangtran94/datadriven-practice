@@ -46,13 +46,6 @@ order_events: live order/tip change table, only last 6 hours (42,594 rows). scan
 | subtotal | NUMERIC | NOT NULL | Price in force when ordered; weighted items multiply weight × price, rounded cents |
 | tip | NUMERIC | NOT NULL | Customer's last-set tip in dollars, 2 decimals |
 
-| order_id | TEXT | KEY, NOT NULL | Exact 8-digit order number |
-| status | ENUM | NOT NULL | delivered or cancelled |
-| delivered_at | TIMESTAMP/TEXT | NULL | Delivery instant in UTC, ISO seconds |
-| items | INTEGER | NOT NULL | Count each item; each weighed item counts as 1 |
-| subtotal | NUMERIC | NOT NULL | Price in force when ordered; weighted items multiply weight × price, rounded cents |
-| tip | NUMERIC | NOT NULL | Customer's last-set tip in dollars, 2 decimals |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

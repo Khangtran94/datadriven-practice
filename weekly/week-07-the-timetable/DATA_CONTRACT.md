@@ -49,16 +49,6 @@ trip_updates: daily log of vehicle start/end/cancel reports, one file per calend
 | vehicle_id | TEXT | NULL | Digits-only fleet number |
 | unscheduled | BOOLEAN/INTEGER | NOT NULL | 1 when not listed in timetable version in force |
 
-| trip_id | TEXT | KEY, NOT NULL | Timetable ID or feed ID for extra trip |
-| service_date | TEXT | KEY, NOT NULL | YYYY-MM-DD service day |
-| route_id | TEXT | NULL | Timetable route or feed route for extra trip |
-| scheduled_start | TIMESTAMP/TEXT | NULL | First scheduled departure, UTC seconds precision |
-| actual_start | TIMESTAMP/TEXT | NULL | First vehicle-reported start, UTC seconds precision |
-| delay_s | INTEGER | NULL | Actual minus scheduled in whole seconds |
-| status | ENUM | NULL | completed, started, cancelled |
-| vehicle_id | TEXT | NULL | Digits-only fleet number |
-| unscheduled | BOOLEAN/INTEGER | NOT NULL | 1 when not listed in timetable version in force |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

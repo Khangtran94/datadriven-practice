@@ -47,14 +47,6 @@ ad_events: daily UTC-day log of serve/click/fraud verdicts copied next morning, 
 | clicked | BOOLEAN/INTEGER | NOT NULL | 1 if any click occurred, regardless of fraud verdict |
 | billed_micros | INTEGER | NOT NULL | Sum of first two priced clicks; invalid latest verdict makes click bill 0 |
 
-| impression_id | TEXT | KEY, NOT NULL | Exact 22-character ad-server ID |
-| customer_id | TEXT | NOT NULL | Advertiser account, 10 digits without dashes |
-| served_at | TIMESTAMP/TEXT | NOT NULL | UTC ISO 8601 seconds precision |
-| served_date | TEXT | NOT NULL | Display day in account timezone |
-| slot | ENUM/TEXT | NULL | top-1..top-4 or bottom-1..bottom-3 |
-| clicked | BOOLEAN/INTEGER | NOT NULL | 1 if any click occurred, regardless of fraud verdict |
-| billed_micros | INTEGER | NOT NULL | Sum of first two priced clicks; invalid latest verdict makes click bill 0 |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules
