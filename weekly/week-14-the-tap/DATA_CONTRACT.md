@@ -47,14 +47,6 @@ Collector JSON-lines stream, 1,000,000 records / 10 sample. Documented fields: e
 | platform | ENUM/TEXT | NOT NULL | ios, android, web |
 | app_version | TEXT | NULL | major.minor.patch release, no build-only value |
 
-| event_id | TEXT | KEY, NOT NULL | Lowercase hyphenated SDK UUID |
-| event_name | ENUM/TEXT | NULL | app_open, screen_view, search, sign_up, sign_in, sign_out, add_to_cart, purchase |
-| event_time | TIMESTAMP/TEXT | NOT NULL | UTC ISO seconds; collector time minus device queue wait, else collector time |
-| user_id | TEXT | NULL | Signed-in user ID as text |
-| device_id | TEXT | NULL | Lowercase stable install identifier; unusable IDs NULL |
-| platform | ENUM/TEXT | NOT NULL | ios, android, web |
-| app_version | TEXT | NULL | major.minor.patch release, no build-only value |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

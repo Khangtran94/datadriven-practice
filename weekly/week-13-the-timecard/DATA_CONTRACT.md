@@ -47,14 +47,6 @@ punches: daily badge swipe log copied next morning, last 3 nights (36,657 rows).
 | unpaired_punches | INTEGER | NOT NULL | Punches without partner after corrections |
 | hourly_rate | NUMERIC | NOT NULL | Rate effective on week's first day |
 
-| employee_id | TEXT | KEY, NOT NULL | Hourly employee holding badge at swipe time |
-| week_start | TEXT | KEY, NOT NULL | Sunday start date (YYYY-MM-DD) |
-| days_worked | INTEGER | NOT NULL | Days with a shift that has paid hours |
-| hours_worked | NUMERIC | NOT NULL | Paid hours, 2 decimals |
-| overtime_hours | NUMERIC | NOT NULL | Weekly hours above 40, 2 decimals |
-| unpaired_punches | INTEGER | NOT NULL | Punches without partner after corrections |
-| hourly_rate | NUMERIC | NOT NULL | Rate effective on week's first day |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules
