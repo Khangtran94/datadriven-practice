@@ -1,8 +1,8 @@
-# A Number for the Seller
+# Open for Business
 
-*They want a total. Give them the right schema first.*
+*The biggest shop sold nothing today*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/a_number_for_the_seller)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/open_for_business)
 
 ## How it went
 

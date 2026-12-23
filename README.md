@@ -99,7 +99,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Easy | 2026-10-27 |
 | [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2026-10-27 |
 | [Deal Flow](./practice/data_modeling/deal-flow) | Data Modeling | Easy | 2026-10-27 |
-| [A Number for the Seller](./practice/data_modeling/a-number-for-the-seller) | Data Modeling | Medium | 2026-10-27 |
+| [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-27 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/spark/error-category-breakdown) | Spark | Medium | 2026-10-27 |
