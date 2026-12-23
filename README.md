@@ -445,7 +445,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-07-17 |
 | [The Right Crowd](./practice/sql/the-right-crowd) | SQL | Hard | 2026-07-17 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-07-17 |
-| [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-07-17 |
+| [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-07-17 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-17 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-07-17 |
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-07-17 |
