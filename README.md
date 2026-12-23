@@ -660,7 +660,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-07-07 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-07-07 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-07-07 |
-| [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-07-07 |
+| [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-07-07 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-07 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-07-07 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-07-07 |
