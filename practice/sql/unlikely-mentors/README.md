@@ -1,8 +1,8 @@
-# Mentorship User Pairs
+# Unlikely Mentors
 
-*Pair them up. Mentor and mentee.*
+*The age gap is the point*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/mentorship_user_pairs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/unlikely_mentors)
 
 ## How it went
 
