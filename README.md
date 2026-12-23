@@ -405,7 +405,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-08-05 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-08-05 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Hard | 2026-08-05 |
-| [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-08-05 |
+| [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-08-05 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Medium | 2026-08-05 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-08-05 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-08-05 |

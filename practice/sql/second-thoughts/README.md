@@ -1,8 +1,8 @@
-# Days with More Edited Than Unedited Messages
+# Second Thoughts
 
-*Some days, more messages get edited than sent.*
+*By midnight most messages were edited*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/days_with_more_edited_than_unedited_messages)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/second_thoughts)
 
 ## How it went
 
