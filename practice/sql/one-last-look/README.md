@@ -1,8 +1,8 @@
-# Product Name Letter Replace
+# One Last Look
 
-*One small letter keeps vanishing on the shelf. Bring it back and leave the rest alone.*
+*Any typo we miss goes live*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_name_letter_replace)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/one_last_look)
 
 ## How it went
 

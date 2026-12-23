@@ -917,7 +917,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-06-22 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-06-22 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-06-22 |
-| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-06-22 |
+| [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-06-22 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-06-22 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-06-22 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-06-22 |
