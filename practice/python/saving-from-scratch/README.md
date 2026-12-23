@@ -1,8 +1,8 @@
-# Carrying Forward
+# Saving From Scratch
 
-*The total grows with every row.*
+*Not a penny has left yet*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/carrying_forward)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/saving_from_scratch)
 
 ## How it went
 

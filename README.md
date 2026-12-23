@@ -928,7 +928,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-06-22 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-06-22 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-06-22 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-06-22 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-06-22 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-22 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-22 |
