@@ -1,8 +1,8 @@
-# Department Spend Difference
+# The Learning Years
 
-*The compensation gap between departments.*
+*Staff training hit its peak twice*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/department_spend_difference)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_learning_years)
 
 ## How it went
 

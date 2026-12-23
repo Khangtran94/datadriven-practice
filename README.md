@@ -531,7 +531,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-07-16 |
 | [Gone to Ground](./practice/sql/gone-to-ground) | SQL | Medium | 2026-07-16 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-07-16 |
-| [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-07-16 |
+| [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-07-16 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-07-16 |
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-16 |
 | [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-07-14 |
