@@ -707,7 +707,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-07-02 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-07-02 |
 | [Crowned Together](./practice/sql/crowned-together) | SQL | Easy | 2026-07-02 |
-| [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-07-02 |
+| [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-07-02 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-07-02 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-07-02 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-07-02 |
