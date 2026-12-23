@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-15 |
 | [Who Holds a Key](./practice/spark/who-holds-a-key) | Spark | Easy | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
-| [Top Average By Region](./practice/spark/top-average-by-region) | Spark | Easy | 2026-12-15 |
+| [The Splurge](./practice/spark/the-splurge) | Spark | Easy | 2026-12-15 |
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-14 |
 | [The Letter Census](./practice/python/the-letter-census) | Python | Medium | 2026-12-14 |
 | [The Additive Chain](./practice/python/the-additive-chain) | Python | Easy | 2026-12-14 |

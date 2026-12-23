@@ -1,8 +1,8 @@
-# Top Average By Region
+# The Splurge
 
-*Every sale gets one vote. See which shelves win it.*
+*Big spenders have 3 favorite aisles*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/top_average_by_region)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_splurge)
 
 ## How it went
 
