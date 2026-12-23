@@ -443,7 +443,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The A/B Verdict](./practice/sql/the-a-b-verdict) | SQL | Medium | 2026-07-17 |
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-07-17 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-07-17 |
-| [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-07-17 |
+| [The Right Crowd](./practice/sql/the-right-crowd) | SQL | Hard | 2026-07-17 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-07-17 |
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-07-17 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-17 |
