@@ -1,8 +1,8 @@
-# CDN Traffic by Day and Hour
+# The Weight of the Week
 
-*CDN traffic, hour by hour.*
+*Even the internet has heavy days*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/cdn_traffic_by_day_and_hour)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_the_week)
 
 ## How it went
 
