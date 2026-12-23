@@ -868,7 +868,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-06-25 |
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-06-25 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
-| [Hottest Regions by CPU](./practice/sql/hottest-regions-by-cpu) | SQL | Hard | 2026-06-23 |
+| [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-06-23 |
 | [Satisfaction by Platform](./practice/spark/satisfaction-by-platform) | Spark | Hard | 2026-06-23 |
 | [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-06-23 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-06-23 |

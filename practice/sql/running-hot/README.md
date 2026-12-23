@@ -1,8 +1,8 @@
-# Hottest Regions by CPU
+# Running Hot
 
-*Where the fleet runs warmest.*
+*Three regions make our servers sweat*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/hottest_regions_by_cpu)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/running_hot)
 
 ## How it went
 
