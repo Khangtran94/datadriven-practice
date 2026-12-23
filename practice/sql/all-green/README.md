@@ -1,8 +1,8 @@
-# Top Repos by Successful Builds
+# All Green
 
-*Green builds. Which repos lead?*
+*We left out the failed builds*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_repos_by_successful_builds)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/all_green)
 
 ## How it went
 
