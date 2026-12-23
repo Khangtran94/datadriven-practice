@@ -1,8 +1,8 @@
-# Category Census
+# Front of the Store
 
-*Which aisles are worth restocking?*
+*This aisle is one favorite short*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/category_census)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/front_of_the_store)
 
 ## How it went
 
