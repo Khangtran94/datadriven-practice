@@ -1,8 +1,8 @@
-# Deploy Outcomes by Service
+# Ship and Tell
 
-*Success, failure, rollback - side by side.*
+*Not every release stayed released*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deploy_outcomes_by_service)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/ship_and_tell)
 
 ## How it went
 
