@@ -1,8 +1,8 @@
-# The Integer Sieve
+# Mixed Company
 
-*Not everything in this list belongs here.*
+*The bouncer only likes whole numbers*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_integer_sieve)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/mixed_company)
 
 ## How it went
 
