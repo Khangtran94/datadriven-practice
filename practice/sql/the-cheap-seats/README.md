@@ -1,8 +1,8 @@
-# Bottom 2% Services by Spend
+# The Cheap Seats
 
-*The bottom 2% of spenders. Who are they?*
+*Cheap services finally get top billing*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/bottom_2_services_by_spend)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_cheap_seats)
 
 ## How it went
 
