@@ -1,8 +1,8 @@
-# Users Who Churned in February
+# Gone by February
 
-*Gone in February.*
+*They left before the snow did*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_who_churned_in_february)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/gone_by_february)
 
 ## How it went
 
