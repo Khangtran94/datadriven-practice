@@ -1,8 +1,8 @@
-# Alert Count by Severity Tier
+# Nobody's Pager
 
-*Alerts by severity. The breakdown matters.*
+*Everyone thought someone else had it*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/alert_count_by_severity_tier)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/nobody_s_pager)
 
 ## How it went
 
