@@ -1,8 +1,8 @@
-# Never-Ordered Products
+# Gathering Dust
 
-*In the catalog. Never purchased.*
+*One sale would have saved them*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/never_ordered_products)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/gathering_dust)
 
 ## How it went
 
