@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
-| [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-02 |
+| [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-11-02 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-01 |
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
 | [Back at the Store](./practice/spark/back-at-the-store) | Spark | Easy | 2026-10-31 |

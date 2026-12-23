@@ -1,8 +1,8 @@
-# The Lazy Unpacker
+# Under All That Wrapping
 
-*Peel back every layer until only the values remain.*
+*Somebody keeps batching the batches*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_lazy_unpacker)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/under_all_that_wrapping)
 
 ## How it went
 
