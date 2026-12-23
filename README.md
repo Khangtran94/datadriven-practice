@@ -493,7 +493,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-07-16 |
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-07-16 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-07-16 |
-| [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-07-16 |
+| [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-07-16 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-07-16 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-07-16 |

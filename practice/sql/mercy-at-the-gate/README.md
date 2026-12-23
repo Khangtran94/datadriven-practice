@@ -1,8 +1,8 @@
-# Rate Limit Rules Per Endpoint
+# Mercy at the Gate
 
-*Threshold rules, endpoint by endpoint.*
+*The bouncer has good days too*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/rate_limit_rules_per_endpoint)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/mercy_at_the_gate)
 
 ## How it went
 
