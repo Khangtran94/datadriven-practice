@@ -947,7 +947,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Push Opens by Platform and Campaign](./practice/sql/push-opens-by-platform-and-campaign) | SQL | Medium | 2026-06-20 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-06-20 |
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-06-20 |
-| [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-06-19 |
+| [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-06-19 |
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-06-19 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-06-19 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-06-19 |
