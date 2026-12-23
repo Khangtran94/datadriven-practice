@@ -514,7 +514,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-07-16 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
 | [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-07-16 |
-| [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-07-16 |
+| [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-07-16 |
 | [Session Pulse](./practice/sql/session-pulse) | SQL | Medium | 2026-07-16 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-07-16 |
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-07-16 |
