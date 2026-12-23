@@ -883,7 +883,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-23 |
 | [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-06-22 |
-| [The Budget Line](./practice/sql/the-budget-line) | SQL | Hard | 2026-06-22 |
+| [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-06-22 |
 | [The Podium Finish](./practice/sql/the-podium-finish) | SQL | Medium | 2026-06-22 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-06-22 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-06-22 |
