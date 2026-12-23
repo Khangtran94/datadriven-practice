@@ -1,8 +1,8 @@
-# Same-Day Session and Transaction Correlation
+# The Usual Shoppers
 
-*Same day session and purchase. Connected?*
+*Looking only gets you halfway in*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/same_day_session_and_transaction_correlation)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_usual_shoppers)
 
 ## How it went
 

@@ -411,7 +411,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-08-05 |
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-08-04 |
 | [Repeat Purchases Within a Week](./practice/sql/repeat-purchases-within-a-week) | SQL | Medium | 2026-07-28 |
-| [Same-Day Session and Transaction Correlation](./practice/sql/same-day-session-and-transaction-correlation) | SQL | Hard | 2026-07-27 |
+| [The Usual Shoppers](./practice/sql/the-usual-shoppers) | SQL | Hard | 2026-07-27 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-07-25 |
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-07-23 |
 | [Higher Ground](./practice/python/higher-ground) | Python | Hard | 2026-07-22 |
