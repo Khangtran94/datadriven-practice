@@ -1,8 +1,8 @@
-# Against the Grain
+# Turning the Tables
 
-*Turn the grid on its side and let every column stand up as a row.*
+*The columns would rather be rows*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/against_the_grain)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/turning_the_tables)
 
 ## How it went
 

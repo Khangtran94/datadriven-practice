@@ -1033,7 +1033,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-05-29 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-05-29 |
 | [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-05-28 |
-| [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-05-26 |
+| [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-05-26 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-05-25 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-05-25 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-05-25 |
