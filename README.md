@@ -1039,7 +1039,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-05-25 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-05-25 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-05-25 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-05-25 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-05-25 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-05-25 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-05-25 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-05-25 |
