@@ -359,7 +359,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top 2 Ad Campaigns by Spend](./practice/sql/top-2-ad-campaigns-by-spend) | SQL | Easy | 2026-08-24 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-24 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-24 |
-| [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-08-24 |
+| [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-08-24 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-24 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-08-24 |
 | [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-08-24 |
