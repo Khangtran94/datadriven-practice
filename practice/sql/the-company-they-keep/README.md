@@ -1,8 +1,8 @@
-# The Days That Line Up
+# The Company They Keep
 
-*No key ties these tables but the calendar. Read it right.*
+*Every pipeline blames the urgent jobs*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_days_that_line_up)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_company_they_keep)
 
 ## How it went
 

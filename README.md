@@ -158,7 +158,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-09-25 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-09-25 |
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-09-25 |
-| [The Days That Line Up](./practice/sql/the-days-that-line-up) | SQL | Hard | 2026-09-25 |
+| [The Company They Keep](./practice/sql/the-company-they-keep) | SQL | Hard | 2026-09-25 |
 | [The Honor Roll](./practice/spark/the-honor-roll) | Spark | Hard | 2026-09-25 |
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Medium | 2026-09-24 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-09-24 |
