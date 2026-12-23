@@ -1,8 +1,8 @@
-# Repository Commit Ranking
+# Where the Code Piles Up
 
-*Lines added tell the story of a repo's ambition.*
+*Nobody gets credit for deleting code*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/repository_commit_ranking)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_code_piles_up)
 
 ## How it went
 

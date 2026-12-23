@@ -885,7 +885,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-06-22 |
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-06-22 |
 | [The Podium Finish](./practice/sql/the-podium-finish) | SQL | Medium | 2026-06-22 |
-| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-06-22 |
+| [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-06-22 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-06-22 |
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-06-22 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-06-22 |
