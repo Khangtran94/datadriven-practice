@@ -1000,7 +1000,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Weight of Things](./practice/sql/the-weight-of-things) | SQL | Medium | 2026-06-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-06-10 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-06-10 |
-| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-06-10 |
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-06-10 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-10 |
 | [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Easy | 2026-06-10 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-06-09 |
