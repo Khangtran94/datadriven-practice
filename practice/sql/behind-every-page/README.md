@@ -1,8 +1,8 @@
-# Content Session Counts
+# Behind Every Page
 
-*Session metrics, content item by item.*
+*Regulars can make any page famous*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_session_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/behind_every_page)
 
 ## How it went
 
