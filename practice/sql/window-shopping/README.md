@@ -1,8 +1,8 @@
-# Recent Price Drops
+# Window Shopping
 
-*Some sit on the shelf, some just left it. Find them all.*
+*Sold out is still on display*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/recent_price_drops)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/window_shopping)
 
 ## How it went
 
