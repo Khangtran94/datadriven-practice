@@ -208,7 +208,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-09-17 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-09-17 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-09-17 |
-| [Reviewer Performance Metrics](./practice/sql/reviewer-performance-metrics) | SQL | Medium | 2026-09-17 |
+| [Looks Good to Me](./practice/sql/looks-good-to-me) | SQL | Medium | 2026-09-17 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-09-17 |
 | [The Weekly Pulse](./practice/sql/the-weekly-pulse) | SQL | Medium | 2026-09-17 |
 | [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-09-17 |

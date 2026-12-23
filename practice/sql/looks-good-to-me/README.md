@@ -1,8 +1,8 @@
-# Reviewer Performance Metrics
+# Looks Good to Me
 
-*Some reviewers are thorough. Others are fast.*
+*Reviewers without a merge go missing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/reviewer_performance_metrics)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/looks_good_to_me)
 
 ## How it went
 
