@@ -1,8 +1,8 @@
-# The Horizon Scanner
+# Bigger Than Me
 
-*For each position, what is coming up ahead?*
+*Someone up ahead has you beat*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_horizon_scanner)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/bigger_than_me)
 
 ## How it went
 
