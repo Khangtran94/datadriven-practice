@@ -1,8 +1,8 @@
-# Filtered User Roster
+# New Terms Apply
 
-*A clean roster for the all-hands.*
+*We're not telling the suspended users*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/filtered_user_roster)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/new_terms_apply)
 
 ## How it went
 
