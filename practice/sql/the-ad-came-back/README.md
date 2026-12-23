@@ -1,8 +1,8 @@
-# Retargeting Campaign Impressions
+# The Ad Came Back
 
-*Retargeting impressions. All of them.*
+*Following you around got expensive*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/retargeting_campaign_impressions)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ad_came_back)
 
 ## How it went
 
