@@ -233,7 +233,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-09-10 |
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-09-09 |
 | [Unbroken](./practice/python/unbroken) | Python | Hard | 2026-09-07 |
-| [Pipeline Run History](./practice/spark/pipeline-run-history) | Spark | Medium | 2026-09-07 |
+| [Long Time Running](./practice/spark/long-time-running) | Spark | Medium | 2026-09-07 |
 | [Latest Commit Build Cost](./practice/sql/latest-commit-build-cost) | SQL | Hard | 2026-09-07 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-09-07 |
 | [Most Efficient Region by Token Usage](./practice/sql/most-efficient-region-by-token-usage) | SQL | Hard | 2026-09-07 |

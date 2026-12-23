@@ -1,8 +1,8 @@
-# Pipeline Run History
+# Long Time Running
 
-*The lineage trail.*
+*Old pipelines can still be slackers*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/pipeline_run_history)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/long_time_running)
 
 ## How it went
 
