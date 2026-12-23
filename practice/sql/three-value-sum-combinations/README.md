@@ -1,6 +1,6 @@
 # Three-Value Sum Combinations
 
-*Pick 3. See what they add up to.*
+*45 hours to spend. See what fits.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/three_value_sum_combinations)
 
