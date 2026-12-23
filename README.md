@@ -232,7 +232,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-09-10 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-09-10 |
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-09-09 |
-| [Unbroken](./practice/python/unbroken) | Python | Hard | 2026-09-07 |
+| [Holding Pressure](./practice/python/holding-pressure) | Python | Hard | 2026-09-07 |
 | [Long Time Running](./practice/spark/long-time-running) | Spark | Medium | 2026-09-07 |
 | [Latest Commit Build Cost](./practice/sql/latest-commit-build-cost) | SQL | Hard | 2026-09-07 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-09-07 |
