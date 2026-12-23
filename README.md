@@ -825,7 +825,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-06-26 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-26 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-26 |
-| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-06-26 |
+| [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-06-26 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-06-26 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-06-26 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-06-26 |
