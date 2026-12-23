@@ -1,8 +1,8 @@
-# Device Type Serving Most Users
+# Nearly the Favorite
 
-*One device type serves more users than the rest.*
+*Unpopular phones can fix themselves*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/device_type_serving_most_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/nearly_the_favorite)
 
 ## How it went
 
