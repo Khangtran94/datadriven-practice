@@ -930,7 +930,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-06-22 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-06-22 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-22 |
-| [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-22 |
+| [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-06-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-22 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-06-22 |
 | [The Only Difference](./practice/python/the-only-difference) | Python | Hard | 2026-06-22 |

@@ -1,8 +1,8 @@
-# Column Range
+# Opposite Ends
 
-*From minimum to maximum. What is the spread?*
+*Only 2 numbers make it out*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/column_range)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/opposite_ends)
 
 ## How it went
 
