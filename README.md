@@ -839,7 +839,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Highest Cost Per Team](./practice/sql/highest-cost-per-team) | SQL | Medium | 2026-06-25 |
 | [The Vanishing Rows](./practice/sql/the-vanishing-rows) | SQL | Easy | 2026-06-25 |
 | [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-06-25 |
-| [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-06-25 |
+| [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-06-25 |
 | [The Weight of Giants](./practice/sql/the-weight-of-giants) | SQL | Medium | 2026-06-25 |
 | [Users Without Purchases](./practice/sql/users-without-purchases) | SQL | Easy | 2026-06-25 |
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-06-25 |
