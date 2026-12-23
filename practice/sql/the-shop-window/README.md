@@ -1,8 +1,8 @@
-# Above Category Average
+# The Shop Window
 
-*The category average is one thing. These beat it.*
+*Toasters only have to beat toasters*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_category_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_shop_window)
 
 ## How it went
 
