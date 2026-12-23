@@ -630,7 +630,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-07-07 |
 | [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-07-07 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-07-07 |
-| [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-07-07 |
+| [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-07 |
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-07-07 |
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-07-07 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-07-07 |

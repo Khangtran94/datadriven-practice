@@ -1,8 +1,8 @@
-# Cheapest CDN Route
+# Excess Baggage
 
-*The cheapest path across regions.*
+*Something enormous left San Francisco*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cheapest_cdn_route)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/excess_baggage)
 
 ## How it went
 
