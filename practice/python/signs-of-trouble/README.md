@@ -1,8 +1,8 @@
-# The Log Pulse
+# Signs of Trouble
 
-*Some lines repeat themselves.*
+*Unlabeled logs still get a vote*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_log_pulse)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/signs_of_trouble)
 
 ## How it went
 
