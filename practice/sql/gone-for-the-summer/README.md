@@ -1,8 +1,8 @@
-# Inactive Users in Date Range
+# Gone for the Summer
 
-*Ghost accounts. Active signup, zero sessions.*
+*Skip June and we come crawling*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/inactive_users_in_date_range)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/gone_for_the_summer)
 
 ## How it went
 

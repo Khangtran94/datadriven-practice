@@ -403,7 +403,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-08-05 |
 | [The Space Between](./practice/sql/the-space-between) | SQL | Medium | 2026-08-05 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-08-05 |
-| [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-08-05 |
+| [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-08-05 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Hard | 2026-08-05 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-08-05 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Medium | 2026-08-05 |
