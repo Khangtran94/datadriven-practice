@@ -1,8 +1,8 @@
-# Cost Share Within Category
+# Heavy Clouds
 
-*Each entry's slice of the category total.*
+*Every cloud budget has a bully*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/cost_share_within_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_clouds)
 
 ## How it went
 

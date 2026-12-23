@@ -398,7 +398,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-08-05 |
 | [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-08-05 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-08-05 |
-| [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-08-05 |
+| [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-08-05 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-08-05 |
 | [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-08-05 |
 | [The Space Between](./practice/sql/the-space-between) | SQL | Medium | 2026-08-05 |
