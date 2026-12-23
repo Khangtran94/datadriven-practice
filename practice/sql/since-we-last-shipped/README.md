@@ -1,8 +1,8 @@
-# Deploy Velocity
+# Since We Last Shipped
 
-*Days between deploys. Some services ship fast, others crawl.*
+*The log remembers every dry spell*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/deploy_velocity)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/since_we_last_shipped)
 
 ## How it went
 
