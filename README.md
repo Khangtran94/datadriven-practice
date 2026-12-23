@@ -143,7 +143,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Phantom Engineers](./practice/spark/phantom-engineers) | Spark | Easy | 2026-10-02 |
 | [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
-| [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-09-30 |
+| [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-09-30 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-09-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-09-30 |
 | [Open and Shut](./practice/python/open-and-shut) | Python | Medium | 2026-09-29 |
