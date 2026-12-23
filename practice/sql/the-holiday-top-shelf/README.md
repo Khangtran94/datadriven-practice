@@ -1,8 +1,8 @@
-# High-Value Electronics
+# The Holiday Top Shelf
 
-*The five priciest electronics.*
+*Only five gadgets make the homepage*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/high_value_electronics)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_holiday_top_shelf)
 
 ## How it went
 
