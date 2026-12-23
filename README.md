@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-09-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-09-30 |
 | [Open and Shut](./practice/python/open-and-shut) | Python | Medium | 2026-09-29 |
-| [Total Cost by Category](./practice/spark/total-cost-by-category) | Spark | Easy | 2026-09-29 |
+| [The Price of Clouds](./practice/spark/the-price-of-clouds) | Spark | Easy | 2026-09-29 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
 | [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-09-28 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-09-27 |
