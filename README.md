@@ -495,7 +495,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-07-16 |
 | [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-07-16 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
-| [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-07-16 |
+| [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-07-16 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-07-16 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-07-16 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-07-16 |
