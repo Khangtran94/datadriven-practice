@@ -1,8 +1,8 @@
-# Customers Without Orders
+# Never Been Sold
 
-*Customers who have never ordered.*
+*They signed up and bought nothing*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/customers_without_orders)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/never_been_sold)
 
 ## How it went
 

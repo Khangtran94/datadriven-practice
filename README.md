@@ -276,7 +276,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-08-31 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-08-31 |
 | [First Among Many](./practice/sql/first-among-many) | SQL | Medium | 2026-08-31 |
-| [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-08-31 |
+| [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-08-31 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-08-31 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-08-31 |
 | [Top Committers in 2025](./practice/sql/top-committers-in-year-1) | SQL | Medium | 2026-08-31 |
