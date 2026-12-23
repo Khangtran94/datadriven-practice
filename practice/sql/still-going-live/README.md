@@ -1,8 +1,8 @@
-# Slow Production Deploys
+# Still Going Live
 
-*Production deploys that took way too long.*
+*The new version is fashionably late*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/slow_production_deploys)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/still_going_live)
 
 ## How it went
 
