@@ -786,7 +786,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-06-30 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-06-30 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-06-30 |
-| [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-06-30 |
+| [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-06-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-06-30 |
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-06-30 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-06-30 |
