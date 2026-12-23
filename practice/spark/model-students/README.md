@@ -1,8 +1,8 @@
-# Top 10 Model Accuracies
+# Model Students
 
-*When the scores tie at the top, someone still has to be first.*
+*10 AIs are up for promotion*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/top_10_model_accuracies)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/model_students)
 
 ## How it went
 
