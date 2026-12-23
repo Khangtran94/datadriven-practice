@@ -1,8 +1,8 @@
-# Daily Cross-Platform Users
+# The Big Screen Crowd
 
-*Mobile and web. Same day, same users?*
+*Leave your phone out of this*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/daily_cross_platform_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_big_screen_crowd)
 
 ## How it went
 
