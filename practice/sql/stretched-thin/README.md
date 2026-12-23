@@ -1,8 +1,8 @@
-# Service Budget per Head
+# Stretched Thin
 
-*Budget per head. Pipeline by pipeline.*
+*Another team just joined our budget*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_budget_per_head)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/stretched_thin)
 
 ## How it went
 
