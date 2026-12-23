@@ -1,8 +1,8 @@
-# Resolved vs Unresolved Alerts
+# The All Clear
 
-*Resolved versus open. By severity.*
+*Some alerts lie about being resolved*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/resolved_vs_unresolved_alerts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_all_clear)
 
 ## How it went
 
