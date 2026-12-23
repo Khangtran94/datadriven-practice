@@ -1,8 +1,8 @@
-# The Full Picture
+# Earning Their Keep
 
-*Two tables know different things about the same people. Combine them.*
+*Expensive departments get the awkward questions*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_full_picture)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/earning_their_keep)
 
 ## How it went
 
