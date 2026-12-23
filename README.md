@@ -1056,7 +1056,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-05-21 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-05-21 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-05-21 |
-| [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-20 |
+| [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-05-20 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-05-20 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-19 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-19 |
