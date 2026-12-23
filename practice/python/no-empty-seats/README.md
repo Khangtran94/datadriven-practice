@@ -1,8 +1,8 @@
-# The Quarter Turn
+# No Empty Seats
 
-*One rotation changes everything.*
+*Everyone still has to trade places*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_quarter_turn)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/no_empty_seats)
 
 ## How it went
 
