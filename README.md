@@ -437,7 +437,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-07-21 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-07-17 |
 | [Ship and Tell](./practice/sql/ship-and-tell) | SQL | Medium | 2026-07-17 |
-| [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-07-17 |
+| [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-07-17 |
 | [Early Retirement](./practice/sql/early-retirement) | SQL | Medium | 2026-07-17 |
 | [The Weak Link](./practice/sql/the-weak-link) | SQL | Hard | 2026-07-17 |
 | [The A/B Verdict](./practice/sql/the-a-b-verdict) | SQL | Medium | 2026-07-17 |
