@@ -1,8 +1,8 @@
-# Repeat Offenders of the Search Bar
+# The Same Stranger
 
-*Once is a fluke. Twice is a habit.*
+*Our guest shopper is several people*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/repeat_offenders_of_the_search_bar)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_same_stranger)
 
 ## How it went
 
