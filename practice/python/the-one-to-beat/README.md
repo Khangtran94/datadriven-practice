@@ -1,8 +1,8 @@
-# The High Mark
+# The One to Beat
 
-*Scan the list. Report the max.*
+*This crown waits for someone bigger*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_high_mark)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_one_to_beat)
 
 ## How it went
 
