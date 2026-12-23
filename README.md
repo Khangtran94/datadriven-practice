@@ -991,7 +991,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-12 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-06-12 |
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-06-12 |
-| [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-06-12 |
+| [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-06-12 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-06-12 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-06-12 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-06-11 |
