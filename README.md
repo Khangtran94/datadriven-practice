@@ -1038,7 +1038,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-05-25 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-05-25 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-05-25 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-05-25 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-05-25 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-05-25 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-05-25 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-05-25 |
