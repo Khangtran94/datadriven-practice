@@ -1,8 +1,8 @@
-# Same First and Last Reply Target
+# Back Where We Started
 
-*Every month has an opening line and a closing one. Find who each was meant for.*
+*A month of replies went nowhere*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/same_first_and_last_reply_target)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/back_where_we_started)
 
 ## How it went
 
