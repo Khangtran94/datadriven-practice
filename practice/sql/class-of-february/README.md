@@ -1,8 +1,8 @@
-# The February Cohort
+# Class of February
 
-*One signup window. One cohort. Who joined the club?*
+*March signups are off the hook*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_february_cohort)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/class_of_february)
 
 ## How it went
 
