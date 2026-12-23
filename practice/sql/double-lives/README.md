@@ -1,8 +1,8 @@
-# Mutual Channel Connections
+# Double Lives
 
-*Two users. What channels do they share?*
+*Engineering isn't their only group chat*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/mutual_channel_connections)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/double_lives)
 
 ## How it went
 

@@ -402,7 +402,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-08-05 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-08-05 |
 | [The Space Between](./practice/sql/the-space-between) | SQL | Medium | 2026-08-05 |
-| [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-08-05 |
+| [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-08-05 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-08-05 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Hard | 2026-08-05 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-08-05 |
