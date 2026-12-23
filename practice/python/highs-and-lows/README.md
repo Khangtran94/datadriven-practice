@@ -1,8 +1,8 @@
-# Group Average
+# Highs and Lows
 
-*Same group, different values. What is typical?*
+*Bad days get an equal vote*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/group_average)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/highs_and_lows)
 
 ## How it went
 
