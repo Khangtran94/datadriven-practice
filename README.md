@@ -879,7 +879,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-06-23 |
 | [The Elevator Trace](./practice/python/the-elevator-trace) | Python | Medium | 2026-06-23 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-06-23 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-06-23 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-06-23 |
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-23 |
 | [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-06-22 |
