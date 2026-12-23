@@ -1007,7 +1007,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-06-09 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-06-09 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-06-09 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-09 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-09 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-06-09 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-06-09 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-06-09 |
