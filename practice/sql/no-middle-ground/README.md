@@ -1,8 +1,8 @@
-# Top Accuracy Model
+# No Middle Ground
 
-*The single best-performing model.*
+*Mediocre AI has nothing to fear*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_accuracy_model)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/no_middle_ground)
 
 ## How it went
 
