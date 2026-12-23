@@ -1,8 +1,8 @@
-# The Date Sorter
+# Days Out of Place
 
-*Jumbled calendar. Sort it first.*
+*Tomorrow showed up before yesterday*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_date_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/days_out_of_place)
 
 ## How it went
 

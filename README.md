@@ -932,7 +932,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-22 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-06-22 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-22 |
-| [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-06-22 |
+| [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-06-22 |
 | [The Only Difference](./practice/python/the-only-difference) | Python | Hard | 2026-06-22 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-06-22 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-06-22 |
