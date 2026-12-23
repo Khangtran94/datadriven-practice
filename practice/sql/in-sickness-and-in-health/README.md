@@ -1,8 +1,8 @@
-# Errors With Service Health
+# In Sickness and in Health
 
-*Error data, enriched with health context.*
+*Each error marries all its checkups*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/errors_with_service_health)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/in_sickness_and_in_health)
 
 ## How it went
 
