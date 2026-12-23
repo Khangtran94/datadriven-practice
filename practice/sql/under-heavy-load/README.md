@@ -1,8 +1,8 @@
-# Top 10 CPU-Heavy Nodes
+# Under Heavy Load
 
-*The 10 hungriest nodes.*
+*10 machines are begging for backup*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_10_cpu_heavy_nodes)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/under_heavy_load)
 
 ## How it went
 

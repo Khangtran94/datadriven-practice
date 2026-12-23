@@ -898,7 +898,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-06-22 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-06-22 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-06-22 |
-| [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-06-22 |
+| [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-06-22 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-06-22 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-06-22 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-06-22 |
