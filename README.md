@@ -977,7 +977,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-06-15 |
 | [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-06-15 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-06-15 |
-| [Keep Most Recent Record](./practice/sql/keep-most-recent-record) | SQL | Medium | 2026-06-15 |
+| [Last One In](./practice/sql/last-one-in) | SQL | Medium | 2026-06-15 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-06-15 |
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |

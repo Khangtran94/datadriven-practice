@@ -1,8 +1,8 @@
-# Keep Most Recent Record
+# Last One In
 
-*Carbon copies clutter the table. Only the latest matters.*
+*Let the newcomers handle the auditors*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/keep_most_recent_record)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/last_one_in)
 
 ## How it went
 
