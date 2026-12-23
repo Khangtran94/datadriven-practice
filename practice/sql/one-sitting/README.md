@@ -1,8 +1,8 @@
-# Session-Fit Content
+# One Sitting
 
-*Content that fits the session length.*
+*We know when you'll stop watching*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_fit_content)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/one_sitting)
 
 ## How it went
 
