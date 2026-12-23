@@ -915,7 +915,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-06-22 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-06-22 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-06-22 |
-| [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-06-22 |
+| [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-06-22 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-06-22 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-06-22 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-06-22 |
