@@ -1,8 +1,8 @@
-# Minimum Parallel Workers
+# Skeleton Crew
 
-*Too few workers and it stalls.*
+*Fire one more and jobs wait*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/minimum_parallel_workers)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/skeleton_crew)
 
 ## How it went
 
