@@ -1,8 +1,8 @@
-# Highest Cost Per Team
+# Charged to the Cloud
 
-*Peak cost, team by team.*
+*Even the thrifty team has one whopper*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/highest_cost_per_team)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/charged_to_the_cloud)
 
 ## How it went
 
