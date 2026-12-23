@@ -1,8 +1,8 @@
-# Non-Trivial Fatal Errors
+# Famous Last Words
 
-*Short errors are noise. Long ones matter.*
+*Few crashes bother to explain themselves*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/non_trivial_fatal_errors)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/famous_last_words)
 
 ## How it went
 

@@ -499,7 +499,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-07-16 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-07-16 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-07-16 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-07-16 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-07-16 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-07-16 |
 | [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-07-16 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-07-16 |
