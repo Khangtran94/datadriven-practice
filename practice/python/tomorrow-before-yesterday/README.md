@@ -1,8 +1,8 @@
-# The Rotated Array
+# Tomorrow Before Yesterday
 
-*Someone shuffled it. Now locate what you came for.*
+*Somebody started this story halfway through*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_rotated_array)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/tomorrow_before_yesterday)
 
 ## How it went
 

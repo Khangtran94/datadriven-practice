@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-14 |
 | [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
-| [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
+| [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |
 | [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-12-07 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-12-07 |
