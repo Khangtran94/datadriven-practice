@@ -993,7 +993,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-06-12 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-06-12 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-06-12 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-06-12 |
+| [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-06-12 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-06-11 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-06-11 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-06-11 |
