@@ -1,8 +1,8 @@
-# Category Buyers
+# Three's a Crowd
 
-*Which categories have the broadest reach?*
+*This department is one shopper short*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/category_buyers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/three_s_a_crowd)
 
 ## How it went
 
