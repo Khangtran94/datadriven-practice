@@ -1,8 +1,8 @@
-# Pairwise Latency Maximum
+# Same Call Twice
 
-*Every pair compared.*
+*It was quicker the other time*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/pairwise_latency_maximum)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/same_call_twice)
 
 ## How it went
 
