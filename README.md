@@ -880,7 +880,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Elevator Trace](./practice/python/the-elevator-trace) | Python | Medium | 2026-06-23 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-06-23 |
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-06-23 |
-| [The Tag Analyst](./practice/python/the-tag-analyst) | Python | Medium | 2026-06-23 |
+| [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-23 |
 | [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-06-22 |
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-06-22 |

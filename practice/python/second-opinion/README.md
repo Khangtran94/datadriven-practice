@@ -1,8 +1,8 @@
-# The Tag Analyst
+# Second Opinion
 
-*2 sets of labels, one analysis.*
+*The other analyst tagged it differently*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_tag_analyst)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/second_opinion)
 
 ## How it went
 
