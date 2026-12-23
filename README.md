@@ -984,7 +984,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-06-12 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-06-12 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-06-12 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-06-12 |
+| [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-06-12 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-06-12 |
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-06-12 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-06-12 |

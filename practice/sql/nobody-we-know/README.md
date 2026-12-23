@@ -1,8 +1,8 @@
-# Click Revenue
+# Nobody We Know
 
-*Which campaigns are earning their keep?*
+*The ad made money off nobody*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/click_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/nobody_we_know)
 
 ## How it went
 
