@@ -1,8 +1,8 @@
-# The Long Way Around
+# Cold Hands
 
-*Anyone can call the function. Order it by hand.*
+*In here the coldest goes first*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_way_around)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/cold_hands)
 
 ## How it went
 
