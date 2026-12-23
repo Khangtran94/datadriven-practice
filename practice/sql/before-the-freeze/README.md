@@ -1,8 +1,8 @@
-# Q by Q
+# Before the Freeze
 
-*13 weeks. This is how the team spent them.*
+*We're still choosing when releases stop*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/q_by_q)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/before_the_freeze)
 
 ## How it went
 
