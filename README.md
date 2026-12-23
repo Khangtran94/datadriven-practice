@@ -695,7 +695,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-07-03 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-07-03 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-07-03 |
-| [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-07-03 |
+| [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-07-03 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-07-03 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-07-03 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-07-02 |
