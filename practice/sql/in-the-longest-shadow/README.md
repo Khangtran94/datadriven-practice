@@ -1,8 +1,8 @@
-# Content Sorted by Duration
+# In the Longest Shadow
 
-*The catalog, sorted by length.*
+*One video makes everything else look short*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/content_sorted_by_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/in_the_longest_shadow)
 
 ## How it went
 
