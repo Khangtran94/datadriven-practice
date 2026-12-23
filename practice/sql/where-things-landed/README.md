@@ -1,8 +1,8 @@
-# Latest Version Per Service
+# Where Things Landed
 
-*The latest version deployed. Each service.*
+*Your last deploy speaks for you*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/latest_version_per_service)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_things_landed)
 
 ## How it went
 
