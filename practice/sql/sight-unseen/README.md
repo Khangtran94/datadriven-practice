@@ -1,8 +1,8 @@
-# Buyers Who Never Browsed
+# Sight Unseen
 
-*They bought without ever loading a page.*
+*They bought it without ever looking*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/buyers_who_never_browsed)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/sight_unseen)
 
 ## How it went
 

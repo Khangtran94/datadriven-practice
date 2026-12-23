@@ -1009,7 +1009,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-06-09 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-09 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-06-09 |
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-06-09 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-06-09 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-06-09 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-06-09 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-06-09 |
