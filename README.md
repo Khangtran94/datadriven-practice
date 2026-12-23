@@ -579,7 +579,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-07-14 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-07-14 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-07-14 |
-| [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-07-14 |
+| [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-07-14 |
 | [Product Transaction Counts](./practice/sql/product-transaction-counts) | SQL | Easy | 2026-07-14 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-07-14 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
