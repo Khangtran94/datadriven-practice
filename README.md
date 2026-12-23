@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-09-24 |
 | [The Generous Ones](./practice/python/the-generous-ones) | Python | Medium | 2026-09-24 |
 | [The Forbidden Sorter](./practice/python/the-forbidden-sorter) | Python | Medium | 2026-09-24 |
-| [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-09-24 |
+| [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-09-24 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-09-24 |
 | [Users With and Without Ad Clicks](./practice/sql/users-with-and-without-ad-clicks) | SQL | Medium | 2026-09-22 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-09-22 |

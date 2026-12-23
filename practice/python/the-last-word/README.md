@@ -1,8 +1,8 @@
-# The Word Flipper
+# The Last Word
 
-*The sentence stays, the words surrender.*
+*This time it goes first*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_word_flipper)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_last_word)
 
 ## How it went
 
