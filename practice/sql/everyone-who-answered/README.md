@@ -1,8 +1,8 @@
-# Every Voice That Answered
+# Everyone Who Answered
 
-*Replies pile up fast. Find out how many distinct voices actually spoke to each piece.*
+*Two of them were Kevin*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/every_voice_that_answered)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/everyone_who_answered)
 
 ## How it went
 
