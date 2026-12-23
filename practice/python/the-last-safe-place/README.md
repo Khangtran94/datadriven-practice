@@ -1,8 +1,8 @@
-# The Even Checkpoint
+# The Last Safe Place
 
-*Is this number in the even club? Prove it the fast way.*
+*Don't crash on an odd number*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_even_checkpoint)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_last_safe_place)
 
 ## How it went
 
