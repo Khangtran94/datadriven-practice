@@ -1,8 +1,8 @@
-# Spending Velocity
+# Money in Motion
 
-*Fraud hides in the pace, not the price. Watch each customer's last seven purchases roll forward.*
+*Splurges haunt the next 6 purchases*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/spending_velocity)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/money_in_motion)
 
 ## How it went
 
