@@ -46,13 +46,6 @@ One JSON object per customer from a six-year legacy CRM JSON-lines stream (1,000
 | seats | INTEGER | NULL | Whole number; source numeric type only |
 | mrr_usd | NUMERIC/TEXT | NULL | USD/month, exactly 2 decimal places as a string |
 
-| customer_id | TEXT | KEY, NOT NULL | Trimmed uppercase C-#######; exact string identity |
-| email | TEXT | NULL | Lowercase trimmed usable address only |
-| signup_at | TIMESTAMP/TEXT | NULL | ISO 8601 UTC, seconds precision |
-| plan | ENUM/TEXT | NULL | free, pro, team, enterprise only |
-| seats | INTEGER | NULL | Whole number; source numeric type only |
-| mrr_usd | NUMERIC/TEXT | NULL | USD/month, exactly 2 decimal places as a string |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

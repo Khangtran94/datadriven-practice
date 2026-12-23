@@ -45,12 +45,6 @@ JSON-lines smart-meter feed, 1,000,000 lines / 10 sample, one report per half-ho
 | register_kwh | NUMERIC/TEXT | NULL | Cumulative kWh string with exactly 3 decimals |
 | quality | ENUM/TEXT | NULL | actual or estimated |
 
-| meter_id | TEXT | KEY, NOT NULL | Uppercase trimmed M-####### |
-| interval_end | TEXT/TIMESTAMP | KEY, NOT NULL | UTC ISO 8601 timestamp at interval end |
-| usage_kwh | NUMERIC/TEXT | NULL | kWh string with exactly 3 decimals |
-| register_kwh | NUMERIC/TEXT | NULL | Cumulative kWh string with exactly 3 decimals |
-| quality | ENUM/TEXT | NULL | actual or estimated |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules

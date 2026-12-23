@@ -46,13 +46,6 @@ One JSON line per rendition from a six-year video encoding feed (1,000,000 lines
 | duration_s | NUMERIC/TEXT | NULL | Seconds as string with exactly 3 decimals |
 | packaged_at | TIMESTAMP/TEXT | NULL | ISO 8601 UTC, seconds precision |
 
-| title_id | TEXT | KEY, NOT NULL | Uppercase trimmed T-####### |
-| rendition | TEXT | KEY, NOT NULL | 240p, 360p, 480p, 720p, 1080p, 2160p |
-| codec | ENUM/TEXT | NULL | h264, h265, av1, vp9 |
-| bitrate_kbps | INTEGER | NULL | Whole kbps |
-| duration_s | NUMERIC/TEXT | NULL | Seconds as string with exactly 3 decimals |
-| packaged_at | TIMESTAMP/TEXT | NULL | ISO 8601 UTC, seconds precision |
-
 **Schema note:** the table above is the target schema. It must not be confused with the raw source schema. Preserve strict output types and exact formatting, even where the source uses a different representation.
 
 ## 5. Semantics and transformation rules
