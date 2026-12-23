@@ -322,7 +322,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-08-26 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-08-26 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-08-26 |
-| [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-08-26 |
+| [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-08-26 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-08-26 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-08-26 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-26 |

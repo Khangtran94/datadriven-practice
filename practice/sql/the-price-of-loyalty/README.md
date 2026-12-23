@@ -1,8 +1,8 @@
-# Top Percentile Spenders
+# The Price of Loyalty
 
-*Nobody names the bar. The crowd sets it.*
+*Only a third spent enough*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_percentile_spenders)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_price_of_loyalty)
 
 ## How it went
 
