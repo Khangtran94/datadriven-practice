@@ -1054,7 +1054,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-22 |
 | [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Medium | 2026-05-21 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-05-21 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-05-21 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-05-21 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-05-21 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-20 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-05-20 |

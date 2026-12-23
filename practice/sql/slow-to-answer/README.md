@@ -1,8 +1,8 @@
-# 7-Check Rolling Average
+# Slow to Answer
 
-*7 entries hold the trend.*
+*One slow health check proves nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/7_check_rolling_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/slow_to_answer)
 
 ## How it went
 
