@@ -1,8 +1,8 @@
-# Budget-Friendly Products
+# The Middle Shelf
 
-*Affordable does not mean invisible.*
+*One midpriced item gets everyone in*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/budget_friendly_products)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_middle_shelf)
 
 ## How it went
 
