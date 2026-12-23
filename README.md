@@ -953,7 +953,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-06-19 |
 | [Sessions by Content Type](./practice/sql/sessions-by-content-type) | SQL | Medium | 2026-06-19 |
 | [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-06-19 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-06-19 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-06-19 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-06-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-06-19 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-06-19 |
