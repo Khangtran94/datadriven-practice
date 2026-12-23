@@ -1,8 +1,8 @@
-# Largest Group
+# The Six Figure Club
 
-*One group towers above the rest.*
+*The big paychecks eat lunch together*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/largest_group)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_six_figure_club)
 
 ## How it went
 

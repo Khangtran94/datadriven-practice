@@ -727,7 +727,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-07-02 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-02 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
-| [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-07-02 |
+| [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-07-02 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-07-02 |
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-07-02 |
