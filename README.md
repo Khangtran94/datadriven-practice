@@ -453,7 +453,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-07-17 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-07-16 |
-| [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-07-16 |
+| [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-07-16 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-07-16 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-07-16 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-07-16 |

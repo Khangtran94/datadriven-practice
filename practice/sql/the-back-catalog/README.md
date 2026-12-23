@@ -1,8 +1,8 @@
-# Yearly Output
+# The Back Catalog
 
-*Publishing velocity for the board deck.*
+*Some years had more to say*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/yearly_output)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_back_catalog)
 
 ## How it went
 
