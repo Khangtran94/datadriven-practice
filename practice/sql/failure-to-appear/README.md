@@ -1,8 +1,8 @@
-# Broken Promises Between Tables
+# Failure to Appear
 
-*Every foreign key is a pinky-swear. Count the ones that got broken.*
+*The inspectors found nothing and panicked*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/broken_promises_between_tables)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/failure_to_appear)
 
 ## How it went
 
