@@ -761,7 +761,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-07-02 |
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-07-02 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-07-02 |
-| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-07-02 |
+| [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-07-02 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-07-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-07-02 |
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-07-02 |

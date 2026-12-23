@@ -1,8 +1,8 @@
-# Priciest Item in Each Category
+# The Price of Fame
 
-*Every aisle has a ceiling. Find who sits on it.*
+*Costing the most made them stars*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/priciest_item_in_each_category)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_fame)
 
 ## How it went
 
