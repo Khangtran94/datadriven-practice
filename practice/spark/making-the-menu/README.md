@@ -1,8 +1,8 @@
-# Distinct Product Categories
+# Making the Menu
 
-*A quick category inventory.*
+*The whole store has to fit*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/distinct_product_categories)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/making_the_menu)
 
 ## How it went
 
