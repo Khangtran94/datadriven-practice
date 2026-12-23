@@ -1,8 +1,8 @@
-# Data Repo Fix Commits
+# The Usual Fixers
 
-*How many commits start with 'fix'?*
+*Broken code keeps asking for them*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/data_repo_fix_commits)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_usual_fixers)
 
 ## How it went
 
