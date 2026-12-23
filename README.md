@@ -1058,7 +1058,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-05-21 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-20 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-05-20 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-05-19 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-19 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-19 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-05-19 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-05-19 |
