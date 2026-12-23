@@ -1,8 +1,8 @@
-# Completion Rate
+# Unfinished Territory
 
-*Not every region closes orders cleanly. The percentages tell the story.*
+*Your order picked the wrong region*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/completion_rate)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/unfinished_territory)
 
 ## How it went
 
