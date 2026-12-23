@@ -1,8 +1,8 @@
-# User Engagement Summary
+# Any Sign of Life
 
-*Sessions plus searches. The full engagement picture.*
+*You can't search here unnoticed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/user_engagement_summary)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/any_sign_of_life)
 
 ## How it went
 
