@@ -1,8 +1,8 @@
-# Higher Than Supervisor
+# Outranked, Not Outearned
 
-*When the student outscores the teacher.*
+*The boss just found my payslip*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/higher_than_supervisor)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/outranked_not_outearned)
 
 ## How it went
 
