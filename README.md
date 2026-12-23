@@ -975,7 +975,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-06-15 |
 | [Low-Volume Stream Topics](./practice/spark/low-volume-stream-topics) | Spark | Easy | 2026-06-15 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-06-15 |
-| [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-06-15 |
+| [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-06-15 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-06-15 |
 | [Keep Most Recent Record](./practice/sql/keep-most-recent-record) | SQL | Medium | 2026-06-15 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-06-15 |

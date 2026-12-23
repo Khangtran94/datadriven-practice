@@ -1,8 +1,8 @@
-# Find Deploy Authors
+# Also Known As
 
-*Same person. Many different spellings.*
+*Nobody agreed how to spell Bob*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/find_deploy_authors)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/also_known_as)
 
 ## How it went
 
