@@ -726,7 +726,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Least Viewed Content](./practice/sql/least-viewed-content) | SQL | Medium | 2026-07-02 |
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-07-02 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-02 |
-| [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-07-02 |
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-07-02 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-07-02 |
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
