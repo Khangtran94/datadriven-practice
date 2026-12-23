@@ -1022,7 +1022,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-06-07 |
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-06-06 |
 | [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-06-06 |
-| [Progress Milestones](./practice/python/progress-milestones) | Python | Medium | 2026-06-06 |
+| [Are We There Yet](./practice/python/are-we-there-yet) | Python | Medium | 2026-06-06 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-06 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-06-05 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-06-05 |
