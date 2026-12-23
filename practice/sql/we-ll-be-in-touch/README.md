@@ -1,8 +1,8 @@
-# Metric Value Pairs Over Threshold
+# We'll Be in Touch
 
-*Two metrics, both above the line.*
+*They used to call back sooner*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/metric_value_pairs_over_threshold)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/we_ll_be_in_touch)
 
 ## How it went
 

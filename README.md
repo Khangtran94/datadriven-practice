@@ -225,7 +225,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones Still Listening](./practice/sql/the-ones-still-listening) | SQL | Hard | 2026-09-14 |
 | [Session Duration by Account Status](./practice/sql/session-duration-by-account-status) | SQL | Medium | 2026-09-14 |
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-09-14 |
-| [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-09-14 |
+| [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-09-14 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-09-14 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-09-13 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-11 |
