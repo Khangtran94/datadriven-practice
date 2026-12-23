@@ -319,7 +319,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Extremely Late Resolutions](./practice/sql/extremely-late-resolutions) | SQL | Hard | 2026-08-26 |
 | [First Deploy Attribution](./practice/sql/first-deploy-attribution) | SQL | Medium | 2026-08-26 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-08-26 |
-| [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-08-26 |
+| [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-08-26 |
 | [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-08-26 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-08-26 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-08-26 |
