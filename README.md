@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Hard | 2026-11-11 |
 | [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-11-10 |
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-11-10 |
-| [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-11-05 |
+| [People by the Numbers](./practice/spark/people-by-the-numbers) | Spark | Easy | 2026-11-05 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
