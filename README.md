@@ -224,7 +224,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-09-14 |
 | [The Ones Still Listening](./practice/sql/the-ones-still-listening) | SQL | Hard | 2026-09-14 |
 | [Session Duration by Account Status](./practice/sql/session-duration-by-account-status) | SQL | Medium | 2026-09-14 |
-| [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-14 |
+| [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-09-14 |
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-09-14 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-09-14 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-09-13 |

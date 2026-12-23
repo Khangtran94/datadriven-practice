@@ -1,8 +1,8 @@
-# Average Spending by Account Status
+# Status Symbols
 
-*Average per-user lifetime spending segmented by account status*
+*Money may not buy good standing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_spending_by_account_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/status_symbols)
 
 ## How it went
 
