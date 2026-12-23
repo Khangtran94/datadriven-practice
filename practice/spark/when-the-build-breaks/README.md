@@ -1,8 +1,8 @@
-# Build Success vs Failure by Repo
+# When the Build Breaks
 
-*Green versus red, repo by repo.*
+*Failing fast made us look good*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/build_success_vs_failure_by_repo)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/when_the_build_breaks)
 
 ## How it went
 
