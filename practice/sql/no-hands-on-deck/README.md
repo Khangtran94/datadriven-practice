@@ -1,8 +1,8 @@
-# The Merge Counter
+# No Hands on Deck
 
-*How many builds came from merges?*
+*Three branches are building without us*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_merge_counter)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/no_hands_on_deck)
 
 ## How it went
 
