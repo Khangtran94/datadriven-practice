@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [Multiplayer Game Match History](./practice/data_modeling/multiplayer-game-match-history) | Data Modeling | Easy | 2026-11-11 |
 | [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Hard | 2026-11-11 |
-| [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-11-10 |
+| [Scene of the Sale](./practice/data_modeling/scene-of-the-sale) | Data Modeling | Medium | 2026-11-10 |
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-11-10 |
 | [People by the Numbers](./practice/spark/people-by-the-numbers) | Spark | Easy | 2026-11-05 |
 | [The Page Turner](./practice/python/the-page-turner) | Python | Medium | 2026-11-05 |

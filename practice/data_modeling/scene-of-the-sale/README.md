@@ -1,8 +1,8 @@
-# The Retail Blueprint
+# Scene of the Sale
 
-*One business. A thousand transactions. Only one layout survives the analytics layer.*
+*Every purchase leaves five clues*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_retail_blueprint)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/scene_of_the_sale)
 
 ## How it went
 
