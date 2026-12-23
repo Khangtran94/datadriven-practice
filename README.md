@@ -866,7 +866,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-06-25 |
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-06-25 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-06-25 |
-| [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-06-25 |
+| [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-06-25 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-06-23 |
 | [Satisfaction by Platform](./practice/spark/satisfaction-by-platform) | Spark | Hard | 2026-06-23 |
