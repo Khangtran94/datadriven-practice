@@ -1010,7 +1010,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-09 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-06-09 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-06-09 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-06-09 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-06-09 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-06-09 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-06-09 |
 | [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-06-09 |

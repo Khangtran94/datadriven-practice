@@ -1,8 +1,8 @@
-# Activity Histogram
+# Strangers and Regulars
 
-*How many users did X things? Build the distribution.*
+*One more visit changes your crowd*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/activity_histogram)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/strangers_and_regulars)
 
 ## How it went
 
