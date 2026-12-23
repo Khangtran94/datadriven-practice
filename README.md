@@ -200,7 +200,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-09-21 |
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-09-21 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-09-21 |
-| [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-09-20 |
+| [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-09-20 |
 | [Bigger Than Me](./practice/python/bigger-than-me) | Python | Hard | 2026-09-19 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-18 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-09-18 |

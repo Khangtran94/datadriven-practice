@@ -1,8 +1,8 @@
-# Into One Stream
+# Some Came Alone
 
-*Some arrive alone, some in batches. Line them all up.*
+*The rest won't leave together*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/into_one_stream)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/some_came_alone)
 
 ## How it went
 
