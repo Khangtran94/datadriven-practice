@@ -1,8 +1,8 @@
-# Greeting Formatter Class
+# Small Ones First
 
-*First impressions are formatted carefully.*
+*Capital letters lost their head start*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/greeting_formatter_class)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/small_ones_first)
 
 ## How it went
 

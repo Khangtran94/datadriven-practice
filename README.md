@@ -141,7 +141,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Easy | 2026-10-05 |
 | [Non-Bot Acknowledged Alerts](./practice/spark/non-bot-acknowledged-alerts) | Spark | Medium | 2026-10-03 |
 | [Phantom Engineers](./practice/spark/phantom-engineers) | Spark | Easy | 2026-10-02 |
-| [Greeting Formatter Class](./practice/python/greeting-formatter-class) | Python | Medium | 2026-10-02 |
+| [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2026-10-02 |
 | [The Exception Handler](./practice/python/the-exception-handler) | Python | Hard | 2026-10-01 |
 | [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-09-30 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-09-30 |
