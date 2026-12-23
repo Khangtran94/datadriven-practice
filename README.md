@@ -320,7 +320,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First Deploy Attribution](./practice/sql/first-deploy-attribution) | SQL | Medium | 2026-08-26 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-08-26 |
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-08-26 |
-| [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-08-26 |
+| [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-08-26 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-08-26 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-08-26 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-08-26 |

@@ -1,8 +1,8 @@
-# Tenure Mentorship Match
+# The Repo Elder
 
-*Pair by tenure. Longest with newest.*
+*Your code mentor got here first*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/tenure_mentorship_match)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_repo_elder)
 
 ## How it went
 
