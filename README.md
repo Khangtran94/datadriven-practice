@@ -378,7 +378,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-08-17 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-08-17 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-08-17 |
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-08-17 |
+| [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-08-17 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-08-17 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-08-17 |
 | [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-08-17 |
