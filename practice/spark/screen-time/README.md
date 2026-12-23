@@ -1,8 +1,8 @@
-# Platform Speed
+# Screen Time
 
-*Which devices keep users longest?*
+*Your devices are fighting over you*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/platform_speed)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/screen_time)
 
 ## How it went
 
