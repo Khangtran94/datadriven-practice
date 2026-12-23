@@ -654,7 +654,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-07-07 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-07-07 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-07-07 |
-| [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-07-07 |
+| [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-07-07 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-07-07 |
 | [Content Published in 2026](./practice/sql/content-published-in-year) | SQL | Medium | 2026-07-07 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-07-07 |
