@@ -1,8 +1,8 @@
-# Three-Value Sum Combinations
+# Three for the Money
 
-*45 hours to spend. See what fits.*
+*The dream team was over budget*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/three_value_sum_combinations)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/three_for_the_money)
 
 ## How it went
 
