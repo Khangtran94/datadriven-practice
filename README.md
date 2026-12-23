@@ -289,7 +289,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Bad Row That Broke the Dashboard](./practice/pipeline_architecture/the-bad-row-that-broke-the-dashboard) | Pipeline Architecture | Medium | 2026-08-27 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-08-27 |
 | [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-08-27 |
-| [Top Error-Service Pair](./practice/sql/top-error-service-pair) | SQL | Hard | 2026-08-27 |
+| [Guilt by Association](./practice/sql/guilt-by-association) | SQL | Hard | 2026-08-27 |
 | [The Open Question](./practice/sql/the-open-question) | SQL | Hard | 2026-08-27 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-08-27 |
 | [Many Eyes](./practice/sql/many-eyes) | SQL | Hard | 2026-08-27 |

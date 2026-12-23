@@ -1,8 +1,8 @@
-# Top Error-Service Pair
+# Guilt by Association
 
-*Which error-service pair triggered the most resolved incidents*
+*Closed alerts had errors next door*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_error_service_pair)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/guilt_by_association)
 
 ## How it went
 
