@@ -1,8 +1,8 @@
-# Explode List
+# Back From the Lab
 
-*One row holds many values. Unpack it.*
+*Open the report and stop there*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/explode_list)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/back_from_the_lab)
 
 ## How it went
 
