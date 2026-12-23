@@ -1,8 +1,8 @@
-# Daily Error Count Change
+# Fresh Trouble
 
-*Errors, trending up or down?*
+*Yesterday only counts if something broke*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/daily_error_count_change)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/fresh_trouble)
 
 ## How it went
 

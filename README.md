@@ -1046,7 +1046,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Customer Who Changed](./practice/data_modeling/the-customer-who-changed) | Data Modeling | Medium | 2026-05-25 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-05-23 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-05-22 |
-| [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-05-22 |
+| [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-05-22 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-05-22 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-05-22 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-05-22 |
