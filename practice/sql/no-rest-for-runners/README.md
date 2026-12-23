@@ -1,8 +1,8 @@
-# Builds per Author per Branch
+# No Rest for Runners
 
-*Who triggered what, and where?*
+*The builds are coming from somewhere*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/builds_per_author_per_branch)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/no_rest_for_runners)
 
 ## How it went
 
