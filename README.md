@@ -988,7 +988,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-06-12 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-06-12 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-06-12 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-12 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-06-12 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-06-12 |
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-06-12 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-06-12 |
