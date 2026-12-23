@@ -1,8 +1,8 @@
-# The Chunked Reader
+# Small Bites Only
 
-*Too big for one payload. Ship it in pieces.*
+*Swallowing the whole file ends badly*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_chunked_reader)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/small_bites_only)
 
 ## How it went
 
