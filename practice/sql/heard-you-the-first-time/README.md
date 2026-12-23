@@ -1,8 +1,8 @@
-# The Freshest Record
+# Heard You the First Time
 
-*Old trouble keeps flaring up. Only what was never seen before earns a page.*
+*The server only said it once*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_freshest_record)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/heard_you_the_first_time)
 
 ## How it went
 
