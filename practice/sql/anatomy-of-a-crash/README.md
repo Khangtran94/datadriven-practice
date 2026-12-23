@@ -1,8 +1,8 @@
-# Error Category Breakdown
+# Anatomy of a Crash
 
-*Postmortem time. Categorize the errors.*
+*Time and memory had an accomplice*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/error_category_breakdown)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/anatomy_of_a_crash)
 
 ## How it went
 

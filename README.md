@@ -103,7 +103,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/spark/error-category-breakdown) | Spark | Medium | 2026-10-27 |
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-26 |
+| [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-26 |
 | [The Trip Aggregator](./practice/python/the-trip-aggregator) | Python | Medium | 2026-10-26 |
 | [The Placement Fixer](./practice/python/the-placement-fixer) | Python | Easy | 2026-10-24 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-10-20 |
