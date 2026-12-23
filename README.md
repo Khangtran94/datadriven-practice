@@ -324,7 +324,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-08-26 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-08-26 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-08-26 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-08-26 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-08-26 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-26 |
 | [The Ones Who Return](./practice/sql/the-ones-who-return) | SQL | Hard | 2026-08-26 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-08-26 |
