@@ -1,8 +1,8 @@
-# Service Component Classification
+# Too Many Heartbeats
 
-*Classified by naming pattern.*
+*We don't run this many services*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/service_component_classification)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/too_many_heartbeats)
 
 ## How it went
 
