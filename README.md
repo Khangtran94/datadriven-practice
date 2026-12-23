@@ -926,7 +926,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-06-22 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-06-22 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-06-22 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-06-22 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-06-22 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-06-22 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-06-22 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-22 |

@@ -1,8 +1,8 @@
-# Null Counter
+# Nothing to Declare
 
-*How many holes in the data?*
+*We only count what isn't there*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/null_counter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/nothing_to_declare)
 
 ## How it went
 
