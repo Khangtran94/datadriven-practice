@@ -895,7 +895,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-06-22 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-22 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-06-22 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-06-22 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-06-22 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-06-22 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-06-22 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-06-22 |
