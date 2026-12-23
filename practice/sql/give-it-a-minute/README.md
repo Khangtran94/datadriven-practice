@@ -1,8 +1,8 @@
-# Retried Failed API Calls
+# Give It a Minute
 
-*Spot users who retry API calls within 5 minutes of a failure.*
+*Users keep hounding our broken servers*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/retried_failed_api_calls)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/give_it_a_minute)
 
 ## How it went
 
