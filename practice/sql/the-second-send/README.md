@@ -1,8 +1,8 @@
-# Duplicated User Event Messages
+# The Second Send
 
-*Duplicated messages from the alerts topic.*
+*The first try may have worked*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/duplicated_user_event_messages)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_second_send)
 
 ## How it went
 
