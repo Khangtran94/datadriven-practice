@@ -923,7 +923,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-06-22 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-06-22 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-06-22 |
-| [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-06-22 |
+| [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-06-22 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-06-22 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-06-22 |
 | [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-06-22 |
