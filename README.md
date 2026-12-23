@@ -737,7 +737,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-07-02 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-07-02 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-07-02 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-07-02 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-07-02 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-07-02 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-07-02 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-07-02 |
