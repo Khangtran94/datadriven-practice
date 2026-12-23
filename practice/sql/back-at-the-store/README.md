@@ -1,8 +1,8 @@
-# Average Sessions Per User
+# Back at the Store
 
-*How often do users come back?*
+*Someone is counting your comebacks*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_sessions_per_user)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/back_at_the_store)
 
 ## How it went
 
