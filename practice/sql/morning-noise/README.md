@@ -1,8 +1,8 @@
-# Morning Warning Logs
+# Morning Noise
 
-*Warnings before noon.*
+*Our servers wake up complaining*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/morning_warning_logs)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/morning_noise)
 
 ## How it went
 
