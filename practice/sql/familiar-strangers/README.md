@@ -1,8 +1,8 @@
-# All Known Endpoints
+# Familiar Strangers
 
-*Two tables. One truth. Every endpoint accounted for.*
+*The same API keeps introducing itself*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/all_known_endpoints)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/familiar_strangers)
 
 ## How it went
 
