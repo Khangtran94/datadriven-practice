@@ -1,8 +1,8 @@
-# The Score Sorter
+# Dead Heat
 
-*Points on the board, sorted by who earned the most.*
+*Zoe has never won a tie*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_score_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/dead_heat)
 
 ## How it went
 

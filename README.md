@@ -80,7 +80,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
 | [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-11-02 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-01 |
-| [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
+| [Dead Heat](./practice/python/dead-heat) | Python | Medium | 2026-11-01 |
 | [Back at the Store](./practice/spark/back-at-the-store) | Spark | Easy | 2026-10-31 |
 | [The Roster](./practice/spark/the-roster) | Spark | Easy | 2026-10-31 |
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-10-31 |
