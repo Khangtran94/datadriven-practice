@@ -1,8 +1,8 @@
-# The Hourly Bucket
+# No Quiet Nights
 
-*Timestamps belong somewhere.*
+*Our app remembers your 3 AM*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_hourly_bucket)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/no_quiet_nights)
 
 ## How it went
 

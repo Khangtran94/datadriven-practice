@@ -120,7 +120,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Endless Thread](./practice/data_modeling/the-endless-thread) | Data Modeling | Hard | 2026-10-13 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-10-13 |
 | [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-10-13 |
-| [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
+| [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-10-13 |
 | [When the Build Breaks](./practice/spark/when-the-build-breaks) | Spark | Medium | 2026-10-13 |
 | [The Weight of the Cloud](./practice/sql/the-weight-of-the-cloud) | SQL | Hard | 2026-10-12 |
 | [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Easy | 2026-10-12 |
