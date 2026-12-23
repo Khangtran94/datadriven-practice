@@ -509,7 +509,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-07-16 |
 | [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-07-16 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-07-16 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-07-16 |
+| [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-07-16 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-07-16 |
 | [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-07-16 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
