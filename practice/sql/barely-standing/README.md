@@ -1,8 +1,8 @@
-# Services at Median Uptime
+# Barely Standing
 
-*Exactly at the median. Not above, not below.*
+*Our shakiest services chase two leaders*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/services_at_median_uptime)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/barely_standing)
 
 ## How it went
 
