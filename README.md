@@ -657,7 +657,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-07-07 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-07-07 |
 | [Content Published in 2026](./practice/sql/content-published-in-year) | SQL | Medium | 2026-07-07 |
-| [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-07-07 |
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-07-07 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-07-07 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-07-07 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-07-07 |
