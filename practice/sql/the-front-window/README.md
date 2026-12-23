@@ -1,8 +1,8 @@
-# Top Product Categories
+# The Front Window
 
-*Top three categories by page views.*
+*Selling junk never earns the homepage*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_product_categories)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_front_window)
 
 ## How it went
 
