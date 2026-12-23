@@ -366,7 +366,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-08-24 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-08-24 |
 | [The Deep Dive](./practice/python/the-deep-dive) | Python | Medium | 2026-08-24 |
-| [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-08-23 |
+| [Initials Only](./practice/python/initials-only) | Python | Easy | 2026-08-23 |
 | [Infant Mortality](./practice/sql/infant-mortality) | SQL | Hard | 2026-08-20 |
 | [The Overwritten Hour](./practice/python/the-overwritten-hour) | Python | Easy | 2026-08-20 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-08-18 |

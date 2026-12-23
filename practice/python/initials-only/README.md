@@ -1,8 +1,8 @@
-# The Character Map
+# Initials Only
 
-*Every character leaves a trace. Add them up.*
+*One letter shouldn't weigh this much*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_character_map)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/initials_only)
 
 ## How it went
 
