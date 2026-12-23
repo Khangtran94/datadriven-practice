@@ -216,7 +216,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-09-17 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-09-16 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-09-16 |
-| [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-09-16 |
+| [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-09-16 |
 | [The Zero Propagator](./practice/python/the-zero-propagator) | Python | Hard | 2026-09-16 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-09-15 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-09-15 |
