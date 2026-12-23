@@ -1,8 +1,8 @@
-# Best Day for Ad Revenue
+# After These Messages
 
-*Some days of the month convert far better than others.*
+*Interrupting you pays better some days*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/best_day_for_ad_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/after_these_messages)
 
 ## How it went
 
