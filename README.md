@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-09-07 |
 | [Most Efficient Region by Token Usage](./practice/sql/most-efficient-region-by-token-usage) | SQL | Hard | 2026-09-07 |
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-09-07 |
-| [Service Scorecard](./practice/sql/service-scorecard) | SQL | Medium | 2026-09-07 |
+| [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-09-07 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-09-07 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-09-07 |
 | [Below the Peaks](./practice/sql/below-the-peaks) | SQL | Medium | 2026-09-07 |
