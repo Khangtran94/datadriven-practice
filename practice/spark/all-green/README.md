@@ -1,8 +1,8 @@
-# Top Repos by Successful Builds
+# All Green
 
-*Green builds. Which repos lead?*
+*We left out the failed builds*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/top_repos_by_successful_builds)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/all_green)
 
 ## How it went
 
