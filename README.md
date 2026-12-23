@@ -167,7 +167,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-24 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-09-24 |
 | [The Order Enforcer](./practice/python/the-order-enforcer) | Python | Medium | 2026-09-24 |
-| [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-09-24 |
+| [No Record of You](./practice/python/no-record-of-you) | Python | Easy | 2026-09-24 |
 | [Marked for Change](./practice/python/marked-for-change) | Python | Hard | 2026-09-24 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-09-24 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-09-24 |

@@ -1,8 +1,8 @@
-# The Resume Sifter
+# No Record of You
 
-*Pull what's useful. Skip what you know.*
+*Your resume got in without you*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_resume_sifter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/no_record_of_you)
 
 ## How it went
 
