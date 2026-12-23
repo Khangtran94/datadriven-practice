@@ -1,8 +1,8 @@
-# Build Success Rate by Trigger
+# What Started the Build
 
-*Which triggers produce green builds?*
+*Broken builds have a favorite trigger*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/build_success_rate_by_trigger)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/what_started_the_build)
 
 ## How it went
 
