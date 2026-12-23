@@ -1,8 +1,8 @@
-# Ad Revenue by Age Bucket
+# Act Your Age
 
-*Every age group pays for attention differently. Find who pays most.*
+*Advertisers have a favorite age*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/ad_revenue_by_age_bucket)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/act_your_age)
 
 ## How it went
 
