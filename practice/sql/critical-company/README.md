@@ -1,8 +1,8 @@
-# Average Node CPU by Region
+# Critical Company
 
-*Average infrastructure node CPU usage broken down by region*
+*3 services decide which servers matter*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_node_cpu_by_region)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/critical_company)
 
 ## How it went
 
