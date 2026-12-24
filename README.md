@@ -757,7 +757,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Old Flames of Spring](./practice/sql/old-flames-of-spring) | SQL | Medium | 2026-07-02 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-07-02 |
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-07-02 |
-| [Nodes by Region and Type](./practice/sql/nodes-by-region-and-type) | SQL | Easy | 2026-07-02 |
+| [The Fleet at Large](./practice/sql/the-fleet-at-large) | SQL | Easy | 2026-07-02 |
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-07-02 |
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-07-02 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-07-02 |

@@ -1,8 +1,8 @@
-# Nodes by Region and Type
+# The Fleet at Large
 
-*Broken down by region. Broken down by type.*
+*They'll ask where every server lives*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/nodes_by_region_and_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_fleet_at_large)
 
 ## How it went
 
