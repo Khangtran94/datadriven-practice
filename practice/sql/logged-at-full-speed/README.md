@@ -1,8 +1,8 @@
-# Log Levels
+# Logged at Full Speed
 
-*Severity breakdown with response times.*
+*Bad news loads fast around here*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/log_levels)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/logged_at_full_speed)
 
 ## How it went
 

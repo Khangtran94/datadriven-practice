@@ -721,7 +721,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-07-02 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-07-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-02 |
-| [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-07-02 |
+| [Logged at Full Speed](./practice/sql/logged-at-full-speed) | SQL | Easy | 2026-07-02 |
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-07-02 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-07-02 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-07-02 |
