@@ -860,7 +860,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-06-25 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-06-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-06-25 |
-| [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-06-25 |
+| [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-06-25 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-06-25 |
 | [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-06-25 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-06-25 |
