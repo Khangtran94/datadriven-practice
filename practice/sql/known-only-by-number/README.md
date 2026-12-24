@@ -1,8 +1,8 @@
-# The Named Transaction
+# Known Only by Number
 
-*Transaction IDs are useless without context. Bring in the product names.*
+*Support can't say what you bought*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_named_transaction)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/known_only_by_number)
 
 ## How it went
 

@@ -998,7 +998,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-06-12 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-06-11 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-06-11 |
-| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-06-11 |
+| [Known Only by Number](./practice/sql/known-only-by-number) | SQL | Medium | 2026-06-11 |
 | [The Weight of Things](./practice/sql/the-weight-of-things) | SQL | Medium | 2026-06-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-06-10 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-06-10 |
