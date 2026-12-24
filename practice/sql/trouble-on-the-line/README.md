@@ -1,8 +1,8 @@
-# Noisy Endpoints
+# Trouble on the Line
 
-*The routes generating the most noise.*
+*Some calls take forever to fail*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/noisy_endpoints)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/trouble_on_the_line)
 
 ## How it went
 
