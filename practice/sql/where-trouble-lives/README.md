@@ -1,8 +1,8 @@
-# API Calls With and Without Errors
+# Where Trouble Lives
 
-*Some calls succeed. Some do not. Break it down.*
+*Failed calls always leave an address*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/api_calls_with_and_without_errors)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_trouble_lives)
 
 ## How it went
 
