@@ -975,7 +975,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-17 |
 | [The Quiet Drain](./practice/spark/the-quiet-drain) | Spark | Hard | 2026-06-15 |
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-06-15 |
-| [Low-Volume Stream Topics](./practice/spark/low-volume-stream-topics) | Spark | Easy | 2026-06-15 |
+| [Dead Air](./practice/spark/dead-air) | Spark | Easy | 2026-06-15 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-06-15 |
 | [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-06-15 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-06-15 |
