@@ -733,7 +733,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-07-02 |
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-07-02 |
-| [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-07-02 |
+| [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-07-02 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-07-02 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-07-02 |
