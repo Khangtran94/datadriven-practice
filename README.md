@@ -273,7 +273,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-09-03 |
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-08-31 |
 | [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-08-31 |
-| [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-08-31 |
+| [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-08-31 |
 | [Where It Hurts](./practice/sql/where-it-hurts) | SQL | Hard | 2026-08-31 |
 | [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-08-31 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-08-31 |

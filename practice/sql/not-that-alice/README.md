@@ -1,8 +1,8 @@
-# User Spend Audit
+# Not That Alice
 
-*One user. One category. Total spend.*
+*The wrong Alice could get billed*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/user_spend_audit)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/not_that_alice)
 
 ## How it went
 
