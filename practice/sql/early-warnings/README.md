@@ -1,8 +1,8 @@
-# Extremely Late Resolutions
+# Early Warnings
 
-*20 minutes past the SLA. Still unresolved.*
+*We stopped listening after three alarms*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/extremely_late_resolutions)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/early_warnings)
 
 ## How it went
 
