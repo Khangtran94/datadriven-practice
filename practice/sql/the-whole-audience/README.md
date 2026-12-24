@@ -1,8 +1,8 @@
-# Content Viewer Penetration
+# The Whole Audience
 
-*What share of the user base has viewed at least one piece of content*
+*Someone here has never pressed play*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/content_viewer_penetration)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_whole_audience)
 
 ## How it went
 
