@@ -1,8 +1,8 @@
-# Endpoint Latency Spread
+# Response Times May Vary
 
-*The slowest call only counts if it worked.*
+*Someone else got the fast response*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/endpoint_latency_spread)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/response_times_may_vary)
 
 ## How it went
 
