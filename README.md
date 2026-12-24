@@ -650,7 +650,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-07-07 |
 | [Left on the Shelf](./practice/sql/left-on-the-shelf) | SQL | Medium | 2026-07-07 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-07-07 |
-| [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-07-07 |
+| [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-07-07 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-07-07 |
 | [Unreviewed Models](./practice/sql/unreviewed-models) | SQL | Medium | 2026-07-07 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-07-07 |
