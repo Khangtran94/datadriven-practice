@@ -893,7 +893,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-06-22 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-06-22 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-06-22 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-22 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-06-22 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-06-22 |
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-06-22 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-06-22 |

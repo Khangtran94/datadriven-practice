@@ -1,8 +1,8 @@
-# Annual Cloud Spend
+# The Cloud Years
 
-*One year of cloud bills. The total.*
+*The cloud was the cheap option*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/annual_cloud_spend)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_cloud_years)
 
 ## How it went
 
