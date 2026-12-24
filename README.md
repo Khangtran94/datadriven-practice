@@ -700,7 +700,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-07-03 |
 | [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-07-03 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-07-03 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-07-02 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-07-02 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-07-02 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-07-02 |
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-07-02 |
