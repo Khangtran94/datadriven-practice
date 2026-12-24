@@ -1,8 +1,8 @@
-# Popular Categories
+# Shelf Worthy
 
-*Merchandising only cares about categories big enough to negotiate shelf space.*
+*5 stars still need eight friends*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/popular_categories)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/shelf_worthy)
 
 ## How it went
 
