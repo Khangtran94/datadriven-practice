@@ -478,7 +478,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-07-16 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-07-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-07-16 |
-| [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-07-16 |
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-07-16 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-07-16 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-07-16 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-07-16 |
