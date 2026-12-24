@@ -691,7 +691,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-07-03 |
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-07-03 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-07-03 |
-| [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-07-03 |
+| [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-07-03 |
 | [The Crowded Podium](./practice/sql/the-crowded-podium) | SQL | Hard | 2026-07-03 |
 | [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-07-03 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-07-03 |

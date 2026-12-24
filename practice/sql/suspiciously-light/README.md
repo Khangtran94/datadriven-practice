@@ -1,8 +1,8 @@
-# Low-Byte CDN Responses
+# Suspiciously Light
 
-*Tiny responses from the edge.*
+*Your file shrank on the way*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_byte_cdn_responses)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/suspiciously_light)
 
 ## How it went
 
