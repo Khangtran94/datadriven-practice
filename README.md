@@ -674,7 +674,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-07-07 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-07-07 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-07-07 |
-| [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-07-07 |
+| [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-07-07 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-07-07 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-07-07 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-07-07 |
