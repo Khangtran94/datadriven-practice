@@ -1,8 +1,8 @@
-# Most Common Monday Outcome
+# A Case of the Mondays
 
-*Mondays have a pattern.*
+*Experiments shouldn't agree this much*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/most_common_monday_outcome)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_case_of_the_mondays)
 
 ## How it went
 
