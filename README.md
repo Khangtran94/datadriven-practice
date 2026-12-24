@@ -731,7 +731,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-07-02 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-07-02 |
-| [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-07-02 |
+| [The Price of Green](./practice/sql/the-price-of-green) | SQL | Hard | 2026-07-02 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-07-02 |
 | [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-07-02 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |

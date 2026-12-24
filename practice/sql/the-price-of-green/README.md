@@ -1,8 +1,8 @@
-# Successful Build Duration by Repository
+# The Price of Green
 
-*CI throughput, repo by repo.*
+*We're only investigating builds that passed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/successful_build_duration_by_repository)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_price_of_green)
 
 ## How it went
 
