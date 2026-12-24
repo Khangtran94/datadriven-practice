@@ -1,8 +1,8 @@
-# iOS Sessions by Device Type
+# The Pocket Vote
 
-*iOS engagement, device by device.*
+*Laptops get no say in this*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/ios_sessions_by_device_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_pocket_vote)
 
 ## How it went
 

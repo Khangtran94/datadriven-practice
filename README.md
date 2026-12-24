@@ -603,7 +603,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-07-09 |
 | [Where the Exports Land](./practice/sql/where-the-exports-land) | SQL | Medium | 2026-07-09 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-07-09 |
-| [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-07-09 |
+| [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-07-09 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-07-09 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-07-09 |
