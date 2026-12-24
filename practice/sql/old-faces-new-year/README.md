@@ -1,8 +1,8 @@
-# Session Count Distribution
+# Old Faces, New Year
 
-*How are sessions distributed among the newest users?*
+*Old signups make the best comebacks*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/session_count_distribution)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/old_faces_new_year)
 
 ## How it went
 
