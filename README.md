@@ -358,7 +358,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where the Heat Gathers](./practice/sql/where-the-heat-gathers) | SQL | Easy | 2026-08-24 |
 | [Top Pattern Matches](./practice/sql/top-pattern-matches) | SQL | Hard | 2026-08-24 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-08-24 |
-| [Top 2 Ad Campaigns by Spend](./practice/sql/top-2-ad-campaigns-by-spend) | SQL | Easy | 2026-08-24 |
+| [Top Billing](./practice/sql/top-billing) | SQL | Easy | 2026-08-24 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-24 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-24 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-08-24 |

@@ -1,8 +1,8 @@
-# Top 2 Ad Campaigns by Spend
+# Top Billing
 
-*Two campaigns. Most of the budget.*
+*Only two ad campaigns earned it*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_2_ad_campaigns_by_spend)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_billing)
 
 ## How it went
 
