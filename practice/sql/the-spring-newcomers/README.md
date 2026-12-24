@@ -1,8 +1,8 @@
-# Signups by Age Bucket Since April
+# The Spring Newcomers
 
-*Recent signups by age.*
+*Grandma could be our newest user*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/signups_by_age_bucket_since_april)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_spring_newcomers)
 
 ## How it went
 

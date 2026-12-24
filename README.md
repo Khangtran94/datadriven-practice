@@ -779,7 +779,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-07-02 |
 | [Still a Regular](./practice/sql/still-a-regular) | SQL | Medium | 2026-07-02 |
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-07-02 |
-| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-07-02 |
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-07-02 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-07-02 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-07-02 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-06-30 |
