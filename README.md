@@ -782,7 +782,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-07-02 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-06-30 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-06-30 |
-| [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-06-30 |
+| [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-06-30 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-06-30 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-06-30 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-06-30 |
