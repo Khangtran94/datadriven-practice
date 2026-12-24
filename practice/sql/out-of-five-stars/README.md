@@ -1,8 +1,8 @@
-# Average Rating by Category
+# Out of Five Stars
 
-*Category ratings. Some shine, some don't.*
+*Customers have a least favorite aisle*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_rating_by_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/out_of_five_stars)
 
 ## How it went
 

@@ -723,7 +723,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-02 |
 | [Logged at Full Speed](./practice/sql/logged-at-full-speed) | SQL | Easy | 2026-07-02 |
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-07-02 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-07-02 |
+| [Out of Five Stars](./practice/sql/out-of-five-stars) | SQL | Medium | 2026-07-02 |
 | [The Breadwinners](./practice/sql/the-breadwinners) | SQL | Easy | 2026-07-02 |
 | [Last Page Standing](./practice/sql/last-page-standing) | SQL | Medium | 2026-07-02 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-07-02 |
