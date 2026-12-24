@@ -1,8 +1,8 @@
-# Successful Pipeline Runs
+# The Ones That Finish
 
-*Which pipelines completed successfully?*
+*Any pipeline can start on time*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/successful_pipeline_runs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_that_finish)
 
 ## How it went
 

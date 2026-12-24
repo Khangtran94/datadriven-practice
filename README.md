@@ -534,7 +534,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-07-16 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-07-16 |
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-16 |
-| [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-07-14 |
+| [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-07-14 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-07-14 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-07-14 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-07-14 |
