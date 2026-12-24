@@ -1,8 +1,8 @@
-# DQ Fail Rate by Table
+# Table Manners
 
-*Pass rates, table by table.*
+*Some tables flunk more than others*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/dq_fail_rate_by_table)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/table_manners)
 
 ## How it went
 
