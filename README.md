@@ -631,7 +631,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-07-07 |
 | [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-07-07 |
 | [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-07-07 |
-| [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-07-07 |
+| [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-07-07 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-07 |
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-07-07 |
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-07-07 |
