@@ -1,8 +1,8 @@
-# Super Reviewers
+# The Usual Reviewers
 
-*The most prolific code reviewers.*
+*Somehow it is always their turn*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/super_reviewers)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_usual_reviewers)
 
 ## How it went
 
