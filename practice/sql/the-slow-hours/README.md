@@ -1,8 +1,8 @@
-# Average Response Time by Hour
+# The Slow Hours
 
-*Hour by hour. When does latency spike?*
+*Even servers have a bad hour*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_response_time_by_hour)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_slow_hours)
 
 ## How it went
 
