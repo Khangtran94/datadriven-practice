@@ -1,8 +1,8 @@
-# Spend and Rank
+# Playing Favorites
 
-*Five thrones at the top of the spending leaderboard.*
+*Spend enough and we'll love you*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/spend_and_rank)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/playing_favorites)
 
 ## How it went
 
