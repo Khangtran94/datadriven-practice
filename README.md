@@ -657,7 +657,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-07-07 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-07-07 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-07-07 |
-| [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-07-07 |
+| [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-07-07 |
 | [The Year in Review](./practice/sql/the-year-in-review) | SQL | Medium | 2026-07-07 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-07-07 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-07-07 |
