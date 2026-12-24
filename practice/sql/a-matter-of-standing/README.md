@@ -1,8 +1,8 @@
-# Users With and Without Ad Clicks
+# A Matter of Standing
 
-*Clicked an ad versus never clicked. The split.*
+*Our ads may keep bad company*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_with_and_without_ad_clicks)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/a_matter_of_standing)
 
 ## How it went
 
