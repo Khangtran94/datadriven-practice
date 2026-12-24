@@ -1062,7 +1062,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-19 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-05-19 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-05-19 |
-| [Titles Ending With S](./practice/sql/titles-ending-with-s) | SQL | Easy | 2026-05-19 |
+| [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-05-19 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-05-18 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-05-18 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-05-14 |
