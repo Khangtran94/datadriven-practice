@@ -705,7 +705,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-07-02 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-07-02 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-07-02 |
-| [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-07-02 |
+| [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-07-02 |
 | [Crowned Together](./practice/sql/crowned-together) | SQL | Easy | 2026-07-02 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-07-02 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-07-02 |
