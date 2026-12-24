@@ -725,7 +725,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-07-02 |
 | [Least Viewed Content](./practice/sql/least-viewed-content) | SQL | Medium | 2026-07-02 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-07-02 |
-| [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-02 |
+| [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-07-02 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-07-02 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-07-02 |
