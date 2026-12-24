@@ -1,8 +1,8 @@
-# Session Duration by Account Status
+# Still Logged In
 
-*Average session duration broken down by user account status*
+*Suspended users won't go home*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_duration_by_account_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/still_logged_in)
 
 ## How it went
 
