@@ -1,8 +1,8 @@
-# The Sales Architecture
+# Where the Money Came From
 
-*Numbers are easy. Making them queryable at scale is the real job.*
+*Finance keeps asking who sold what*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_sales_architecture)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_came_from)
 
 ## How it went
 
