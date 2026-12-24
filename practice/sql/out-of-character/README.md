@@ -1,8 +1,8 @@
-# Spending Range
+# Out of Character
 
-*Between the smallest purchase and the biggest lies the story.*
+*Thieves buy gum before diamonds*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/spending_range)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/out_of_character)
 
 ## How it went
 

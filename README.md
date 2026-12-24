@@ -271,7 +271,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-05 |
 | [Top CPU Pods per Namespace](./practice/sql/top-cpu-pods-per-namespace) | SQL | Medium | 2026-09-03 |
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-09-03 |
-| [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-08-31 |
+| [Out of Character](./practice/sql/out-of-character) | SQL | Hard | 2026-08-31 |
 | [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-08-31 |
 | [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-08-31 |
 | [Where It Hurts](./practice/sql/where-it-hurts) | SQL | Hard | 2026-08-31 |
