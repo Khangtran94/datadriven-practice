@@ -1,8 +1,8 @@
-# Top Recent Sellers
+# Fame at the Register
 
-*Fresh data, top sellers. The recent leaderboard.*
+*Bestsellers are forgotten after 30 days*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_recent_sellers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/fame_at_the_register)
 
 ## How it went
 

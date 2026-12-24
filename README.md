@@ -428,7 +428,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-07-21 |
 | [The Shape of a Day](./practice/sql/the-shape-of-a-day) | SQL | Hard | 2026-07-21 |
 | [The Slow Lane](./practice/sql/the-slow-lane) | SQL | Hard | 2026-07-21 |
-| [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-07-21 |
+| [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-07-21 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-07-21 |
 | [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-07-21 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-07-21 |
