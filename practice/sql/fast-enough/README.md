@@ -1,8 +1,8 @@
-# Response Buckets
+# Fast Enough
 
-*Fast, normal, or slow. Every API call gets a verdict.*
+*API calls get performance reviews too*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/response_buckets)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/fast_enough)
 
 ## How it went
 
