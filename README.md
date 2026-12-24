@@ -775,7 +775,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-07-02 |
 | [The Daily Crown](./practice/sql/the-daily-crown) | SQL | Hard | 2026-07-02 |
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-07-02 |
-| [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-07-02 |
+| [Still a Regular](./practice/sql/still-a-regular) | SQL | Medium | 2026-07-02 |
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-07-02 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-07-02 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-07-02 |
