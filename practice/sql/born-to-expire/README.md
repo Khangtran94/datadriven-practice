@@ -1,8 +1,8 @@
-# Most Efficient Region by Token Usage
+# Born to Expire
 
-*Some regions squeeze more out of every token.*
+*API keys can live fast too*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/most_efficient_region_by_token_usage)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/born_to_expire)
 
 ## How it went
 
