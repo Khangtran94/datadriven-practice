@@ -1,8 +1,8 @@
-# Max Value Per Location
+# Off the Charts
 
-*Every location has a peak.*
+*No department is really this good*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/max_value_per_location)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/off_the_charts)
 
 ## How it went
 
