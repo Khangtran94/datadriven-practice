@@ -1,8 +1,8 @@
-# Products Without Sales
+# Left on the Shelf
 
-*Listed but never sold.*
+*The catalog swears we sell these*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/products_without_sales)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/left_on_the_shelf)
 
 ## How it went
 
