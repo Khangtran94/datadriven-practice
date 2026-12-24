@@ -1,8 +1,8 @@
-# Marketplace Sales Warehouse
+# Both Sides of the Sale
 
-*No schema given. The interviewer is watching.*
+*Our buyer and seller are one person*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/marketplace_sales_warehouse)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/both_sides_of_the_sale)
 
 ## How it went
 
