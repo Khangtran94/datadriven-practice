@@ -1,8 +1,8 @@
-# Purchase Log
+# The Big Spenders
 
-*Names on receipts, not just IDs.*
+*Spend fifty and nobody asks questions*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/purchase_log)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_big_spenders)
 
 ## How it went
 

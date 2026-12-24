@@ -487,7 +487,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Failed Inspection](./practice/sql/failed-inspection) | SQL | Easy | 2026-07-16 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-07-16 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-07-16 |
-| [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-07-16 |
+| [The Big Spenders](./practice/sql/the-big-spenders) | SQL | Medium | 2026-07-16 |
 | [Loved or Sold](./practice/sql/loved-or-sold) | SQL | Easy | 2026-07-16 |
 | [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-07-16 |
 | [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-07-16 |
