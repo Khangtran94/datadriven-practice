@@ -1,8 +1,8 @@
-# Platform Team Mobile Flags
+# Cleared for Launch
 
-*Mobile flags under platform ownership.*
+*Hidden switches could ground this app*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/platform_team_mobile_flags)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/cleared_for_launch)
 
 ## How it went
 

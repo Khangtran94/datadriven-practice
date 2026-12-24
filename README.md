@@ -638,7 +638,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-07-07 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-07-07 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-07-07 |
-| [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-07-07 |
+| [Cleared for Launch](./practice/sql/cleared-for-launch) | SQL | Easy | 2026-07-07 |
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-07-07 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-07-07 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-07-07 |
