@@ -560,7 +560,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-07-14 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-07-14 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-07-14 |
-| [Overloaded Infrastructure Nodes](./practice/sql/overloaded-infrastructure-nodes) | SQL | Medium | 2026-07-14 |
+| [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-07-14 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-07-14 |
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-07-14 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-07-14 |

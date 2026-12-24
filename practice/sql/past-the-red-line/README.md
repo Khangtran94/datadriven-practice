@@ -1,8 +1,8 @@
-# Overloaded Infrastructure Nodes
+# Past the Red Line
 
-*CPU above 90. Memory above 80. Red alert.*
+*Exhausted servers don't ask for help*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/overloaded_infrastructure_nodes)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/past_the_red_line)
 
 ## How it went
 
