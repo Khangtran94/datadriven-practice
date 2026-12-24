@@ -300,7 +300,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-08-27 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-08-27 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-08-27 |
-| [Top Users by Recent Spend](./practice/sql/top-users-by-recent-spend) | SQL | Medium | 2026-08-27 |
+| [The Loyalty Test](./practice/sql/the-loyalty-test) | SQL | Medium | 2026-08-27 |
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-08-27 |
 | [Room of Their Own](./practice/sql/room-of-their-own) | SQL | Medium | 2026-08-27 |
 | [The Heaviest Carts](./practice/sql/the-heaviest-carts) | SQL | Medium | 2026-08-27 |

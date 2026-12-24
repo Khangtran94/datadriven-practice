@@ -1,8 +1,8 @@
-# Top Users by Recent Spend
+# The Loyalty Test
 
-*Big spenders in the last 30 days.*
+*Blowing a fortune once proves nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_users_by_recent_spend)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loyalty_test)
 
 ## How it went
 
