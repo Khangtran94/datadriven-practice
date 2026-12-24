@@ -1,8 +1,8 @@
-# Top Services by Uptime
+# The Last to Go Down
 
-*Uptime is a competition. Which services never blink?*
+*Perfect uptime won't guarantee a medal*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_services_by_uptime)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_last_to_go_down)
 
 ## How it went
 

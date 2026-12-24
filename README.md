@@ -769,7 +769,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-07-02 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-07-02 |
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-07-02 |
-| [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-07-02 |
+| [The Last to Go Down](./practice/sql/the-last-to-go-down) | SQL | Medium | 2026-07-02 |
 | [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-07-02 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-07-02 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-07-02 |
