@@ -1,8 +1,8 @@
-# Most Popular Signup Day
+# Of a Certain Age
 
-*One day of the week wins on signups.*
+*Tuesday would rather not say*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/most_popular_signup_day)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/of_a_certain_age)
 
 ## How it went
 

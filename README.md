@@ -807,7 +807,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Damaged Goods](./practice/sql/damaged-goods) | SQL | Easy | 2026-06-30 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-06-30 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-06-30 |
-| [Most Popular Signup Day](./practice/sql/most-popular-signup-day) | SQL | Hard | 2026-06-30 |
+| [Of a Certain Age](./practice/sql/of-a-certain-age) | SQL | Hard | 2026-06-30 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-06-30 |
 | [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-06-30 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-06-30 |
