@@ -1,8 +1,8 @@
-# Gateway Connection Timeouts
+# Silence at the Gate
 
-*Timeouts at the gateway.*
+*Our gateway got tired of waiting*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/gateway_connection_timeouts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/silence_at_the_gate)
 
 ## How it went
 
