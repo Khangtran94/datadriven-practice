@@ -1,8 +1,8 @@
-# Top 2 Active Push Days
+# Same Old Buzz
 
-*Some months only looked busier. Find the ones that truly varied.*
+*Your phone needs new pickup lines*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_2_active_push_days)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/same_old_buzz)
 
 ## How it went
 

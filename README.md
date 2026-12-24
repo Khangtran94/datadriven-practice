@@ -512,7 +512,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where Trouble Lives](./practice/sql/where-trouble-lives) | SQL | Easy | 2026-07-16 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-07-16 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-07-16 |
-| [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-07-16 |
+| [Same Old Buzz](./practice/sql/same-old-buzz) | SQL | Easy | 2026-07-16 |
 | [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-07-16 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
 | [Nowhere Else to Run](./practice/sql/nowhere-else-to-run) | SQL | Medium | 2026-07-16 |
