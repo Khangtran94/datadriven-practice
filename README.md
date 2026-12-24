@@ -92,7 +92,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Club and Country](./practice/data_modeling/club-and-country) | Data Modeling | Hard | 2026-10-29 |
 | [Who Comes Back](./practice/data_modeling/who-comes-back) | Data Modeling | Medium | 2026-10-29 |
 | [The Anonymous Majority](./practice/data_modeling/the-anonymous-majority) | Data Modeling | Easy | 2026-10-28 |
-| [Property Booking Platform](./practice/data_modeling/property-booking-platform) | Data Modeling | Medium | 2026-10-28 |
+| [The House Back Then](./practice/data_modeling/the-house-back-then) | Data Modeling | Medium | 2026-10-28 |
 | [Model Students](./practice/spark/model-students) | Spark | Medium | 2026-10-28 |
 | [Nothing Left to Sell](./practice/spark/nothing-left-to-sell) | Spark | Medium | 2026-10-28 |
 | [The Float](./practice/data_modeling/the-float) | Data Modeling | Easy | 2026-10-27 |
