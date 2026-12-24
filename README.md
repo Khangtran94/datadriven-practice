@@ -359,7 +359,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Pattern Matches](./practice/sql/top-pattern-matches) | SQL | Hard | 2026-08-24 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-08-24 |
 | [Top Billing](./practice/sql/top-billing) | SQL | Easy | 2026-08-24 |
-| [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-24 |
+| [Before the Books Close](./practice/sql/before-the-books-close) | SQL | Easy | 2026-08-24 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-24 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-08-24 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-24 |

@@ -1,8 +1,8 @@
-# The Vote Tally
+# Before the Books Close
 
-*One product, every day it sold, and the money it brought in.*
+*September ends when the bank agrees*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_vote_tally)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_books_close)
 
 ## How it went
 
