@@ -614,7 +614,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-07-09 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-07-09 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-07-09 |
-| [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
+| [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-07-08 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-07 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-07-07 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-07 |
