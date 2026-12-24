@@ -1,8 +1,8 @@
-# Disabled-Flag Share by Owner
+# Long After Launch
 
-*Which teams ship everything off by default.*
+*Whoever launched this forgot the flags*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/disabled_flag_share_by_owner)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/long_after_launch)
 
 ## How it went
 
