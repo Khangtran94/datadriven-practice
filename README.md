@@ -809,7 +809,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-06-30 |
 | [Most Popular Signup Day](./practice/sql/most-popular-signup-day) | SQL | Hard | 2026-06-30 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-06-30 |
-| [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-06-30 |
+| [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-06-30 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-06-30 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-06-30 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-06-30 |

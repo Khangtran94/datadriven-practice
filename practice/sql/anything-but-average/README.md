@@ -1,8 +1,8 @@
-# Features With Missing Values
+# Anything But Average
 
-*The job keeps crashing on what was never written down.*
+*The AI checkup came back blank*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/features_with_missing_values)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/anything_but_average)
 
 ## How it went
 
