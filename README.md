@@ -771,7 +771,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-07-02 |
 | [The Last to Go Down](./practice/sql/the-last-to-go-down) | SQL | Medium | 2026-07-02 |
 | [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-07-02 |
-| [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-07-02 |
+| [The February Offer](./practice/sql/the-february-offer) | SQL | Easy | 2026-07-02 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-07-02 |
 | [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Hard | 2026-07-02 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-07-02 |

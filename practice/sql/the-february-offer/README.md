@@ -1,8 +1,8 @@
-# Even-ID February Signups
+# The February Offer
 
-*A very specific slice of a very specific cohort.*
+*Everyone swears they'd have joined anyway*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/even_id_february_signups)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_february_offer)
 
 ## How it went
 
