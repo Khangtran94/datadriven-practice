@@ -1,8 +1,8 @@
-# Pipeline Completion Rate
+# Not a Drill
 
-*How far do users get through the flow?*
+*Anything under 3000 rows was practice*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/pipeline_completion_rate)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/not_a_drill)
 
 ## How it went
 

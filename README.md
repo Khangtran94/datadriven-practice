@@ -496,7 +496,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-07-16 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-07-16 |
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-07-16 |
-| [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
+| [Not a Drill](./practice/sql/not-a-drill) | SQL | Medium | 2026-07-16 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-07-16 |
 | [Above the Ceiling](./practice/sql/above-the-ceiling) | SQL | Easy | 2026-07-16 |
 | [Growing Pains](./practice/sql/growing-pains) | SQL | Easy | 2026-07-16 |
