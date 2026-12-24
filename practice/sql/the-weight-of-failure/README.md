@@ -1,8 +1,8 @@
-# Pipeline Overhead by Environment
+# The Weight of Failure
 
-*Production overhead versus staging.*
+*Good pipelines lose count too*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/pipeline_overhead_by_environment)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_failure)
 
 ## How it went
 

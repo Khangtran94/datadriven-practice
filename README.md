@@ -847,7 +847,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-06-25 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-06-25 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-06-25 |
-| [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-06-25 |
+| [The Weight of Failure](./practice/sql/the-weight-of-failure) | SQL | Medium | 2026-06-25 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-06-25 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-06-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-06-25 |
