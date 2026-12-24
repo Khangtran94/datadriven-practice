@@ -1,8 +1,8 @@
-# The Forbidden Sorter
+# Pecking Order
 
-*Put the letters in order without the obvious tool.*
+*Somebody gave every letter a number*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_forbidden_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/pecking_order)
 
 ## How it went
 

@@ -174,7 +174,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-09-24 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-09-24 |
 | [The Generous Ones](./practice/python/the-generous-ones) | Python | Medium | 2026-09-24 |
-| [The Forbidden Sorter](./practice/python/the-forbidden-sorter) | Python | Medium | 2026-09-24 |
+| [Pecking Order](./practice/python/pecking-order) | Python | Medium | 2026-09-24 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-09-24 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-09-24 |
 | [A Matter of Standing](./practice/sql/a-matter-of-standing) | SQL | Medium | 2026-09-22 |
