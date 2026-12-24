@@ -361,7 +361,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-24 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-08-24 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-24 |
-| [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-08-24 |
+| [Razor Thin Margins](./practice/sql/razor-thin-margins) | SQL | Easy | 2026-08-24 |
 | [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-08-24 |
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-08-24 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-08-24 |

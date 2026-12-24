@@ -1,8 +1,8 @@
-# Profit Tiers
+# Razor Thin Margins
 
-*High, moderate, or in the red. Every order gets a label.*
+*Apparently we pay people to shop*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/profit_tiers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/razor_thin_margins)
 
 ## How it went
 
