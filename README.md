@@ -833,7 +833,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-06-26 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-06-26 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-06-26 |
-| [The Blind Multiplier](./practice/python/the-blind-multiplier) | Python | Hard | 2026-06-26 |
+| [Present Company Excluded](./practice/python/present-company-excluded) | Python | Hard | 2026-06-26 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-06-25 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-06-25 |
 | [Dead Slow](./practice/sql/dead-slow) | SQL | Easy | 2026-06-25 |

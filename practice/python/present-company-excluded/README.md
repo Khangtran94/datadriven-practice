@@ -1,8 +1,8 @@
-# The Blind Multiplier
+# Present Company Excluded
 
-*Compute the result of everything around you - without seeing yourself.*
+*They multiply the moment you leave*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_blind_multiplier)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/present_company_excluded)
 
 ## How it went
 
