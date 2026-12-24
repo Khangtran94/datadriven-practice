@@ -1,8 +1,8 @@
-# Top Content by Views
+# Sharing the Spotlight
 
-*Top five content items by views.*
+*Fifth place brought a friend*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_content_by_views)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/sharing_the_spotlight)
 
 ## How it went
 

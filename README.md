@@ -420,7 +420,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Steady Ground](./practice/sql/steady-ground) | SQL | Medium | 2026-07-21 |
 | [The Working Models](./practice/sql/the-working-models) | SQL | Hard | 2026-07-21 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-07-21 |
-| [Top Content by Views](./practice/sql/top-content-by-views) | SQL | Hard | 2026-07-21 |
+| [Sharing the Spotlight](./practice/sql/sharing-the-spotlight) | SQL | Hard | 2026-07-21 |
 | [Top Content by Lifetime Value](./practice/sql/top-content-by-lifetime-value) | SQL | Medium | 2026-07-21 |
 | [Playing Favorites](./practice/sql/playing-favorites) | SQL | Easy | 2026-07-21 |
 | [Old Faces, New Year](./practice/sql/old-faces-new-year) | SQL | Easy | 2026-07-21 |
