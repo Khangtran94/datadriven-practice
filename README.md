@@ -984,7 +984,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-06-12 |
-| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-06-12 |
+| [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-06-12 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-06-12 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-06-12 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-06-12 |

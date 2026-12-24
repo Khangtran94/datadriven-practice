@@ -1,8 +1,8 @@
-# Department Snapshot
+# Left Blank
 
-*Who is underperforming and who is excelling?*
+*HR is planning next quarter anyway*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/department_snapshot)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/left_blank)
 
 ## How it went
 
