@@ -1,8 +1,8 @@
-# Product Ratings vs Sales
+# Loved or Sold
 
-*Do higher ratings actually mean more revenue?*
+*5 stars never paid the rent*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_ratings_vs_sales)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/loved_or_sold)
 
 ## How it went
 
