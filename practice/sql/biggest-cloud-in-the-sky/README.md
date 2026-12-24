@@ -1,8 +1,8 @@
-# Largest Single Cloud Cost
+# Biggest Cloud in the Sky
 
-*One line item. The biggest bill of all.*
+*One service owns our biggest charge*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/largest_single_cloud_cost)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/biggest_cloud_in_the_sky)
 
 ## How it went
 
