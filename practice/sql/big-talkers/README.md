@@ -1,8 +1,8 @@
-# Top Active Senders per Channel
+# Big Talkers
 
-*Some rooms crown one loud voice. Others crown seven quiet ones.*
+*The chattiest coworker gets a trophy*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_active_senders_per_channel)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/big_talkers)
 
 ## How it went
 
