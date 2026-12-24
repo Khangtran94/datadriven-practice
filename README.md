@@ -617,7 +617,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-07-07 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-07 |
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-07-07 |
-| [Average Session Duration](./practice/sql/average-session-duration) | SQL | Hard | 2026-07-07 |
+| [Lost Connection](./practice/sql/lost-connection) | SQL | Hard | 2026-07-07 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-07-07 |
 | [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Hard | 2026-07-07 |
 | [Endpoint Latency Spread](./practice/sql/endpoint-latency-spread) | SQL | Medium | 2026-07-07 |

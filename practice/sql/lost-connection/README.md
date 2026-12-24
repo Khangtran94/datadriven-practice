@@ -1,8 +1,8 @@
-# Average Session Duration
+# Lost Connection
 
-*How long do users actually stay?*
+*Only the proper goodbyes got timed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_session_duration)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/lost_connection)
 
 ## How it went
 
