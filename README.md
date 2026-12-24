@@ -401,7 +401,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-08-05 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-08-05 |
 | [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-08-05 |
-| [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-08-05 |
+| [Known For One Thing](./practice/sql/known-for-one-thing) | SQL | Easy | 2026-08-05 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-08-05 |
 | [The Space Between](./practice/sql/the-space-between) | SQL | Medium | 2026-08-05 |
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-08-05 |

@@ -1,8 +1,8 @@
-# Creator Favorite Content Type
+# Known For One Thing
 
-*Every creator has a go-to format.*
+*All creators have a type*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/creator_favorite_content_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/known_for_one_thing)
 
 ## How it went
 
