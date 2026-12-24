@@ -1,8 +1,8 @@
-# Prolific Authors in Largest Service Teams
+# The Final Version
 
-*Senior leads in the biggest teams.*
+*They shipped more than they'll admit*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/prolific_authors_in_largest_service_teams)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_final_version)
 
 ## How it went
 

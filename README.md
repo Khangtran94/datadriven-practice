@@ -182,7 +182,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-09-22 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-09-22 |
 | [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Hard | 2026-09-22 |
-| [Prolific Authors in Largest Service Teams](./practice/sql/prolific-authors-in-largest-service-teams) | SQL | Medium | 2026-09-22 |
+| [The Final Version](./practice/sql/the-final-version) | SQL | Medium | 2026-09-22 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-09-22 |
 | [The Four Star Crowd](./practice/sql/the-four-star-crowd) | SQL | Hard | 2026-09-22 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-09-21 |
