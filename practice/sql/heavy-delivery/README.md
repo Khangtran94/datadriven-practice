@@ -1,8 +1,8 @@
-# Largest CDN Response
+# Heavy Delivery
 
-*One edge location served something massive.*
+*Make room for our biggest download*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/largest_cdn_response)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/heavy_delivery)
 
 ## How it went
 
