@@ -943,7 +943,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-06-20 |
 | [Node Summary Per Region](./practice/sql/node-summary-per-region) | SQL | Easy | 2026-06-20 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-06-20 |
-| [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-06-20 |
+| [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-06-20 |
 | [Push Opens by Platform and Campaign](./practice/sql/push-opens-by-platform-and-campaign) | SQL | Medium | 2026-06-20 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-06-20 |
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-06-20 |
