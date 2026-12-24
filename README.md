@@ -879,7 +879,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-06-23 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-06-23 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-06-23 |
-| [The Elevator Trace](./practice/python/the-elevator-trace) | Python | Medium | 2026-06-23 |
+| [The Way Back Down](./practice/python/the-way-back-down) | Python | Medium | 2026-06-23 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-06-23 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-06-23 |
 | [Second Opinion](./practice/python/second-opinion) | Python | Medium | 2026-06-23 |
