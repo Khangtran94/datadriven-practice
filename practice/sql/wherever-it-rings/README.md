@@ -1,8 +1,8 @@
-# Regions by Alert Volume
+# Wherever It Rings
 
-*Some regions are quiet. Others never stop screaming.*
+*Another region already counted this alert*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/regions_by_alert_volume)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/wherever_it_rings)
 
 ## How it went
 
