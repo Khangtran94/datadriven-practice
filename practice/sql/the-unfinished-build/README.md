@@ -1,8 +1,8 @@
-# Build Health
+# The Unfinished Build
 
-*Score every repo by how often CI stays green.*
+*You can lose without ever failing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/build_health)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_unfinished_build)
 
 ## How it went
 

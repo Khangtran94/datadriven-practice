@@ -1032,7 +1032,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-05-30 |
 | [The Bronze Medalist](./practice/python/the-bronze-medalist) | Python | Easy | 2026-05-29 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-05-29 |
-| [Build Health](./practice/sql/build-health) | SQL | Medium | 2026-05-28 |
+| [The Unfinished Build](./practice/sql/the-unfinished-build) | SQL | Medium | 2026-05-28 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-05-26 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-05-25 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-05-25 |
