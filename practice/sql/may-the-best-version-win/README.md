@@ -1,8 +1,8 @@
-# Experiment Impact
+# May the Best Version Win
 
-*Which experiments moved the needle? Settle the standings inside every variant.*
+*Nobody told the judges they're judging*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/experiment_impact)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/may_the_best_version_win)
 
 ## How it went
 
