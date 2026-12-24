@@ -73,7 +73,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-11-26 |
 | [Sky High](./practice/spark/sky-high) | Spark | Medium | 2026-11-13 |
 | [Local Legends](./practice/data_modeling/local-legends) | Data Modeling | Easy | 2026-11-11 |
-| [The Talent Funnel](./practice/data_modeling/the-talent-funnel) | Data Modeling | Hard | 2026-11-11 |
+| [Still Under Consideration](./practice/data_modeling/still-under-consideration) | Data Modeling | Hard | 2026-11-11 |
 | [Scene of the Sale](./practice/data_modeling/scene-of-the-sale) | Data Modeling | Medium | 2026-11-10 |
 | [The Usual Customers](./practice/data_modeling/the-usual-customers) | Data Modeling | Medium | 2026-11-10 |
 | [People by the Numbers](./practice/spark/people-by-the-numbers) | Spark | Easy | 2026-11-05 |

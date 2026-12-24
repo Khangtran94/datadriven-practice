@@ -1,8 +1,8 @@
-# The Talent Funnel
+# Still Under Consideration
 
-*Thousands applied. One accepted. Where did the rest go?*
+*The rejection pile remembers every interview*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_talent_funnel)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/still_under_consideration)
 
 ## How it went
 
