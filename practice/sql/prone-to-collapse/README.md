@@ -1,8 +1,8 @@
-# App Stability by Region
+# Prone to Collapse
 
-*Some regions crash more than others.*
+*The app has good days too*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/app_stability_by_region)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/prone_to_collapse)
 
 ## How it went
 

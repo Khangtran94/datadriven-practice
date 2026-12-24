@@ -213,7 +213,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Looks Good to Me](./practice/sql/looks-good-to-me) | SQL | Medium | 2026-09-17 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-09-17 |
 | [The Weekly Pulse](./practice/sql/the-weekly-pulse) | SQL | Medium | 2026-09-17 |
-| [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-09-17 |
+| [Prone to Collapse](./practice/sql/prone-to-collapse) | SQL | Medium | 2026-09-17 |
 | [The Subscription Ghost](./practice/sql/the-subscription-ghost) | SQL | Hard | 2026-09-17 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-09-17 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-09-16 |
