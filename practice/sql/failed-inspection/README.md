@@ -1,8 +1,8 @@
-# Tables With Most DQ Failures
+# Failed Inspection
 
-*The tables with the most failures.*
+*Cleanup starts with our filthiest table*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/tables_with_most_dq_failures)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/failed_inspection)
 
 ## How it went
 
