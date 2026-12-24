@@ -1053,7 +1053,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-05-22 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-05-22 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-05-22 |
-| [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-22 |
+| [Where Everyone Stands](./practice/sql/where-everyone-stands) | SQL | Easy | 2026-05-22 |
 | [Rich Enough to Be Seen](./practice/sql/rich-enough-to-be-seen) | SQL | Medium | 2026-05-21 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-05-21 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-05-21 |
