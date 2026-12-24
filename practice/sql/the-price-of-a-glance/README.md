@@ -1,8 +1,8 @@
-# Ad Revenue 2026
+# The Price of a Glance
 
-*Annual ad revenue. On the books.*
+*Plenty of ads worked for free*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/ad_revenue_year)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_price_of_a_glance)
 
 ## How it went
 
