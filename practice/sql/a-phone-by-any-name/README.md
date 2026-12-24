@@ -1,8 +1,8 @@
-# Push Opens by Platform and Campaign
+# A Phone by Any Name
 
-*A thousand taps can come from a handful of thumbs.*
+*Apparently Android is hard to spell*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/push_opens_by_platform_and_campaign)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/a_phone_by_any_name)
 
 ## How it went
 

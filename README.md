@@ -946,7 +946,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Namesakes](./practice/sql/the-namesakes) | SQL | Easy | 2026-06-20 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-06-20 |
 | [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-06-20 |
-| [Push Opens by Platform and Campaign](./practice/sql/push-opens-by-platform-and-campaign) | SQL | Medium | 2026-06-20 |
+| [A Phone by Any Name](./practice/sql/a-phone-by-any-name) | SQL | Medium | 2026-06-20 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-06-20 |
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-06-20 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-06-19 |
