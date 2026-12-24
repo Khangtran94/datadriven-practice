@@ -1,8 +1,8 @@
-# Heavy Namespaces
+# Pods in Distress
 
-*Kubernetes has favorites. Some namespaces carry more weight.*
+*The first 12 crashes are free*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/heavy_namespaces)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/pods_in_distress)
 
 ## How it went
 
