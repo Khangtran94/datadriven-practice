@@ -676,7 +676,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-07-07 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-07-07 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-07-07 |
-| [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-07-07 |
+| [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-07-07 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-07-07 |
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-07-07 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-07-07 |

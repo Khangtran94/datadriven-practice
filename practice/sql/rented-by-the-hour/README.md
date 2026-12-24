@@ -1,8 +1,8 @@
-# Total Compute Cloud Cost
+# Rented by the Hour
 
-*Total compute spend. The number.*
+*Finance wants a word with EC2*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/total_compute_cloud_cost)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/rented_by_the_hour)
 
 ## How it went
 
