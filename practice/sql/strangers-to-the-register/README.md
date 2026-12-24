@@ -1,8 +1,8 @@
-# Users Without Purchases
+# Strangers to the Register
 
-*How many registered users have never made a single purchase*
+*They signed up and bought nothing*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_without_purchases)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/strangers_to_the_register)
 
 ## How it went
 
