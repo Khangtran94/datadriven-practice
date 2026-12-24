@@ -1,8 +1,8 @@
-# Top Spender
+# The Price of Good Taste
 
-*When your spending exceeds the priciest item on the shelf.*
+*Nobody earns points for buying junk*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_spender)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_price_of_good_taste)
 
 ## How it went
 
