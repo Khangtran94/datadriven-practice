@@ -1,8 +1,8 @@
-# Insurance Claims Lifecycle
+# Prior Claims
 
-*A claim gets filed. Then it gets complicated. Then it gets reassigned. Then it loops back.*
+*The payout covered its own tracks*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/insurance_claims_lifecycle)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/prior_claims)
 
 ## How it went
 
