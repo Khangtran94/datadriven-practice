@@ -853,7 +853,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-06-25 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-06-25 |
 | [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2026-06-25 |
-| [Department Spend Gap](./practice/sql/department-spend-gap) | SQL | Medium | 2026-06-25 |
+| [Rival Receipts](./practice/sql/rival-receipts) | SQL | Medium | 2026-06-25 |
 | [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-06-25 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-06-25 |
 | [The Name Escapes Me](./practice/sql/the-name-escapes-me) | SQL | Hard | 2026-06-25 |

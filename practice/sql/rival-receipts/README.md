@@ -1,8 +1,8 @@
-# Department Spend Gap
+# Rival Receipts
 
-*Gap between Engineering's and Marketing's biggest single purchase*
+*Marketing hopes Engineering bought something worse*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/department_spend_gap)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/rival_receipts)
 
 ## How it went
 
