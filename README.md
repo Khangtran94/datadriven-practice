@@ -794,7 +794,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-06-30 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-06-30 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-06-30 |
-| [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-06-30 |
+| [Paying for Attention](./practice/sql/paying-for-attention) | SQL | Easy | 2026-06-30 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-06-30 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-06-30 |
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-06-30 |

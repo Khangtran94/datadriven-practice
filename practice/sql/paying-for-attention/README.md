@@ -1,8 +1,8 @@
-# Targeted Ad Campaigns
+# Paying for Attention
 
-*High-value impressions. Targeted precisely.*
+*The ad bill says you clicked*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/targeted_ad_campaigns)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/paying_for_attention)
 
 ## How it went
 
