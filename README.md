@@ -468,7 +468,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-07-16 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-07-16 |
 | [Suspiciously Quiet](./practice/sql/suspiciously-quiet) | SQL | Medium | 2026-07-16 |
-| [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-07-16 |
+| [An Unlikely Audience](./practice/sql/an-unlikely-audience) | SQL | Easy | 2026-07-16 |
 | [Top Batch Job Under Priority 1](./practice/sql/top-batch-job-under-priority-1) | SQL | Medium | 2026-07-16 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-07-16 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-07-16 |

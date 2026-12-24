@@ -1,8 +1,8 @@
-# Views by Specific Users
+# An Unlikely Audience
 
-*Retrieve all content views for a set of flagged user accounts*
+*The bots stayed for the show*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/views_by_specific_users)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/an_unlikely_audience)
 
 ## How it went
 
