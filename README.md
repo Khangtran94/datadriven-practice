@@ -570,7 +570,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Persons of Interest](./practice/sql/persons-of-interest) | SQL | Easy | 2026-07-14 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-07-14 |
 | [The Spoils of March](./practice/sql/the-spoils-of-march) | SQL | Easy | 2026-07-14 |
-| [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-07-14 |
+| [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-07-14 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Hard | 2026-07-14 |
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-07-14 |
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-07-14 |
