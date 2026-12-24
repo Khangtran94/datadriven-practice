@@ -572,7 +572,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Spoils of March](./practice/sql/the-spoils-of-march) | SQL | Easy | 2026-07-14 |
 | [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-07-14 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Hard | 2026-07-14 |
-| [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-07-14 |
+| [Brace for the Big One](./practice/sql/brace-for-the-big-one) | SQL | Medium | 2026-07-14 |
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-07-14 |
 | [The Winter Guests](./practice/sql/the-winter-guests) | SQL | Medium | 2026-07-14 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-07-14 |

@@ -1,8 +1,8 @@
-# Highest Throughput Pipelines
+# Brace for the Big One
 
-*The pipes that carry the most water.*
+*Last year our warehouse survived four*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/highest_throughput_pipelines)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/brace_for_the_big_one)
 
 ## How it went
 
