@@ -1,8 +1,8 @@
-# Unique Visitors
+# The Second Visit
 
-*Which months actually had an audience?*
+*June disappears unless somebody comes back*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unique_visitors)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_second_visit)
 
 ## How it went
 

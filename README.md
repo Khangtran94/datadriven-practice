@@ -959,7 +959,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-06-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-06-19 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-19 |
-| [Unique Visitors](./practice/sql/unique-visitors) | SQL | Medium | 2026-06-19 |
+| [The Second Visit](./practice/sql/the-second-visit) | SQL | Medium | 2026-06-19 |
 | [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-06-19 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-06-19 |
 | [Under Two Roofs](./practice/python/under-two-roofs) | Python | Easy | 2026-06-19 |
