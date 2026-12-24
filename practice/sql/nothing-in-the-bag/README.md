@@ -1,8 +1,8 @@
-# Peak Non-Converting Month
+# Nothing in the Bag
 
-*Everyone showed up. Nobody bought anything.*
+*Wallets stayed home that month*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_non_converting_month)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/nothing_in_the_bag)
 
 ## How it went
 
