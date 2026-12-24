@@ -687,7 +687,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-07-03 |
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-03 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-07-03 |
-| [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-07-03 |
+| [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-07-03 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-07-03 |
 | [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-07-03 |
 | [The Crowded Podium](./practice/sql/the-crowded-podium) | SQL | Hard | 2026-07-03 |
