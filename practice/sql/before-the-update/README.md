@@ -1,8 +1,8 @@
-# Storage Node Lookup
+# Before the Update
 
-*The storage nodes hold the critical data.*
+*The hard drives hate being interrupted*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/storage_node_lookup)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/before_the_update)
 
 ## How it went
 
