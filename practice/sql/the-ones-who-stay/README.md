@@ -1,8 +1,8 @@
-# Session Pulse
+# The Ones Who Stay
 
-*Engagement is slipping. Who is phoning it in?*
+*One long visit proves nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_pulse)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_stay)
 
 ## How it went
 

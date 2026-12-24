@@ -517,7 +517,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
 | [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-07-16 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-07-16 |
-| [Session Pulse](./practice/sql/session-pulse) | SQL | Medium | 2026-07-16 |
+| [The Ones Who Stay](./practice/sql/the-ones-who-stay) | SQL | Medium | 2026-07-16 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-07-16 |
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-07-16 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-07-16 |
