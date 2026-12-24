@@ -663,7 +663,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-07-07 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-07-07 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-07-07 |
-| [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-07 |
+| [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-07-07 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-07-07 |
 | [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-07-07 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-07-07 |
