@@ -1,8 +1,8 @@
-# Event Count on Key Days
+# The Weekend Shift
 
-*Key days. Key event volumes.*
+*Your Saturday depends on our users*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/event_count_on_key_days)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weekend_shift)
 
 ## How it went
 

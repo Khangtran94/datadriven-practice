@@ -451,7 +451,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-17 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-07-17 |
 | [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-07-17 |
-| [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-07-17 |
+| [The Weekend Shift](./practice/sql/the-weekend-shift) | SQL | Medium | 2026-07-17 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-07-17 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-07-16 |
