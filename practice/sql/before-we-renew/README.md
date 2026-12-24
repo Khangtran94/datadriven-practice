@@ -1,8 +1,8 @@
-# Cloud Cost Stats by Provider
+# Before We Renew
 
-*3 providers. 3 very different bills.*
+*The cloud bill has mood swings*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/cloud_cost_stats_by_provider)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/before_we_renew)
 
 ## How it went
 

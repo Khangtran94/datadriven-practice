@@ -592,7 +592,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-07-13 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Hard | 2026-07-13 |
 | [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-07-13 |
-| [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-07-13 |
+| [Before We Renew](./practice/sql/before-we-renew) | SQL | Hard | 2026-07-13 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-07-13 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-07-09 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-07-09 |
