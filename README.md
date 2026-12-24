@@ -860,7 +860,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-06-25 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-06-25 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-06-25 |
-| [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-06-25 |
+| [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-06-25 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-06-25 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-06-25 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-06-25 |

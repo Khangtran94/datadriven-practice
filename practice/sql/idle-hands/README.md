@@ -1,8 +1,8 @@
-# CPU Utilization Summary
+# Idle Hands
 
-*The CPUs are working. How hard?*
+*Maybe we already own enough servers*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cpu_utilization_summary)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/idle_hands)
 
 ## How it went
 
