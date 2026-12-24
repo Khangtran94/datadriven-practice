@@ -1,8 +1,8 @@
-# DQ Score Spread
+# Good Data, Bad Data
 
-*The spread in data quality scores.*
+*Choose your table very carefully*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/dq_score_spread)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/good_data_bad_data)
 
 ## How it went
 

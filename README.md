@@ -398,7 +398,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-06 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-08-05 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-08-05 |
-| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-08-05 |
+| [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-08-05 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-08-05 |
 | [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-08-05 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-08-05 |
