@@ -334,7 +334,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [When It Rains](./practice/sql/when-it-rains) | SQL | Hard | 2026-08-26 |
 | [Fast Enough](./practice/sql/fast-enough) | SQL | Medium | 2026-08-26 |
 | [Quiet Failures](./practice/sql/quiet-failures) | SQL | Medium | 2026-08-26 |
-| [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-08-26 |
+| [Swiped Away](./practice/sql/swiped-away) | SQL | Medium | 2026-08-26 |
 | [The Turning Tide](./practice/sql/the-turning-tide) | SQL | Medium | 2026-08-26 |
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-08-26 |
 | [Keeping Up With Giants](./practice/sql/keeping-up-with-giants) | SQL | Easy | 2026-08-26 |
