@@ -1,8 +1,8 @@
-# The Letter Census
+# Five Against Twenty-One
 
-*Every crowd has its share of talkers and quiet ones.*
+*Y had to pick a side*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_letter_census)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/five_against_twenty_one)
 
 ## How it went
 
