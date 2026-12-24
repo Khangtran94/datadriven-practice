@@ -1,8 +1,8 @@
-# Cache Efficiency
+# Life on the Edge
 
-*Some edges run hot. Others coast on the global average.*
+*Being nearby is half the job*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/cache_efficiency)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/life_on_the_edge)
 
 ## How it went
 

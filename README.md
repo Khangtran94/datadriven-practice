@@ -263,7 +263,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-09-07 |
 | [Above the Line](./practice/sql/above-the-line) | SQL | Hard | 2026-09-07 |
 | [Losing Altitude](./practice/sql/losing-altitude) | SQL | Hard | 2026-09-07 |
-| [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-09-07 |
+| [Life on the Edge](./practice/sql/life-on-the-edge) | SQL | Hard | 2026-09-07 |
 | [Where the Minutes Go](./practice/sql/where-the-minutes-go) | SQL | Hard | 2026-09-07 |
 | [The Usual Suspects](./practice/sql/the-usual-suspects) | SQL | Medium | 2026-09-07 |
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-05 |
