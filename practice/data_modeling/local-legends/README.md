@@ -1,8 +1,8 @@
-# Multiplayer Game Match History
+# Local Legends
 
-*Millions of matches a day. The board can trail by an hour.*
+*The player to beat lives nearby*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/multiplayer_game_match_history)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/local_legends)
 
 ## How it went
 
