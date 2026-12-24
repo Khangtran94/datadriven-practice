@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
 | [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |
-| [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-12-07 |
+| [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-12-07 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-12-07 |
 | [Face Value](./practice/python/face-value) | Python | Medium | 2026-12-07 |
 | [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |

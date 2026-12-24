@@ -1,8 +1,8 @@
-# Top Alert Resolvers
+# Saw It Through
 
-*The engineers who resolve the most.*
+*Anyone can answer the pager*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_alert_resolvers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/saw_it_through)
 
 ## How it went
 
