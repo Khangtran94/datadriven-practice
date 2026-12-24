@@ -1,8 +1,8 @@
-# Top Committers in 2025
+# Coder of the Month
 
-*In a sea of commits, only a few wear the crown.*
+*Writing too much code finally pays*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_committers_in_year_1)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/coder_of_the_month)
 
 ## How it went
 

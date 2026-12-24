@@ -281,7 +281,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-08-31 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-08-31 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-08-31 |
-| [Top Committers in 2025](./practice/sql/top-committers-in-year-1) | SQL | Medium | 2026-08-31 |
+| [Coder of the Month](./practice/sql/coder-of-the-month) | SQL | Medium | 2026-08-31 |
 | [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-08-31 |
 | [Big Talkers](./practice/sql/big-talkers) | SQL | Medium | 2026-08-31 |
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-08-31 |
