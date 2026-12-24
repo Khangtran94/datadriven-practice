@@ -1,8 +1,8 @@
-# The Bad Row That Broke the Dashboard
+# Forty Promises
 
-*Bad records cannot reach the warehouse.*
+*A nickname wrecked our sales numbers*
 
-[Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/the_bad_row_that_broke_the_dashboard)
+[Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/forty_promises)
 
 ## How it went
 
