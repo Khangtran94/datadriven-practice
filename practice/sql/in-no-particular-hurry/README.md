@@ -1,8 +1,8 @@
-# Endpoint Ranking
+# In No Particular Hurry
 
-*The slowest endpoints. Called to the principal's office.*
+*The fastest one here finishes last*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/endpoint_ranking)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/in_no_particular_hurry)
 
 ## How it went
 
