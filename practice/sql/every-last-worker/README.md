@@ -1,8 +1,8 @@
-# Peak Concurrent Batch Jobs
+# Every Last Worker
 
-*Jobs pile up. Find the moment the scheduler sweats the most.*
+*The busiest second does the hiring*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/peak_concurrent_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/every_last_worker)
 
 ## How it went
 
