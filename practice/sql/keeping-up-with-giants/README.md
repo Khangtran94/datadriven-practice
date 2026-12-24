@@ -1,8 +1,8 @@
-# Repos with More Builds Than Commits
+# Keeping Up With Giants
 
-*More builds than commits. Something is off.*
+*Huge commits owe us a build*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/repos_with_more_builds_than_commits)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/keeping_up_with_giants)
 
 ## How it went
 
