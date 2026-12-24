@@ -1,8 +1,8 @@
-# Services With Multi-Quarter Uptime
+# Fair Weather Uptime
 
-*Multi-quarter uptime streaks.*
+*Our healthiest server peaked in March*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/services_with_multi_quarter_uptime)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/fair_weather_uptime)
 
 ## How it went
 

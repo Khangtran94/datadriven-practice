@@ -259,7 +259,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-09-07 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-09-07 |
 | [The Weight of a Click](./practice/sql/the-weight-of-a-click) | SQL | Hard | 2026-09-07 |
-| [Services With Multi-Quarter Uptime](./practice/sql/services-with-multi-quarter-uptime) | SQL | Hard | 2026-09-07 |
+| [Fair Weather Uptime](./practice/sql/fair-weather-uptime) | SQL | Hard | 2026-09-07 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-09-07 |
 | [May the Best Version Win](./practice/sql/may-the-best-version-win) | SQL | Hard | 2026-09-07 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-09-07 |
