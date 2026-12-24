@@ -418,7 +418,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-07-23 |
 | [Higher Ground](./practice/python/higher-ground) | Python | Hard | 2026-07-22 |
 | [Steady Ground](./practice/sql/steady-ground) | SQL | Medium | 2026-07-21 |
-| [Top Framework by Deployments](./practice/sql/top-framework-by-deployments) | SQL | Hard | 2026-07-21 |
+| [The Working Models](./practice/sql/the-working-models) | SQL | Hard | 2026-07-21 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-07-21 |
 | [Top Content by Views](./practice/sql/top-content-by-views) | SQL | Hard | 2026-07-21 |
 | [Top Content by Lifetime Value](./practice/sql/top-content-by-lifetime-value) | SQL | Medium | 2026-07-21 |
