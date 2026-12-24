@@ -543,7 +543,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-07-14 |
 | [Wherever It Rings](./practice/sql/wherever-it-rings) | SQL | Easy | 2026-07-14 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-07-14 |
-| [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-07-14 |
+| [Room for More](./practice/sql/room-for-more) | SQL | Easy | 2026-07-14 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-07-14 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-07-14 |
 | [Signup Season](./practice/sql/signup-season) | SQL | Easy | 2026-07-14 |
