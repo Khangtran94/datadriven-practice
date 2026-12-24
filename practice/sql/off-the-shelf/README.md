@@ -1,8 +1,8 @@
-# Product Transaction Counts
+# Off the Shelf
 
-*Show how many transactions each product has, sorted by product ID.*
+*Not everything we sell actually sells*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/product_transaction_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/off_the_shelf)
 
 ## How it went
 
