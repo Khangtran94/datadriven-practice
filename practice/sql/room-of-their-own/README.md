@@ -1,8 +1,8 @@
-# Top Repos by Commit Volume
+# Room of Their Own
 
-*The most active repos in the org. No ties left behind.*
+*It takes more than pull requests*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_repos_by_commit_volume)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/room_of_their_own)
 
 ## How it went
 
