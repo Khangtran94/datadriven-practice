@@ -1,8 +1,8 @@
-# Annual Pipeline Failures
+# The Breaking Years
 
-*How many pipelines broke this year?*
+*Maybe pipelines always broke this often*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/annual_pipeline_failures)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_breaking_years)
 
 ## How it went
 
