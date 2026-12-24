@@ -465,7 +465,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-07-16 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-07-16 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-07-16 |
-| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-07-16 |
+| [Still Thinking of You](./practice/sql/still-thinking-of-you) | SQL | Medium | 2026-07-16 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-07-16 |
 | [Suspiciously Quiet](./practice/sql/suspiciously-quiet) | SQL | Medium | 2026-07-16 |
 | [An Unlikely Audience](./practice/sql/an-unlikely-audience) | SQL | Easy | 2026-07-16 |
