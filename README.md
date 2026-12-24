@@ -275,7 +275,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-08-31 |
 | [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-08-31 |
 | [Where It Hurts](./practice/sql/where-it-hurts) | SQL | Hard | 2026-08-31 |
-| [Top Product Category by Transactions](./practice/sql/top-product-category-by-transactions) | SQL | Medium | 2026-08-31 |
+| [Three Crowns](./practice/sql/three-crowns) | SQL | Medium | 2026-08-31 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-08-31 |
 | [First Among Many](./practice/sql/first-among-many) | SQL | Medium | 2026-08-31 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-08-31 |
