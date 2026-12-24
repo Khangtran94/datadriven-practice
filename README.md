@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Screen Time](./practice/spark/screen-time) | Spark | Medium | 2026-10-12 |
 | [Two Wallets](./practice/data_modeling/two-wallets) | Data Modeling | Hard | 2026-10-09 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-10-09 |
-| [The Transfer Request](./practice/data_modeling/the-transfer-request) | Data Modeling | Easy | 2026-10-08 |
+| [Permission to Leave](./practice/data_modeling/permission-to-leave) | Data Modeling | Easy | 2026-10-08 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-08 |
 | [Approval and After](./practice/data_modeling/approval-and-after) | Data Modeling | Hard | 2026-10-08 |
 | [The Last Safe Place](./practice/python/the-last-safe-place) | Python | Easy | 2026-10-08 |

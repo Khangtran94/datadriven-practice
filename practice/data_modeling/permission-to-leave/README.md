@@ -1,8 +1,8 @@
-# The Transfer Request
+# Permission to Leave
 
-*Apply, wait, get approved or denied. Track all of it.*
+*On paper nobody ever changed teams*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_transfer_request)
+[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/permission_to_leave)
 
 ## How it went
 
