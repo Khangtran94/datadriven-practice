@@ -1,8 +1,8 @@
-# Heavy Ad Exposure
+# Seen Too Much
 
-*Saturated with ads. Is it too much?*
+*Please stop showing Kevin that ad*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_ad_exposure)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/seen_too_much)
 
 ## How it went
 

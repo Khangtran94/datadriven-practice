@@ -304,7 +304,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-08-27 |
 | [Room of Their Own](./practice/sql/room-of-their-own) | SQL | Medium | 2026-08-27 |
 | [The Heaviest Carts](./practice/sql/the-heaviest-carts) | SQL | Medium | 2026-08-27 |
-| [Heavy Ad Exposure](./practice/sql/heavy-ad-exposure) | SQL | Medium | 2026-08-27 |
+| [Seen Too Much](./practice/sql/seen-too-much) | SQL | Medium | 2026-08-27 |
 | [The Ones We Watch](./practice/sql/the-ones-we-watch) | SQL | Medium | 2026-08-27 |
 | [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-08-27 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-08-26 |
