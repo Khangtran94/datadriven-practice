@@ -1,8 +1,8 @@
-# Top Users by Session Time
+# Time Well Spent
 
-*They spent the most time here.*
+*Reading the news finally pays off*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_users_by_session_time)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/time_well_spent)
 
 ## How it went
 

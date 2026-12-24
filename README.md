@@ -716,7 +716,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-07-02 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-02 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-07-02 |
-| [Top Users by Session Time](./practice/sql/top-users-by-session-time) | SQL | Easy | 2026-07-02 |
+| [Time Well Spent](./practice/sql/time-well-spent) | SQL | Easy | 2026-07-02 |
 | [Thirty Days of Shipping](./practice/sql/thirty-days-of-shipping) | SQL | Medium | 2026-07-02 |
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-07-02 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-07-02 |
