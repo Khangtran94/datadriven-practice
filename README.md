@@ -354,7 +354,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-08-24 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-08-24 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-08-24 |
-| [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-08-24 |
+| [Moving the Merchandise](./practice/sql/moving-the-merchandise) | SQL | Medium | 2026-08-24 |
 | [Where the Heat Gathers](./practice/sql/where-the-heat-gathers) | SQL | Easy | 2026-08-24 |
 | [Enough Small Talk](./practice/sql/enough-small-talk) | SQL | Hard | 2026-08-24 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-08-24 |

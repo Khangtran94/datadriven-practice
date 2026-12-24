@@ -1,8 +1,8 @@
-# Workers Earning Above Department Average
+# Moving the Merchandise
 
-*Earning above the department average.*
+*Don't ask about the unsold sweaters*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/workers_earning_above_department_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/moving_the_merchandise)
 
 ## How it went
 
