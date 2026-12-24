@@ -1,8 +1,8 @@
-# The League With Too Many Loyalties
+# Club and Country
 
-*A player can belong to many teams. The schema must agree.*
+*Tonight he plays against his teammates*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_league_with_too_many_loyalties)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/club_and_country)
 
 ## How it went
 

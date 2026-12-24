@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
 | [Parked for Now](./practice/data_modeling/parked-for-now) | Data Modeling | Medium | 2026-10-29 |
 | [Metric Definition Reverse Engineering](./practice/data_modeling/metric-definition-reverse-engineering) | Data Modeling | Medium | 2026-10-29 |
-| [The League With Too Many Loyalties](./practice/data_modeling/the-league-with-too-many-loyalties) | Data Modeling | Hard | 2026-10-29 |
+| [Club and Country](./practice/data_modeling/club-and-country) | Data Modeling | Hard | 2026-10-29 |
 | [Who Comes Back](./practice/data_modeling/who-comes-back) | Data Modeling | Medium | 2026-10-29 |
 | [The Anonymous Majority](./practice/data_modeling/the-anonymous-majority) | Data Modeling | Easy | 2026-10-28 |
 | [Property Booking Platform](./practice/data_modeling/property-booking-platform) | Data Modeling | Medium | 2026-10-28 |
