@@ -734,7 +734,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Price of Green](./practice/sql/the-price-of-green) | SQL | Hard | 2026-07-02 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-07-02 |
 | [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-07-02 |
-| [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |
+| [The Unwitting Crowd](./practice/sql/the-unwitting-crowd) | SQL | Medium | 2026-07-02 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-07-02 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-07-02 |
 | [Under Another Name](./practice/sql/under-another-name) | SQL | Easy | 2026-07-02 |

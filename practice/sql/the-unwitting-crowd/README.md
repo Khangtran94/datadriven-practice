@@ -1,8 +1,8 @@
-# Largest A/B Test by Participants
+# The Unwitting Crowd
 
-*The biggest experiment ever run.*
+*You were probably in group B*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/largest_a_b_test_by_participants)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_unwitting_crowd)
 
 ## How it went
 
