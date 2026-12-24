@@ -1,8 +1,8 @@
-# Category Revenue
+# Prime Shelf Space
 
-*Which categories pull their weight?*
+*One more sale would've saved lamps*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/category_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/prime_shelf_space)
 
 ## How it went
 
