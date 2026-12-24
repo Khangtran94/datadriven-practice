@@ -586,7 +586,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-07-14 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-07-14 |
-| [The Spender Leaderboard](./practice/sql/the-spender-leaderboard) | SQL | Medium | 2026-07-13 |
+| [Friends in High Places](./practice/sql/friends-in-high-places) | SQL | Medium | 2026-07-13 |
 | [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-07-13 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-07-13 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-07-13 |

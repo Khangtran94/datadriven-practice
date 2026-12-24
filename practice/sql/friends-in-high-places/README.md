@@ -1,8 +1,8 @@
-# The Spender Leaderboard
+# Friends in High Places
 
-*Spending speaks. The leaderboard does the listening.*
+*Matching a big spender has perks*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_spender_leaderboard)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/friends_in_high_places)
 
 ## How it went
 
