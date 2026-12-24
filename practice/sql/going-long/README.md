@@ -1,8 +1,8 @@
-# Content Duration Snapshot
+# Going Long
 
-*The longest runs earn the front page; nothing gets left off the list.*
+*For once the longest video wins*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_duration_snapshot)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/going_long)
 
 ## How it went
 
