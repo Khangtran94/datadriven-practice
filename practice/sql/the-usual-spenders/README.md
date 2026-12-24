@@ -1,8 +1,8 @@
-# Spending Tiers
+# The Usual Spenders
 
-*High rollers, mid-spenders, and the frugal. Everyone gets a tier.*
+*We grade shoppers on a curve*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/spending_tiers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_usual_spenders)
 
 ## How it went
 

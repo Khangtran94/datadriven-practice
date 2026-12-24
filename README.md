@@ -329,7 +329,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-08-26 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-26 |
 | [The Ones Who Return](./practice/sql/the-ones-who-return) | SQL | Hard | 2026-08-26 |
-| [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-08-26 |
+| [The Usual Spenders](./practice/sql/the-usual-spenders) | SQL | Medium | 2026-08-26 |
 | [Where the Year Leans](./practice/sql/where-the-year-leans) | SQL | Medium | 2026-08-26 |
 | [When It Rains](./practice/sql/when-it-rains) | SQL | Hard | 2026-08-26 |
 | [Fast Enough](./practice/sql/fast-enough) | SQL | Medium | 2026-08-26 |
