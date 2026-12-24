@@ -854,7 +854,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Department Spend Gap](./practice/sql/department-spend-gap) | SQL | Medium | 2026-06-25 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-06-25 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-06-25 |
-| [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Hard | 2026-06-25 |
+| [The Name Escapes Me](./practice/sql/the-name-escapes-me) | SQL | Hard | 2026-06-25 |
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-06-25 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-06-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-06-25 |

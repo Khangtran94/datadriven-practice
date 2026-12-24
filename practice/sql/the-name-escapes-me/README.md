@@ -1,8 +1,8 @@
-# Top 5 Slowest DNS Lookups
+# The Name Escapes Me
 
-*Five DNS lookups that took too long.*
+*Certain names make the internet hesitate*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_5_slowest_dns_lookups)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_name_escapes_me)
 
 ## How it went
 
