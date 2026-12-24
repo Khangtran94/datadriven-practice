@@ -1,8 +1,8 @@
-# Transaction Share of User Spend
+# Worth Its Weight
 
-*Each transaction's share of the whole.*
+*Your 10 dollars outweighs my hundred*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/transaction_share_of_user_spend)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/worth_its_weight)
 
 ## How it went
 

@@ -280,7 +280,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-08-31 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-08-31 |
 | [Top Committers in 2025](./practice/sql/top-committers-in-year-1) | SQL | Medium | 2026-08-31 |
-| [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-08-31 |
+| [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-08-31 |
 | [Top Active Senders per Channel](./practice/sql/top-active-senders-per-channel) | SQL | Medium | 2026-08-31 |
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-08-31 |
 | [The Biggest Fish](./practice/sql/the-biggest-fish) | SQL | Medium | 2026-08-31 |
