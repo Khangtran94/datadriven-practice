@@ -1,8 +1,8 @@
-# Top Regions by High CPU Nodes
+# Where the Heat Gathers
 
-*3 regions get new hardware. Find the ones running hottest.*
+*3 regions are close to maxed out*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_regions_by_high_cpu_nodes)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_heat_gathers)
 
 ## How it went
 
