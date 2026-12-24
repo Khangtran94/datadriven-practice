@@ -515,7 +515,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-07-16 |
 | [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-07-16 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
-| [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-07-16 |
+| [Nowhere Else to Run](./practice/sql/nowhere-else-to-run) | SQL | Medium | 2026-07-16 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-07-16 |
 | [The Ones Who Stay](./practice/sql/the-ones-who-stay) | SQL | Medium | 2026-07-16 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-07-16 |
