@@ -892,7 +892,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Pod CPU to Memory Ratio](./practice/sql/pod-cpu-to-memory-ratio) | SQL | Easy | 2026-06-22 |
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-06-22 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-06-22 |
-| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-06-22 |
+| [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-06-22 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-06-22 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-06-22 |
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-06-22 |
