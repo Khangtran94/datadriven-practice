@@ -1,8 +1,8 @@
-# Find Mode
+# Repeat Offender
 
-*One value appears more than the rest.*
+*No error has killed more jobs*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/find_mode)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/repeat_offender)
 
 ## How it went
 

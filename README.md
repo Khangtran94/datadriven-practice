@@ -825,7 +825,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Down the Signal Chain](./practice/python/down-the-signal-chain) | Python | Easy | 2026-06-28 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-28 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-06-26 |
-| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-26 |
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-06-26 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-26 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-06-26 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-06-26 |
