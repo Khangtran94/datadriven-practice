@@ -1,8 +1,8 @@
-# The Fallback Layer
+# The Blanks You Left
 
-*When the live values come back empty, something has to stand in.*
+*Everything you skipped got answered anyway*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_fallback_layer)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_blanks_you_left)
 
 ## How it went
 
