@@ -952,7 +952,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-06-19 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-06-19 |
 | [Sessions by Content Type](./practice/sql/sessions-by-content-type) | SQL | Medium | 2026-06-19 |
-| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-06-19 |
+| [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-06-19 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-06-19 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-06-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-06-19 |
