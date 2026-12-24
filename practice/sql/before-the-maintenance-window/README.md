@@ -1,8 +1,8 @@
-# Nodes in Target Regions
+# Before the Maintenance Window
 
-*The target regions need attention.*
+*Only three regions are getting patched*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/nodes_in_target_regions)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_maintenance_window)
 
 ## How it went
 

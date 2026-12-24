@@ -665,7 +665,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-07-07 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-07 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-07-07 |
-| [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-07-07 |
+| [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-07-07 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-07-07 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-07-07 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-07-07 |
