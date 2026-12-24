@@ -1,8 +1,8 @@
-# Average Review Comments by Author
+# Everyone's a Critic
 
-*Some authors get more feedback than others.*
+*Coworkers have opinions about your code*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_review_comments_by_author)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/everyone_s_a_critic)
 
 ## How it went
 

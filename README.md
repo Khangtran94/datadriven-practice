@@ -750,7 +750,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-02 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-07-02 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-07-02 |
-| [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-07-02 |
+| [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-07-02 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-07-02 |
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-07-02 |
 | [Top Content by Watch Time](./practice/sql/top-content-by-watch-time) | SQL | Hard | 2026-07-02 |
