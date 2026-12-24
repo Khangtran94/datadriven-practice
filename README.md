@@ -287,7 +287,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Weight of Everything Before](./practice/sql/the-weight-of-everything-before) | SQL | Hard | 2026-08-31 |
 | [The Biggest Fish](./practice/sql/the-biggest-fish) | SQL | Medium | 2026-08-31 |
 | [Top 2 Callers per Endpoint](./practice/sql/top-2-callers-per-endpoint) | SQL | Hard | 2026-08-31 |
-| [Top Earner Per Campaign](./practice/sql/top-earner-per-campaign) | SQL | Hard | 2026-08-31 |
+| [Worth Every Glance](./practice/sql/worth-every-glance) | SQL | Hard | 2026-08-31 |
 | [Forty Promises](./practice/pipeline_architecture/forty-promises) | Pipeline Architecture | Medium | 2026-08-27 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-08-27 |
 | [Followed Home](./practice/sql/followed-home) | SQL | Hard | 2026-08-27 |

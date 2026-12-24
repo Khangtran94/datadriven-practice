@@ -1,8 +1,8 @@
-# Top Earner Per Campaign
+# Worth Every Glance
 
-*Some crowns are shared. The recap should say so.*
+*He watches ads and we eat*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_earner_per_campaign)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/worth_every_glance)
 
 ## How it went
 
