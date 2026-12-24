@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-12-22 |
 | [The Bitwise Judge](./practice/python/the-bitwise-judge) | Python | Easy | 2026-12-22 |
 | [The Vowel Hunt](./practice/python/the-vowel-hunt) | Python | Easy | 2026-12-22 |
-| [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-12-22 |
+| [Already Here](./practice/python/already-here) | Python | Easy | 2026-12-22 |
 | [The Prolific Few](./practice/spark/the-prolific-few) | Spark | Medium | 2026-12-22 |
 | [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-22 |
 | [Twice, No More](./practice/sql/twice-no-more) | SQL | Medium | 2026-12-21 |
