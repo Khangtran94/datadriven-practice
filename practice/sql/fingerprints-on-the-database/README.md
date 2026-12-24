@@ -1,8 +1,8 @@
-# Latest Migration Output per Author
+# Fingerprints on the Database
 
-*Each author's most recent migration output.*
+*The last thing you touched counts*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/latest_migration_output_per_author)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/fingerprints_on_the_database)
 
 ## How it went
 
