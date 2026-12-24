@@ -1,8 +1,8 @@
-# First and Last Peak Accuracy Dates
+# The Smartest Machines
 
-*Peak accuracy. When it first hit and when it last did.*
+*Grandpa is still tied for smartest*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_and_last_peak_accuracy_dates)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_smartest_machines)
 
 ## How it went
 
