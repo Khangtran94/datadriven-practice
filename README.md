@@ -596,7 +596,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-07-09 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-07-09 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-07-09 |
-| [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-07-09 |
+| [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-07-09 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-07-09 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-07-09 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-07-09 |
