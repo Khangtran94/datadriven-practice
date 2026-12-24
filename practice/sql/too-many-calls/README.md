@@ -1,8 +1,8 @@
-# Top 2 Callers per Endpoint
+# Too Many Calls
 
-*Two top callers per endpoint.*
+*Even our biggest fans need limits*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_2_callers_per_endpoint)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/too_many_calls)
 
 ## How it went
 
