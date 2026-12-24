@@ -1,8 +1,8 @@
-# Services With Most Error Occurrences
+# Personal Worst
 
-*The noisiest services.*
+*One service holds the error record*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/services_with_most_error_occurrences)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/personal_worst)
 
 ## How it went
 
