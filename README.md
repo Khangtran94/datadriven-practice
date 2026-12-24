@@ -249,7 +249,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-07 |
 | [The Ones Who Clicked](./practice/sql/the-ones-who-clicked) | SQL | Medium | 2026-09-07 |
 | [Age of Discovery](./practice/sql/age-of-discovery) | SQL | Hard | 2026-09-07 |
-| [Zero-Retry Job Ratio by Priority](./practice/sql/zero-retry-job-ratio-by-priority) | SQL | Medium | 2026-09-07 |
+| [One and Done](./practice/sql/one-and-done) | SQL | Medium | 2026-09-07 |
 | [First Among Results](./practice/sql/first-among-results) | SQL | Hard | 2026-09-07 |
 | [The Comfortable Middle](./practice/sql/the-comfortable-middle) | SQL | Medium | 2026-09-07 |
 | [A Bill for All Seasons](./practice/sql/a-bill-for-all-seasons) | SQL | Hard | 2026-09-07 |

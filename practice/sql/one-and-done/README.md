@@ -1,8 +1,8 @@
-# Zero-Retry Job Ratio by Priority
+# One and Done
 
-*No retries needed. First try success rate.*
+*Not every failed job tried again*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/zero_retry_job_ratio_by_priority)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/one_and_done)
 
 ## How it went
 
