@@ -396,7 +396,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-08-10 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-08-08 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-08-06 |
-| [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-08-05 |
+| [Ringing Off the Hook](./practice/sql/ringing-off-the-hook) | SQL | Medium | 2026-08-05 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-08-05 |
 | [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-08-05 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-08-05 |
