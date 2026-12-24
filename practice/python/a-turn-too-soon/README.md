@@ -1,8 +1,8 @@
-# The Order Enforcer
+# A Turn Too Soon
 
-*Some rules say every A must come before every B.*
+*One early B ruins everything*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_order_enforcer)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/a_turn_too_soon)
 
 ## How it went
 
