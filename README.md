@@ -696,7 +696,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Fits and Starts](./practice/sql/fits-and-starts) | SQL | Hard | 2026-07-03 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-07-03 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-07-03 |
-| [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-07-03 |
+| [Room for Giants](./practice/sql/room-for-giants) | SQL | Easy | 2026-07-03 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-07-03 |
 | [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-07-03 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-07-03 |
