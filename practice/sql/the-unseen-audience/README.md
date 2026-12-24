@@ -1,8 +1,8 @@
-# The Vanishing Rows
+# The Unseen Audience
 
-*Some records disappear when the tables meet. Figure out why.*
+*Someone pressed play without signing in*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_vanishing_rows)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_unseen_audience)
 
 ## How it went
 
