@@ -1,8 +1,8 @@
-# Top Ad Campaigns by Revenue
+# Made You Look
 
-*Every campaign has a bottom line. Stack them up.*
+*Five ads got rich off you*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_ad_campaigns_by_revenue)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/made_you_look)
 
 ## How it went
 
