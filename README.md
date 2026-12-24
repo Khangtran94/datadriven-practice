@@ -188,7 +188,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-09-21 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-09-21 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-09-21 |
-| [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-09-21 |
+| [The Searching Kind](./practice/sql/the-searching-kind) | SQL | Medium | 2026-09-21 |
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-09-21 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-09-21 |
 | [The Weight of the Week](./practice/sql/the-weight-of-the-week) | SQL | Medium | 2026-09-21 |

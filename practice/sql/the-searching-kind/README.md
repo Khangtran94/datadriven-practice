@@ -1,8 +1,8 @@
-# Impressions by Search Keyword
+# The Searching Kind
 
-*Campaign performance, keyword by keyword.*
+*Go searching and ads find you*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/impressions_by_search_keyword)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_searching_kind)
 
 ## How it went
 
