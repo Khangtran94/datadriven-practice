@@ -239,7 +239,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Somebody Else's Hours](./practice/sql/somebody-else-s-hours) | SQL | Hard | 2026-09-07 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-09-07 |
 | [Born to Expire](./practice/sql/born-to-expire) | SQL | Hard | 2026-09-07 |
-| [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-09-07 |
+| [Gathering Clouds](./practice/sql/gathering-clouds) | SQL | Medium | 2026-09-07 |
 | [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-09-07 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-09-07 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-09-07 |
