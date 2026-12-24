@@ -1,8 +1,8 @@
-# Product Revenue Ranking
+# Rich Enough to Be Seen
 
-*Let the ledger choose who earns the homepage.*
+*Five products will wake up famous*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/product_revenue_ranking)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/rich_enough_to_be_seen)
 
 ## How it went
 
