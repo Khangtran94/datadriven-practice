@@ -761,7 +761,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-07-02 |
 | [The Fleet at Large](./practice/sql/the-fleet-at-large) | SQL | Easy | 2026-07-02 |
 | [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-07-02 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-07-02 |
+| [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-07-02 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-07-02 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-07-02 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-07-02 |
