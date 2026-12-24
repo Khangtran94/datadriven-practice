@@ -499,7 +499,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-07-16 |
 | [Above the Ceiling](./practice/sql/above-the-ceiling) | SQL | Easy | 2026-07-16 |
-| [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-07-16 |
+| [Growing Pains](./practice/sql/growing-pains) | SQL | Easy | 2026-07-16 |
 | [Worth Another Year](./practice/sql/worth-another-year) | SQL | Medium | 2026-07-16 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-07-16 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-07-16 |

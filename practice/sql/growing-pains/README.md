@@ -1,8 +1,8 @@
-# Net Lines
+# Growing Pains
 
-*Some authors build. Others trim. The net tells the truth.*
+*Somehow the code keeps gaining weight*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/net_lines)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/growing_pains)
 
 ## How it went
 
