@@ -1,8 +1,8 @@
-# Metric Volatility Gap
+# Mood Swings at Work
 
-*Stable metrics are boring. Volatile ones need attention.*
+*HR is ranking departments by drama*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/metric_volatility_gap)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/mood_swings_at_work)
 
 ## How it went
 
