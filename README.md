@@ -538,7 +538,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-16 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-07-14 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-07-14 |
-| [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-07-14 |
+| [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-07-14 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-07-14 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-07-14 |
 | [Wherever It Rings](./practice/sql/wherever-it-rings) | SQL | Easy | 2026-07-14 |
