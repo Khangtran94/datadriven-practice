@@ -1,8 +1,8 @@
-# Retailer Data Warehouse Design
+# The Usual Customers
 
-*Queries are crawling. The analysts are not happy.*
+*The receipts are naming names*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/retailer_data_warehouse_design)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_usual_customers)
 
 ## How it went
 
