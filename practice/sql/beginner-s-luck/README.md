@@ -1,8 +1,8 @@
-# First Deploy Attribution
+# Beginner's Luck
 
-*The first deploy per service.*
+*The new person just hit deploy*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_deploy_attribution)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/beginner_s_luck)
 
 ## How it went
 
