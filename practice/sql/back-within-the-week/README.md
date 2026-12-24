@@ -1,8 +1,8 @@
-# Repeat Purchases Within a Week
+# Back Within the Week
 
-*They bought again within seven days.*
+*The first receipt was still warm*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/repeat_purchases_within_a_week)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/back_within_the_week)
 
 ## How it went
 
