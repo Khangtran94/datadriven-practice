@@ -1,8 +1,8 @@
-# Unreviewed Models
+# A Good Day to Learn
 
-*Models that have never been evaluated.*
+*Several AIs were raised on garbage*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unreviewed_models)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/a_good_day_to_learn)
 
 ## How it went
 

@@ -652,7 +652,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-07-07 |
 | [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-07-07 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-07-07 |
-| [Unreviewed Models](./practice/sql/unreviewed-models) | SQL | Medium | 2026-07-07 |
+| [A Good Day to Learn](./practice/sql/a-good-day-to-learn) | SQL | Medium | 2026-07-07 |
 | [A Long Memory](./practice/sql/a-long-memory) | SQL | Hard | 2026-07-07 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-07-07 |
 | [Still Searching](./practice/sql/still-searching) | SQL | Easy | 2026-07-07 |
