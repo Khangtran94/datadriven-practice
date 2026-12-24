@@ -348,7 +348,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-08-24 |
 | [Behind the Fleet](./practice/sql/behind-the-fleet) | SQL | Medium | 2026-08-24 |
 | [The Loudest Voices](./practice/sql/the-loudest-voices) | SQL | Medium | 2026-08-24 |
-| [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Easy | 2026-08-24 |
+| [Half the Crowd](./practice/sql/half-the-crowd) | SQL | Easy | 2026-08-24 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-08-24 |
 | [Both Ends of the Shelf](./practice/sql/both-ends-of-the-shelf) | SQL | Hard | 2026-08-24 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-08-24 |

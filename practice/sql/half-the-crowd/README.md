@@ -1,8 +1,8 @@
-# Successful Call Volume per Endpoint
+# Half the Crowd
 
-*Not every ping is honest.*
+*Our busiest endpoints owe us answers*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/successful_call_volume_per_endpoint)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/half_the_crowd)
 
 ## How it went
 
