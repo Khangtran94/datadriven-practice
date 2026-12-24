@@ -1,8 +1,8 @@
-# Top Frameworks by Accuracy
+# Good Bloodlines
 
-*A point separates the leaders, and the blanks decide who they are.*
+*Smart AI runs in three families*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_frameworks_by_accuracy)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/good_bloodlines)
 
 ## How it went
 
