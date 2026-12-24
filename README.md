@@ -668,7 +668,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-07-07 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-07-07 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-07-07 |
-| [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-07-07 |
+| [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-07-07 |
 | [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-07-07 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-07-07 |
 | [Not Worth the Wait](./practice/sql/not-worth-the-wait) | SQL | Easy | 2026-07-07 |
