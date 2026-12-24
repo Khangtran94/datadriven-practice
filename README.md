@@ -745,7 +745,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-07-02 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-07-02 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-07-02 |
-| [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-07-02 |
+| [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-07-02 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-07-02 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-07-02 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-07-02 |
