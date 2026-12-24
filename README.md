@@ -164,7 +164,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Honor Roll](./practice/spark/the-honor-roll) | Spark | Hard | 2026-09-25 |
 | [The First Stranger](./practice/python/the-first-stranger) | Python | Medium | 2026-09-24 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-09-24 |
-| [The Scramble Check](./practice/python/the-scramble-check) | Python | Medium | 2026-09-24 |
+| [Lost in the Shuffle](./practice/python/lost-in-the-shuffle) | Python | Medium | 2026-09-24 |
 | [The Bonus Round](./practice/python/the-bonus-round) | Python | Easy | 2026-09-24 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-09-24 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-09-24 |

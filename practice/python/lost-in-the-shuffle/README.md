@@ -1,8 +1,8 @@
-# The Scramble Check
+# Lost in the Shuffle
 
-*Same letters, different order - are these two strings secret twins?*
+*Typing the right letters wasn't enough*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_scramble_check)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/lost_in_the_shuffle)
 
 ## How it went
 
