@@ -448,7 +448,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-07-17 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-17 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-07-17 |
-| [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-07-17 |
+| [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-07-17 |
 | [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-07-17 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-07-17 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-07-17 |

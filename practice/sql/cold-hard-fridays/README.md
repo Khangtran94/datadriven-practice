@@ -1,8 +1,8 @@
-# Friday Spending Analysis
+# Cold Hard Fridays
 
-*Friday spending during Q1.*
+*The resolution was to spend less*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/friday_spending_analysis)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cold_hard_fridays)
 
 ## How it went
 
