@@ -383,7 +383,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-08-17 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-08-17 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-08-17 |
-| [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-08-17 |
+| [Please Hold](./practice/sql/please-hold) | SQL | Medium | 2026-08-17 |
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Medium | 2026-08-17 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-08-17 |
 | [Nothing in the Bag](./practice/sql/nothing-in-the-bag) | SQL | Hard | 2026-08-17 |

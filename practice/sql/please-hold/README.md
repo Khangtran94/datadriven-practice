@@ -1,8 +1,8 @@
-# Top 10 Slowest Endpoints
+# Please Hold
 
-*The 10 endpoints nobody wants to call.*
+*It only took one slow call*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_10_slowest_endpoints)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/please_hold)
 
 ## How it went
 
