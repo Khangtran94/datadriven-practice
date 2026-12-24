@@ -1,8 +1,8 @@
-# What Won't Convert
+# Face Value
 
-*Some values become numbers. The rest become nothing.*
+*Don't call it a number yet*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/what_won_t_convert)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/face_value)
 
 ## How it went
 
