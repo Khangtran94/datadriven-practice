@@ -1,8 +1,8 @@
-# Average Results for Python Searches
+# The Bottomless Shelf
 
-*Python searches. What's the click-through?*
+*Keyboard hunters are sizing us up*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_results_for_python_searches)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_bottomless_shelf)
 
 ## How it went
 

@@ -508,7 +508,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-07-16 |
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-07-16 |
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-07-16 |
-| [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-07-16 |
+| [The Bottomless Shelf](./practice/sql/the-bottomless-shelf) | SQL | Medium | 2026-07-16 |
 | [Where Trouble Lives](./practice/sql/where-trouble-lives) | SQL | Easy | 2026-07-16 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-07-16 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-07-16 |
