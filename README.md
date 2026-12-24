@@ -919,7 +919,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-06-22 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-06-22 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-06-22 |
-| [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-06-22 |
+| [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-06-22 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-06-22 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-06-22 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-06-22 |
