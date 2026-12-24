@@ -800,7 +800,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-06-30 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-06-30 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-06-30 |
-| [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Medium | 2026-06-30 |
+| [The Year in People](./practice/sql/the-year-in-people) | SQL | Medium | 2026-06-30 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-06-30 |
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-06-30 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-06-30 |

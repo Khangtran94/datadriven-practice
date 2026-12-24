@@ -1,8 +1,8 @@
-# Metric Value Quarter Complement
+# The Year in People
 
-*Last year's numbers, exactly as recorded.*
+*HR kept score all of 2025*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/metric_value_quarter_complement)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_year_in_people)
 
 ## How it went
 
