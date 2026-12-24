@@ -1,8 +1,8 @@
-# Messages From Specific Users
+# Persons of Interest
 
-*Specific users. What did they say?*
+*Two coworkers should have typed less*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/messages_from_specific_users)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/persons_of_interest)
 
 ## How it went
 

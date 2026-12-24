@@ -565,7 +565,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-07-14 |
 | [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-07-14 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-07-14 |
-| [Messages From Specific Users](./practice/sql/messages-from-specific-users) | SQL | Easy | 2026-07-14 |
+| [Persons of Interest](./practice/sql/persons-of-interest) | SQL | Easy | 2026-07-14 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-07-14 |
 | [March Revenue by Customer](./practice/sql/march-revenue-by-customer) | SQL | Easy | 2026-07-14 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-07-14 |
