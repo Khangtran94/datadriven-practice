@@ -1,8 +1,8 @@
-# Session Rank
+# Stay a While
 
-*Longest sessions rise to the top. Within each user, a pecking order.*
+*We know which visit you rushed*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_rank)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/stay_a_while)
 
 ## How it went
 
