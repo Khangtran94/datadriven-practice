@@ -1,8 +1,8 @@
-# Monthly Signup Counts
+# Signup Season
 
-*Signups, month by month.*
+*It matters which month we advertise*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/monthly_signup_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/signup_season)
 
 ## How it went
 

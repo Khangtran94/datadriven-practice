@@ -546,7 +546,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-07-14 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-07-14 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-07-14 |
-| [Monthly Signup Counts](./practice/sql/monthly-signup-counts) | SQL | Easy | 2026-07-14 |
+| [Signup Season](./practice/sql/signup-season) | SQL | Easy | 2026-07-14 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-07-14 |
 | [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-07-14 |
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-07-14 |
