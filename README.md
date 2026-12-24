@@ -803,7 +803,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Year in People](./practice/sql/the-year-in-people) | SQL | Medium | 2026-06-30 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-06-30 |
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-06-30 |
-| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-06-30 |
+| [Still Reading](./practice/sql/still-reading) | SQL | Hard | 2026-06-30 |
 | [Damaged Goods](./practice/sql/damaged-goods) | SQL | Easy | 2026-06-30 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-06-30 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-06-30 |
