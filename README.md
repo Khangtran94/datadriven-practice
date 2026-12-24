@@ -642,7 +642,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-07-07 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-07-07 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-07-07 |
-| [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-07-07 |
+| [Let Off Easy](./practice/sql/let-off-easy) | SQL | Medium | 2026-07-07 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-07-07 |
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-07-07 |
 | [Critical Company](./practice/sql/critical-company) | SQL | Easy | 2026-07-07 |

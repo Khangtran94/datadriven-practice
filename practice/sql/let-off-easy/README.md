@@ -1,8 +1,8 @@
-# Timeout Warning Logs
+# Let Off Easy
 
-*Timeout warnings. The postmortem trail.*
+*Timeouts kept getting away with warnings*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/timeout_warning_logs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/let_off_easy)
 
 ## How it went
 
