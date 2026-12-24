@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Known Associates](./practice/spark/known-associates) | Spark | Easy | 2026-10-31 |
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-10-31 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
-| [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-10-29 |
+| [Parked for Now](./practice/data_modeling/parked-for-now) | Data Modeling | Medium | 2026-10-29 |
 | [Metric Definition Reverse Engineering](./practice/data_modeling/metric-definition-reverse-engineering) | Data Modeling | Medium | 2026-10-29 |
 | [The League With Too Many Loyalties](./practice/data_modeling/the-league-with-too-many-loyalties) | Data Modeling | Hard | 2026-10-29 |
 | [Who Comes Back](./practice/data_modeling/who-comes-back) | Data Modeling | Medium | 2026-10-29 |

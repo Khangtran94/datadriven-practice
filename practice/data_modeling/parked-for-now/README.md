@@ -1,8 +1,8 @@
-# Food Truck Operations Data Model
+# Parked for Now
 
-*Mobile vendor, fixed menu, unpredictable locations.*
+*Your favorite lunch drove off overnight*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/food_truck_operations_data_model)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/parked_for_now)
 
 ## How it went
 
