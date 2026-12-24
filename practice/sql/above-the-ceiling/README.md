@@ -1,8 +1,8 @@
-# Peak Metric Per Department
+# Above the Ceiling
 
-*Peak metrics for the quarterly deck.*
+*Beat your record and we'll investigate*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/peak_metric_per_department)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/above_the_ceiling)
 
 ## How it went
 

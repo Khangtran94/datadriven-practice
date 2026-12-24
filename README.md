@@ -496,7 +496,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-07-16 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-07-16 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-07-16 |
-| [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-07-16 |
+| [Above the Ceiling](./practice/sql/above-the-ceiling) | SQL | Easy | 2026-07-16 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-07-16 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-07-16 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-07-16 |
