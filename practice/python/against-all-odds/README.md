@@ -1,8 +1,8 @@
-# The Bitwise Judge
+# Against All Odds
 
-*No division, no modulo - just a single bit tells you everything.*
+*Dividing by 2 is now illegal*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_bitwise_judge)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/against_all_odds)
 
 ## How it went
 

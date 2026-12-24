@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-24 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-24 |
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-12-22 |
-| [The Bitwise Judge](./practice/python/the-bitwise-judge) | Python | Easy | 2026-12-22 |
+| [Against All Odds](./practice/python/against-all-odds) | Python | Easy | 2026-12-22 |
 | [Sometimes Y](./practice/python/sometimes-y) | Python | Easy | 2026-12-22 |
 | [Already Here](./practice/python/already-here) | Python | Easy | 2026-12-22 |
 | [The Prolific Few](./practice/spark/the-prolific-few) | Spark | Medium | 2026-12-22 |
