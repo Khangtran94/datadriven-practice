@@ -829,7 +829,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-26 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-06-26 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-06-26 |
-| [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-06-26 |
+| [The No-Shows](./practice/sql/the-no-shows) | SQL | Easy | 2026-06-26 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-06-26 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-06-26 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-06-26 |

@@ -1,8 +1,8 @@
-# Idle Team Members
+# The No-Shows
 
-*They signed up. Then the trail went cold.*
+*Some members have never been inside*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/idle_team_members)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_no_shows)
 
 ## How it went
 
