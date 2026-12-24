@@ -1,8 +1,8 @@
-# Rush Hour API Latency
+# The Long Afternoon
 
-*Rush hour hits the API differently.*
+*You should have asked before three*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/rush_hour_api_latency)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_afternoon)
 
 ## How it went
 
