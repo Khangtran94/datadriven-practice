@@ -685,7 +685,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Mixed Company](./practice/python/mixed-company) | Python | Easy | 2026-07-06 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-07-05 |
 | [The Multiplier Rush](./practice/python/the-multiplier-rush) | Python | Hard | 2026-07-04 |
-| [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Hard | 2026-07-04 |
+| [Too Many Alarms](./practice/sql/too-many-alarms) | SQL | Hard | 2026-07-04 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-07-03 |
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-03 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-07-03 |

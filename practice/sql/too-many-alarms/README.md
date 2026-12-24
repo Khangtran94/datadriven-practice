@@ -1,8 +1,8 @@
-# The Severity Matrix
+# Too Many Alarms
 
-*When services cry wolf, the numbers reveal who's serious.*
+*Not every alarm deserves your sleep*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_severity_matrix)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/too_many_alarms)
 
 ## How it went
 
