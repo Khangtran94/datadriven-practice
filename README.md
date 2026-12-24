@@ -198,7 +198,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Fastest Page View to Click](./practice/sql/fastest-page-view-to-click) | SQL | Hard | 2026-09-21 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-21 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-09-21 |
-| [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-09-21 |
+| [Creative Differences](./practice/sql/creative-differences) | SQL | Hard | 2026-09-21 |
 | [Latency Variance and Std Dev](./practice/sql/latency-variance-and-std-dev) | SQL | Hard | 2026-09-21 |
 | [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-09-20 |
 | [Bigger Than Me](./practice/python/bigger-than-me) | Python | Hard | 2026-09-19 |
