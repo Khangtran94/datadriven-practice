@@ -1,8 +1,8 @@
-# Last Server Activity
+# Proof of Life
 
-*Each server's last heartbeat.*
+*Nobody heard the server go quiet*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/last_server_activity)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/proof_of_life)
 
 ## How it went
 
