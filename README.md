@@ -968,7 +968,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-06-19 |
 | [Latest Migration Output per Author](./practice/sql/latest-migration-output-per-author) | SQL | Medium | 2026-06-19 |
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-06-18 |
-| [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-06-18 |
+| [Table Manners](./practice/sql/table-manners) | SQL | Medium | 2026-06-18 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-06-17 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-06-17 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-06-17 |
