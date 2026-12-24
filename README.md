@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-01 |
 | [Dead Heat](./practice/python/dead-heat) | Python | Medium | 2026-11-01 |
 | [Back at the Store](./practice/spark/back-at-the-store) | Spark | Easy | 2026-10-31 |
-| [The Roster](./practice/spark/the-roster) | Spark | Easy | 2026-10-31 |
+| [Known Associates](./practice/spark/known-associates) | Spark | Easy | 2026-10-31 |
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-10-31 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-30 |
 | [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-10-29 |
