@@ -640,7 +640,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Non-Draft Content](./practice/sql/non-draft-content) | SQL | Easy | 2026-07-07 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-07-07 |
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-07-07 |
-| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-07-07 |
+| [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-07-07 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-07-07 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-07-07 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-07-07 |
