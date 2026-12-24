@@ -1,8 +1,8 @@
-# Higher Performing Variant
+# Split Decision
 
-*Control versus treatment. One wins.*
+*Users spend more on one version*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/higher_performing_variant)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/split_decision)
 
 ## How it went
 

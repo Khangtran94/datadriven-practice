@@ -893,7 +893,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-06-22 |
 | [Dead Weight](./practice/sql/dead-weight) | SQL | Easy | 2026-06-22 |
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-06-22 |
-| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-06-22 |
+| [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-06-22 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-06-22 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-06-22 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-06-22 |
