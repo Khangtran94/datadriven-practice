@@ -1,8 +1,8 @@
-# Campaigns With Most Clicks
+# Fame and Fortune
 
-*The campaigns getting all the clicks.*
+*Ads never forget their richest click*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/campaigns_with_most_clicks)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/fame_and_fortune)
 
 ## How it went
 

@@ -810,7 +810,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-06-30 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-06-30 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-06-30 |
-| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-06-30 |
+| [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-06-30 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-29 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-06-29 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-06-29 |
