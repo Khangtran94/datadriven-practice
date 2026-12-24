@@ -1066,7 +1066,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-05-18 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-05-18 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-05-14 |
-| [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |
+| [Crowd Favorites](./practice/sql/crowd-favorites) | SQL | Medium | 2026-05-14 |
 
 <!-- datadriven:index:end -->
 
