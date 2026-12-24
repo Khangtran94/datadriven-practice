@@ -554,7 +554,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-07-14 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-07-14 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-07-14 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-07-14 |
+| [Short Staffed](./practice/sql/short-staffed) | SQL | Hard | 2026-07-14 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-07-14 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-07-14 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-07-14 |
