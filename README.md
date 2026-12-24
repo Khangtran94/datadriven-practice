@@ -655,7 +655,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Unreviewed Models](./practice/sql/unreviewed-models) | SQL | Medium | 2026-07-07 |
 | [A Long Memory](./practice/sql/a-long-memory) | SQL | Hard | 2026-07-07 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-07-07 |
-| [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-07-07 |
+| [Still Searching](./practice/sql/still-searching) | SQL | Easy | 2026-07-07 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-07-07 |
 | [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-07-07 |
 | [The Year in Review](./practice/sql/the-year-in-review) | SQL | Medium | 2026-07-07 |
