@@ -480,7 +480,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-07-16 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-07-16 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-07-16 |
-| [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-07-16 |
+| [Captive Audience](./practice/sql/captive-audience) | SQL | Medium | 2026-07-16 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-07-16 |
 | [Quiet Territory](./practice/sql/quiet-territory) | SQL | Medium | 2026-07-16 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-07-16 |

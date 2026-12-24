@@ -1,8 +1,8 @@
-# Unclicked Searches by Campaign
+# Captive Audience
 
-*Searched but never clicked.*
+*It only takes one ad*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unclicked_searches_by_campaign)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/captive_audience)
 
 ## How it went
 
