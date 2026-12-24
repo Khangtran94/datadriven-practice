@@ -693,7 +693,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-07-03 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-07-03 |
 | [The Crowded Podium](./practice/sql/the-crowded-podium) | SQL | Hard | 2026-07-03 |
-| [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-07-03 |
+| [Fits and Starts](./practice/sql/fits-and-starts) | SQL | Hard | 2026-07-03 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-07-03 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-07-03 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-07-03 |

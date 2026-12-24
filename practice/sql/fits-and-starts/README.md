@@ -1,8 +1,8 @@
-# Deploy Velocity Swings
+# Fits and Starts
 
-*Month to month, who sped up and who stalled.*
+*The release schedule has mood swings*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/deploy_velocity_swings)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/fits_and_starts)
 
 ## How it went
 
