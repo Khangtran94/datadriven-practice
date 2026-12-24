@@ -766,7 +766,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-07-02 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-07-02 |
 | [After the Cutoff](./practice/sql/after-the-cutoff) | SQL | Hard | 2026-07-02 |
-| [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-07-02 |
+| [The First Crossing](./practice/sql/the-first-crossing) | SQL | Hard | 2026-07-02 |
 | [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-07-02 |
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-07-02 |
 | [The Last to Go Down](./practice/sql/the-last-to-go-down) | SQL | Medium | 2026-07-02 |

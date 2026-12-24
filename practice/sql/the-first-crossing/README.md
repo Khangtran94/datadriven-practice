@@ -1,8 +1,8 @@
-# First Half of Page Views
+# The First Crossing
 
-*Half the data. The first half.*
+*Our page views can't travel together*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/first_half_of_page_views)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_first_crossing)
 
 ## How it went
 
