@@ -535,7 +535,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-07-16 |
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-16 |
 | [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-07-14 |
-| [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-07-14 |
+| [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-07-14 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-07-14 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-07-14 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-07-14 |

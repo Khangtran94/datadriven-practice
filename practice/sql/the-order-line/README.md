@@ -1,8 +1,8 @@
-# Green Lights on the Order Line
+# The Order Line
 
-*How often did the orders API just... work?*
+*Some of your orders got through*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/green_lights_on_the_order_line)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_order_line)
 
 ## How it went
 
