@@ -612,7 +612,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-07-09 |
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-07-09 |
 | [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-07-09 |
-| [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-07-09 |
+| [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-07-09 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-07-09 |
 | [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-07-08 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-07 |
