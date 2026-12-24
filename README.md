@@ -678,7 +678,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-07-07 |
 | [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-07-07 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-07-07 |
-| [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-07-07 |
+| [We Saw You Looking](./practice/sql/we-saw-you-looking) | SQL | Medium | 2026-07-07 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-07-07 |
 | [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-07-07 |
 | [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Easy | 2026-07-06 |

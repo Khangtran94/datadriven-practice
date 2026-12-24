@@ -1,8 +1,8 @@
-# Searches by Users With Email
+# We Saw You Looking
 
-*One user's search behavior.*
+*One slipper search started these emails*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/searches_by_users_with_email)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/we_saw_you_looking)
 
 ## How it went
 
