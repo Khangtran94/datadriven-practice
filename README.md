@@ -846,7 +846,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Strangers to the Register](./practice/sql/strangers-to-the-register) | SQL | Easy | 2026-06-25 |
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-06-25 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-06-25 |
-| [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-06-25 |
+| [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-06-25 |
 | [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-06-25 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-06-25 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-06-25 |
