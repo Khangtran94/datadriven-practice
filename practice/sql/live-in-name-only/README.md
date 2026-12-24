@@ -1,8 +1,8 @@
-# Deployed Models by Framework
+# Live in Name Only
 
-*Which frameworks are actually in production?*
+*A capital letter kept AI offline*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deployed_models_by_framework)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/live_in_name_only)
 
 ## How it went
 
