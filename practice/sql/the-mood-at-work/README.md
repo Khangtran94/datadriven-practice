@@ -1,8 +1,8 @@
-# Peak Satisfaction
+# The Mood at Work
 
-*Which departments are winning on satisfaction?*
+*Someone was actually happy here once*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/peak_satisfaction)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_mood_at_work)
 
 ## How it went
 

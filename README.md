@@ -584,7 +584,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-07-14 |
 | [Off the Shelf](./practice/sql/off-the-shelf) | SQL | Easy | 2026-07-14 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-07-14 |
-| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
+| [The Mood at Work](./practice/sql/the-mood-at-work) | SQL | Medium | 2026-07-14 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-07-14 |
 | [Friends in High Places](./practice/sql/friends-in-high-places) | SQL | Medium | 2026-07-13 |
 | [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-07-13 |
