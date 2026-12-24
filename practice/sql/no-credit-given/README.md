@@ -1,8 +1,8 @@
-# Cost Efficiency Ratio
+# No Credit Given
 
-*Dollars in, value out. What's the ratio?*
+*Refunds were covering for the cloud*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/cost_efficiency_ratio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/no_credit_given)
 
 ## How it went
 

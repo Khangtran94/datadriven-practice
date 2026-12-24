@@ -621,7 +621,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-07-07 |
 | [Lost Connection](./practice/sql/lost-connection) | SQL | Hard | 2026-07-07 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-07-07 |
-| [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Hard | 2026-07-07 |
+| [No Credit Given](./practice/sql/no-credit-given) | SQL | Hard | 2026-07-07 |
 | [Response Times May Vary](./practice/sql/response-times-may-vary) | SQL | Medium | 2026-07-07 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-07-07 |
 | [The Long Afternoon](./practice/sql/the-long-afternoon) | SQL | Medium | 2026-07-07 |
