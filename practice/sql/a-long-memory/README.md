@@ -1,8 +1,8 @@
-# Smooth Latency
+# A Long Memory
 
-*Noisy latency readings, smoothed into a trend you can trust.*
+*Slow calls follow an endpoint forever*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/smooth_latency)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_long_memory)
 
 ## How it went
 
