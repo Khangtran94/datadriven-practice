@@ -821,7 +821,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-06-29 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-06-29 |
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-06-29 |
-| [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-29 |
+| [Breaking Ground](./practice/sql/breaking-ground) | SQL | Easy | 2026-06-29 |
 | [Down the Signal Chain](./practice/python/down-the-signal-chain) | Python | Easy | 2026-06-28 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-28 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-06-26 |
