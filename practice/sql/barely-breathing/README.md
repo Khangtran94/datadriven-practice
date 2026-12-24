@@ -1,8 +1,8 @@
-# Lowest CPU Pods per Namespace
+# Barely Breathing
 
-*The 5 lightest pods per namespace.*
+*The servers had better look busy*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/lowest_cpu_pods_per_namespace)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/barely_breathing)
 
 ## How it went
 

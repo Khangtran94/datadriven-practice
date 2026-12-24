@@ -245,7 +245,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-09-07 |
 | [Below the Peaks](./practice/sql/below-the-peaks) | SQL | Medium | 2026-09-07 |
 | [The Shape of Waiting](./practice/sql/the-shape-of-waiting) | SQL | Hard | 2026-09-07 |
-| [Lowest CPU Pods per Namespace](./practice/sql/lowest-cpu-pods-per-namespace) | SQL | Hard | 2026-09-07 |
+| [Barely Breathing](./practice/sql/barely-breathing) | SQL | Hard | 2026-09-07 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-07 |
 | [The Ones Who Clicked](./practice/sql/the-ones-who-clicked) | SQL | Medium | 2026-09-07 |
 | [Age of Discovery](./practice/sql/age-of-discovery) | SQL | Hard | 2026-09-07 |
