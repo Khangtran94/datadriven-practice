@@ -1,8 +1,8 @@
-# The Conversion Story
+# Who Sent You
 
-*Signups are one thing. Paid purchases are another. Find the gap by source.*
+*Your friend and our ad disagree*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_conversion_story)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/who_sent_you)
 
 ## How it went
 
