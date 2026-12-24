@@ -1,8 +1,8 @@
-# Consistent High-Quantity Revenue
+# Never Just One
 
-*Big orders, consistent revenue. A rare combination.*
+*These shoppers always need a spare*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/consistent_high_quantity_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/never_just_one)
 
 ## How it went
 
