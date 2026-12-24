@@ -906,7 +906,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-06-22 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-06-22 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-06-22 |
-| [Content Duration Snapshot](./practice/spark/content-duration-snapshot) | Spark | Easy | 2026-06-22 |
+| [Going Long](./practice/spark/going-long) | Spark | Easy | 2026-06-22 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-06-22 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-06-22 |
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-06-22 |
