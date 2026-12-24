@@ -1,8 +1,8 @@
-# Holiday Promo Campaign Click Year
+# Out of Season
 
-*One year, the holiday campaign exploded.*
+*It's a holiday if anybody clicks*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/holiday_promo_campaign_click_year)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/out_of_season)
 
 ## How it went
 

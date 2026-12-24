@@ -549,7 +549,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Signup Season](./practice/sql/signup-season) | SQL | Easy | 2026-07-14 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-07-14 |
 | [Peak Condition](./practice/sql/peak-condition) | SQL | Easy | 2026-07-14 |
-| [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-07-14 |
+| [Out of Season](./practice/sql/out-of-season) | SQL | Medium | 2026-07-14 |
 | [Assumed Identity](./practice/sql/assumed-identity) | SQL | Easy | 2026-07-14 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-07-14 |
 | [The Fast Lane](./practice/sql/the-fast-lane) | SQL | Medium | 2026-07-14 |
