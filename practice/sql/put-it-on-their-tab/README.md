@@ -1,8 +1,8 @@
-# Allocations in Top Spending Region
+# Put It on Their Tab
 
-*The biggest spenders live in one region.*
+*The priciest region gets audited first*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/allocations_in_top_spending_region)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/put_it_on_their_tab)
 
 ## How it went
 

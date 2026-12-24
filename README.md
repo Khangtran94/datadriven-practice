@@ -589,7 +589,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-07-13 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-07-13 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Hard | 2026-07-13 |
-| [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-07-13 |
+| [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-07-13 |
 | [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-07-13 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-07-13 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-07-09 |
