@@ -527,7 +527,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [When They Opened](./practice/sql/when-they-opened) | SQL | Medium | 2026-07-16 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-07-16 |
 | [When the Alarm Sounds](./practice/sql/when-the-alarm-sounds) | SQL | Medium | 2026-07-16 |
-| [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-07-16 |
+| [New Money](./practice/sql/new-money) | SQL | Easy | 2026-07-16 |
 | [Month With Fewest Deploys](./practice/sql/month-with-fewest-deploys) | SQL | Medium | 2026-07-16 |
 | [Closing the Books](./practice/sql/closing-the-books) | SQL | Easy | 2026-07-16 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-07-16 |
