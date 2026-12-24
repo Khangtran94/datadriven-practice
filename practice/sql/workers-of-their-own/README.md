@@ -1,8 +1,8 @@
-# Third Largest Batch Job
+# Workers of Their Own
 
-*Bronze medal in the batch job rankings.*
+*Three jobs are done sharing workers*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/third_largest_batch_job)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/workers_of_their_own)
 
 ## How it went
 

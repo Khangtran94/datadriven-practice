@@ -587,7 +587,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-07-14 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-07-14 |
 | [The Spender Leaderboard](./practice/sql/the-spender-leaderboard) | SQL | Medium | 2026-07-13 |
-| [Third Largest Batch Job](./practice/sql/third-largest-batch-job) | SQL | Easy | 2026-07-13 |
+| [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-07-13 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-07-13 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-07-13 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Hard | 2026-07-13 |
