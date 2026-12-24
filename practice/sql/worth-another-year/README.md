@@ -1,8 +1,8 @@
-# Campaign Cost Effectiveness
+# Worth Another Year
 
-*Money in, conversions out. What is the ratio?*
+*An ad can peak too early*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/campaign_cost_effectiveness)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/worth_another_year)
 
 ## How it went
 
