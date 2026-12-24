@@ -1,8 +1,8 @@
-# Top-Ranked Wines by Variety
+# Before They Go
 
-*Some stories end before the visit does.*
+*This time he sees the ending*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_ranked_wines_by_variety)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_they_go)
 
 ## How it went
 

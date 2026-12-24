@@ -618,7 +618,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-07 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-07-07 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-07 |
-| [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-07-07 |
+| [Before They Go](./practice/sql/before-they-go) | SQL | Easy | 2026-07-07 |
 | [Lost Connection](./practice/sql/lost-connection) | SQL | Hard | 2026-07-07 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-07-07 |
 | [No Credit Given](./practice/sql/no-credit-given) | SQL | Hard | 2026-07-07 |
