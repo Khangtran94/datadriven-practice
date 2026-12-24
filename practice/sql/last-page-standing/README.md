@@ -1,8 +1,8 @@
-# Least Viewed Content
+# Last Page Standing
 
-*Nobody is watching. Should it still exist?*
+*One loyal fan can't save a page*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/least_viewed_content)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/last_page_standing)
 
 ## How it went
 

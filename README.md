@@ -725,7 +725,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-07-02 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-07-02 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-07-02 |
-| [Least Viewed Content](./practice/sql/least-viewed-content) | SQL | Medium | 2026-07-02 |
+| [Last Page Standing](./practice/sql/last-page-standing) | SQL | Medium | 2026-07-02 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-07-02 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-07-02 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
