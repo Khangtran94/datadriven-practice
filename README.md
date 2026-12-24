@@ -671,7 +671,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-07-07 |
 | [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-07-07 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-07-07 |
-| [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-07-07 |
+| [Not Worth the Wait](./practice/sql/not-worth-the-wait) | SQL | Easy | 2026-07-07 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-07-07 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-07-07 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-07-07 |
