@@ -1,8 +1,8 @@
-# Fastest Page View to Click
+# Sold on Sight
 
-*How fast from view to click?*
+*3 shoppers hardly looked before paying*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/fastest_page_view_to_click)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/sold_on_sight)
 
 ## How it went
 
