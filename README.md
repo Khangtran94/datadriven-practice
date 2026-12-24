@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-12-07 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-12-07 |
 | [Face Value](./practice/python/face-value) | Python | Medium | 2026-12-07 |
-| [The Matching Manifest](./practice/python/the-matching-manifest) | Python | Easy | 2026-12-07 |
+| [Both Sides of the Dock](./practice/python/both-sides-of-the-dock) | Python | Easy | 2026-12-07 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-07 |
 | [Once Is Enough](./practice/spark/once-is-enough) | Spark | Easy | 2026-12-07 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-12-02 |

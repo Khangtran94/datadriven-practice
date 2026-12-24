@@ -1,8 +1,8 @@
-# The Matching Manifest
+# Both Sides of the Dock
 
-*Two warehouses, one shipment - only load what's in both.*
+*The warehouse swears it shipped*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_matching_manifest)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/both_sides_of_the_dock)
 
 ## How it went
 
