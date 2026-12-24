@@ -1,8 +1,8 @@
-# Revoked Tokens by Scope
+# Dead Keys Walking
 
-*Banned tokens, sorted by what they had access to.*
+*Cancelled keys keep trying the door*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/revoked_tokens_by_scope)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/dead_keys_walking)
 
 ## How it went
 

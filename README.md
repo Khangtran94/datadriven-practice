@@ -432,7 +432,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Slow Lane](./practice/sql/the-slow-lane) | SQL | Hard | 2026-07-21 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-07-21 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-07-21 |
-| [Revoked Tokens by Scope](./practice/sql/revoked-tokens-by-scope) | SQL | Medium | 2026-07-21 |
+| [Dead Keys Walking](./practice/sql/dead-keys-walking) | SQL | Medium | 2026-07-21 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-07-21 |
 | [Mixed Reception](./practice/sql/mixed-reception) | SQL | Hard | 2026-07-21 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-07-21 |
