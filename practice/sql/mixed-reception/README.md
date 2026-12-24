@@ -1,8 +1,8 @@
-# API Call Distribution Fraction
+# Mixed Reception
 
-*Not all endpoints are created equal.*
+*Our API mostly repeats itself*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/api_call_distribution_fraction)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/mixed_reception)
 
 ## How it went
 
