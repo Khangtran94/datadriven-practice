@@ -982,7 +982,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Last One In](./practice/sql/last-one-in) | SQL | Medium | 2026-06-15 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-06-15 |
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-06-14 |
-| [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
+| [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-06-14 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-06-12 |
 | [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-06-12 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-06-12 |
