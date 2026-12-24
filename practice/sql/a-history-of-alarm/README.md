@@ -1,8 +1,8 @@
-# Service With Most Critical Alerts
+# A History of Alarm
 
-*One service keeps setting off the alarms.*
+*The biggest screamer gets investigated first*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_with_most_critical_alerts)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_history_of_alarm)
 
 ## How it went
 
