@@ -472,7 +472,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Batch Job Under Priority 1](./practice/sql/top-batch-job-under-priority-1) | SQL | Medium | 2026-07-16 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-07-16 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-07-16 |
-| [User Sessions on Specific Days](./practice/sql/user-sessions-on-specific-days) | SQL | Easy | 2026-07-16 |
+| [Either Side of Sunday](./practice/sql/either-side-of-sunday) | SQL | Easy | 2026-07-16 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-07-16 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-07-16 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-07-16 |

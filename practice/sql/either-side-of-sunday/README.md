@@ -1,8 +1,8 @@
-# User Sessions on Specific Days
+# Either Side of Sunday
 
-*One user. Specific days. What happened?*
+*Monday shoppers are taking on Saturday*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/user_sessions_on_specific_days)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/either_side_of_sunday)
 
 ## How it went
 
