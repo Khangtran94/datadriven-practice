@@ -194,7 +194,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Weight of the Week](./practice/sql/the-weight-of-the-week) | SQL | Medium | 2026-09-21 |
 | [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-21 |
 | [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-09-21 |
-| [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-09-21 |
+| [After the Desk Goes Dark](./practice/sql/after-the-desk-goes-dark) | SQL | Medium | 2026-09-21 |
 | [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-09-21 |
 | [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-09-21 |
 | [Sold on Sight](./practice/sql/sold-on-sight) | SQL | Hard | 2026-09-21 |

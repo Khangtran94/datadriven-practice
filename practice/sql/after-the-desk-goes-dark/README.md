@@ -1,8 +1,8 @@
-# After Hours API Calls
+# After the Desk Goes Dark
 
-*The office is dark. The API is not.*
+*Trouble never learned our office hours*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/after_hours_api_calls)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/after_the_desk_goes_dark)
 
 ## How it went
 
