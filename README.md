@@ -562,7 +562,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-07-14 |
 | [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-07-14 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-07-14 |
-| [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-07-14 |
+| [Hello My Name Is](./practice/sql/hello-my-name-is) | SQL | Medium | 2026-07-14 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-07-14 |
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-07-14 |
 | [Before We Disconnect](./practice/sql/before-we-disconnect) | SQL | Easy | 2026-07-14 |
