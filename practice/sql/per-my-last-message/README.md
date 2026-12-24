@@ -1,8 +1,8 @@
-# Symmetric Reply Network
+# Per My Last Message
 
-*Every reply is an edge. Draw it both ways.*
+*Replying to the boss counts twice*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/symmetric_reply_network)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/per_my_last_message)
 
 ## How it went
 

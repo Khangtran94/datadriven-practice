@@ -222,7 +222,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Zero Propagator](./practice/python/the-zero-propagator) | Python | Hard | 2026-09-16 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-09-15 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-09-15 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-09-14 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-09-14 |
 | [The Smartest Machines](./practice/sql/the-smartest-machines) | SQL | Medium | 2026-09-14 |
 | [The Ones Still Listening](./practice/sql/the-ones-still-listening) | SQL | Hard | 2026-09-14 |
 | [Still Logged In](./practice/sql/still-logged-in) | SQL | Medium | 2026-09-14 |
