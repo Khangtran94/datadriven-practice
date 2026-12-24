@@ -443,7 +443,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Early Retirement](./practice/sql/early-retirement) | SQL | Medium | 2026-07-17 |
 | [The Weak Link](./practice/sql/the-weak-link) | SQL | Hard | 2026-07-17 |
 | [The A/B Verdict](./practice/sql/the-a-b-verdict) | SQL | Medium | 2026-07-17 |
-| [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-07-17 |
+| [Heavy Traffic](./practice/sql/heavy-traffic) | SQL | Medium | 2026-07-17 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-07-17 |
 | [The Right Crowd](./practice/sql/the-right-crowd) | SQL | Hard | 2026-07-17 |
 | [Unfinished Territory](./practice/sql/unfinished-territory) | SQL | Hard | 2026-07-17 |

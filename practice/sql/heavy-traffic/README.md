@@ -1,8 +1,8 @@
-# Endpoint Performance Report
+# Heavy Traffic
 
-*Every endpoint has a speed and a reliability story.*
+*The busiest endpoint has an alias*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/endpoint_performance_report)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_traffic)
 
 ## How it went
 
