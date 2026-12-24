@@ -1,8 +1,8 @@
-# Non-Draft Content
+# The Final Cut
 
-*Everything except drafts.*
+*There are unfinished shows in here*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/non_draft_content)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_final_cut)
 
 ## How it went
 
