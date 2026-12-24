@@ -783,7 +783,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-06-30 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-06-30 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-06-30 |
-| [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-06-30 |
+| [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-06-30 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-06-30 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-06-30 |
 | [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-06-30 |
