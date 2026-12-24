@@ -1,8 +1,8 @@
-# Top Pattern Matches
+# Enough Small Talk
 
-*A needle in a haystack, but how many haystacks?*
+*We know the servers feel fine*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_pattern_matches)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/enough_small_talk)
 
 ## How it went
 
