@@ -1,8 +1,8 @@
-# Content Mix
+# The Uncredited Hours
 
-*One content format to bet the quarter on.*
+*Nobody will admit making this movie*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_mix)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_uncredited_hours)
 
 ## How it went
 
