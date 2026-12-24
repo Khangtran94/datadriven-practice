@@ -348,7 +348,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Loudest Voices](./practice/sql/the-loudest-voices) | SQL | Medium | 2026-08-24 |
 | [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Easy | 2026-08-24 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-08-24 |
-| [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Hard | 2026-08-24 |
+| [Both Ends of the Shelf](./practice/sql/both-ends-of-the-shelf) | SQL | Hard | 2026-08-24 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-08-24 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-08-24 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-08-24 |
