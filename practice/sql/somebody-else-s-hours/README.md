@@ -1,8 +1,8 @@
-# Latest Commit Build Cost
+# Somebody Else's Hours
 
-*The latest commit came with a build cost.*
+*I only committed there once*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/latest_commit_build_cost)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/somebody_else_s_hours)
 
 ## How it went
 
