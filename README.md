@@ -871,7 +871,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-06-25 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-06-25 |
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-06-23 |
-| [Satisfaction by Platform](./practice/spark/satisfaction-by-platform) | Spark | Hard | 2026-06-23 |
+| [The Experimental Years](./practice/spark/the-experimental-years) | Spark | Hard | 2026-06-23 |
 | [The Experimental Years](./practice/sql/the-experimental-years) | SQL | Hard | 2026-06-23 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-06-23 |
 | [The Usual Reviewers](./practice/sql/the-usual-reviewers) | SQL | Hard | 2026-06-23 |

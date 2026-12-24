@@ -1,8 +1,8 @@
-# Satisfaction by Platform
+# The Experimental Years
 
-*The rubric only pays in whole points.*
+*Our experiment loses interest at 35*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/satisfaction_by_platform)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_experimental_years)
 
 ## How it went
 
