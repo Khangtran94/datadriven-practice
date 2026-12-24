@@ -1,8 +1,8 @@
-# February 2024 Signups
+# The Winter Guests
 
-*One signup window. One cohort. Who joined the club?*
+*The February crowd all knew somebody*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/february_year_2_signups)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_winter_guests)
 
 ## How it went
 

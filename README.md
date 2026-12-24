@@ -574,7 +574,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Hard | 2026-07-14 |
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-07-14 |
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-07-14 |
-| [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-07-14 |
+| [The Winter Guests](./practice/sql/the-winter-guests) | SQL | Medium | 2026-07-14 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-07-14 |
 | [The Ones Who Stayed](./practice/sql/the-ones-who-stayed) | SQL | Easy | 2026-07-14 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-07-14 |
