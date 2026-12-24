@@ -737,7 +737,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-07-02 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-07-02 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-07-02 |
-| [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-07-02 |
+| [Under Another Name](./practice/sql/under-another-name) | SQL | Easy | 2026-07-02 |
 | [Leaving So Soon](./practice/sql/leaving-so-soon) | SQL | Easy | 2026-07-02 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-07-02 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-07-02 |

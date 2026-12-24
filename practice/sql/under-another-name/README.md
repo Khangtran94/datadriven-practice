@@ -1,8 +1,8 @@
-# Cloud Cost by Team
+# Under Another Name
 
-*Spend by team. Who's burning most?*
+*Your typo has a cloud bill*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cloud_cost_by_team)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/under_another_name)
 
 ## How it went
 
