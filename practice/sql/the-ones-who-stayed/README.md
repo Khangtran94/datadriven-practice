@@ -1,8 +1,8 @@
-# Active User Revenue for April
+# The Ones Who Stayed
 
-*Total revenue from active users in a single month*
+*The books say quitters never paid*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/active_user_revenue_for_april)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_who_stayed)
 
 ## How it went
 

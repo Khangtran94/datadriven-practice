@@ -576,7 +576,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-07-14 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-07-14 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-07-14 |
-| [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-07-14 |
+| [The Ones Who Stayed](./practice/sql/the-ones-who-stayed) | SQL | Easy | 2026-07-14 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-07-14 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-07-14 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-07-14 |
