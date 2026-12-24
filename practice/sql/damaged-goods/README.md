@@ -1,8 +1,8 @@
-# Noisiest Tables by DQ Failures
+# Damaged Goods
 
-*The tables that fail the most checks.*
+*Meet our least trustworthy table*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/noisiest_tables_by_dq_failures)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/damaged_goods)
 
 ## How it went
 
