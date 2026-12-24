@@ -1062,7 +1062,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-05-20 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-19 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-19 |
-| [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-05-19 |
+| [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-05-19 |
 | [On Whose Account](./practice/sql/on-whose-account) | SQL | Easy | 2026-05-19 |
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-05-19 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-05-18 |
