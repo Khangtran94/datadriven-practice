@@ -1,8 +1,8 @@
-# Second Highest Latency by Method
+# Benefit of the Doubt
 
-*Almost the slowest. By method.*
+*The second slowest has no excuse*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/second_highest_latency_by_method)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/benefit_of_the_doubt)
 
 ## How it went
 

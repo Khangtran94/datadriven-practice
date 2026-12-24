@@ -316,7 +316,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-08-26 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-08-26 |
 | [The Relentless Searchers](./practice/sql/the-relentless-searchers) | SQL | Hard | 2026-08-26 |
-| [Second Highest Latency by Method](./practice/sql/second-highest-latency-by-method) | SQL | Medium | 2026-08-26 |
+| [Benefit of the Doubt](./practice/sql/benefit-of-the-doubt) | SQL | Medium | 2026-08-26 |
 | [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2026-08-26 |
 | [Early Warnings](./practice/sql/early-warnings) | SQL | Hard | 2026-08-26 |
 | [Beginner's Luck](./practice/sql/beginner-s-luck) | SQL | Medium | 2026-08-26 |
