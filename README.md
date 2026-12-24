@@ -513,7 +513,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-07-16 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-07-16 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-07-16 |
-| [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-07-16 |
+| [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-07-16 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-07-16 |
 | [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-07-16 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-07-16 |

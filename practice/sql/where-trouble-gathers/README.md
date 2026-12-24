@@ -1,8 +1,8 @@
-# Tables With Many DQ Failures
+# Where Trouble Gathers
 
-*Some tables have never once passed QA.*
+*These tables keep flunking their checkups*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/tables_with_many_dq_failures)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_trouble_gathers)
 
 ## How it went
 
