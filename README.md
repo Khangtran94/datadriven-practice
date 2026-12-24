@@ -718,7 +718,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-07-02 |
 | [Time Well Spent](./practice/sql/time-well-spent) | SQL | Easy | 2026-07-02 |
 | [Thirty Days of Shipping](./practice/sql/thirty-days-of-shipping) | SQL | Medium | 2026-07-02 |
-| [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-07-02 |
+| [Before the Cleaners Come](./practice/sql/before-the-cleaners-come) | SQL | Easy | 2026-07-02 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-07-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-02 |
 | [Logged at Full Speed](./practice/sql/logged-at-full-speed) | SQL | Easy | 2026-07-02 |

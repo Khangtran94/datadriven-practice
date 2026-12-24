@@ -1,8 +1,8 @@
-# Deployments per Environment
+# Before the Cleaners Come
 
-*Dev, staging, prod. Where do most deploys land?*
+*Leave the typos where they fell*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/deployments_per_environment)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_cleaners_come)
 
 ## How it went
 
