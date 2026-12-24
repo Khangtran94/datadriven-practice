@@ -1,8 +1,8 @@
-# The Placement Fixer
+# Assigned Seats
 
-*Each value belongs in exactly one spot.*
+*I think you're in my seat*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_placement_fixer)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/assigned_seats)
 
 ## How it went
 

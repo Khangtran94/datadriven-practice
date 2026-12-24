@@ -105,7 +105,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Anatomy of a Crash](./practice/spark/anatomy-of-a-crash) | Spark | Medium | 2026-10-27 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-26 |
 | [Well Traveled](./practice/python/well-traveled) | Python | Medium | 2026-10-26 |
-| [The Placement Fixer](./practice/python/the-placement-fixer) | Python | Easy | 2026-10-24 |
+| [Assigned Seats](./practice/python/assigned-seats) | Python | Easy | 2026-10-24 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-10-20 |
 | [The Last Mile](./practice/data_modeling/the-last-mile) | Data Modeling | Easy | 2026-10-20 |
 | [The Rate That Was](./practice/data_modeling/the-rate-that-was) | Data Modeling | Medium | 2026-10-20 |
