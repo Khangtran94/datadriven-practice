@@ -1,8 +1,8 @@
-# The Multiplication Trail
+# Down the Signal Chain
 
-*Each step multiplies the whole journey.*
+*Stage one haunts every reading*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_multiplication_trail)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/down_the_signal_chain)
 
 ## How it went
 
