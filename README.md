@@ -184,7 +184,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Hard | 2026-09-22 |
 | [Prolific Authors in Largest Service Teams](./practice/sql/prolific-authors-in-largest-service-teams) | SQL | Medium | 2026-09-22 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-09-22 |
-| [Top Buyers of Premium Products](./practice/sql/top-buyers-of-premium-products) | SQL | Hard | 2026-09-22 |
+| [The Four Star Crowd](./practice/sql/the-four-star-crowd) | SQL | Hard | 2026-09-22 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-09-21 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-09-21 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-09-21 |

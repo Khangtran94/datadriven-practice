@@ -1,8 +1,8 @@
-# Top Buyers of Premium Products
+# The Four Star Crowd
 
-*Good reviews draw a crowd. Find the aisles where it gathers.*
+*Picky shoppers have a favorite aisle*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_buyers_of_premium_products)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_four_star_crowd)
 
 ## How it went
 
