@@ -972,7 +972,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-06-17 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-06-17 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-06-17 |
-| [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-17 |
+| [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-06-17 |
 | [The Quiet Drain](./practice/spark/the-quiet-drain) | Spark | Hard | 2026-06-15 |
 | [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-06-15 |
 | [Dead Air](./practice/spark/dead-air) | Spark | Easy | 2026-06-15 |

@@ -1,8 +1,8 @@
-# Top Products per Category
+# Best Seats in the Store
 
-*Five winners per category.*
+*Every aisle gets only five*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_products_per_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/best_seats_in_the_store)
 
 ## How it went
 
