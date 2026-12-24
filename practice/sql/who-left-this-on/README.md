@@ -1,8 +1,8 @@
-# Flag Check
+# Who Left This On
 
-*Which flags are actually live?*
+*The new feature launched half decided*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/flag_check)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/who_left_this_on)
 
 ## How it went
 

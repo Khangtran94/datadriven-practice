@@ -605,7 +605,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-07-09 |
 | [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-07-09 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
-| [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-07-09 |
+| [Who Left This On](./practice/sql/who-left-this-on) | SQL | Easy | 2026-07-09 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-07-09 |
 | [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-07-09 |
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-07-09 |
