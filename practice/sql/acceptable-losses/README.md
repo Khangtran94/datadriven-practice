@@ -1,8 +1,8 @@
-# The Middle of the Missing
+# Acceptable Losses
 
-*Across the float features, how much of the data typically goes missing?*
+*Some missing data won't be missed*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_middle_of_the_missing)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/acceptable_losses)
 
 ## How it went
 
