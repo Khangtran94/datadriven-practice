@@ -669,7 +669,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-07-07 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-07-07 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-07-07 |
-| [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-07-07 |
+| [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-07-07 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-07-07 |
 | [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-07-07 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-07-07 |
