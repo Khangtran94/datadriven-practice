@@ -1,8 +1,8 @@
-# The Vowel Hunt
+# Sometimes Y
 
-*Just the vowels. All of them.*
+*The other vowels voted Y out*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_vowel_hunt)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/sometimes_y)
 
 ## How it went
 
