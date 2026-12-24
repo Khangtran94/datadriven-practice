@@ -1,8 +1,8 @@
-# Latency Variance and Std Dev
+# Before the Alarm
 
-*How much does latency actually vary?*
+*First we decide what slow means*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/latency_variance_and_std_dev)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/before_the_alarm)
 
 ## How it went
 
