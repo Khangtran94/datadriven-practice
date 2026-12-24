@@ -489,7 +489,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-07-16 |
 | [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-07-16 |
 | [Loved or Sold](./practice/sql/loved-or-sold) | SQL | Easy | 2026-07-16 |
-| [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-07-16 |
+| [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-07-16 |
 | [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-07-16 |
 | [Back in Stock](./practice/sql/back-in-stock) | SQL | Easy | 2026-07-16 |
 | [High Season](./practice/sql/high-season) | SQL | Easy | 2026-07-16 |

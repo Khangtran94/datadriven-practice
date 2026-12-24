@@ -1,8 +1,8 @@
-# Platform Check
+# The Long Stay
 
-*When a session drags on, the platform it ran on is the first suspect.*
+*After 1000 seconds your phone talks*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/platform_check)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_stay)
 
 ## How it went
 
