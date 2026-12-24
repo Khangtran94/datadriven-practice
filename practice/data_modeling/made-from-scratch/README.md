@@ -1,8 +1,8 @@
-# Metric Definition Reverse Engineering
+# Made From Scratch
 
-*5 numbers on a dashboard. Your job: figure out where they come from.*
+*Your late burrito ruined our average*
 
-[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/metric_definition_reverse_engineering)
+[Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/made_from_scratch)
 
 ## How it went
 
