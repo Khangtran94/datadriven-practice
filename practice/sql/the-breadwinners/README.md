@@ -1,8 +1,8 @@
-# Top Product Categories by Sales
+# The Breadwinners
 
-*The highest-grossing categories.*
+*Next season's catalog will play favorites*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_product_categories_by_sales)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_breadwinners)
 
 ## How it went
 
