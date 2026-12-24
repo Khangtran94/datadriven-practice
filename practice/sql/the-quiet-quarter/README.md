@@ -1,8 +1,8 @@
-# The Org Chart in Numbers
+# The Quiet Quarter
 
-*Headcount by department, sliced by quarter. Every seat accounted for.*
+*HR noticed your department went silent*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_org_chart_in_numbers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_quarter)
 
 ## How it went
 
