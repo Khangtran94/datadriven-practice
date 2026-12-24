@@ -1,8 +1,8 @@
-# Models With Variable Accuracy
+# Back From Retraining
 
-*Accuracy should be stable. These models are not.*
+*The AI only kept its name*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/models_with_variable_accuracy)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/back_from_retraining)
 
 ## How it went
 
