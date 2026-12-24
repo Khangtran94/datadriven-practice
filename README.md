@@ -1004,7 +1004,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-06-10 |
 | [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-06-10 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-10 |
-| [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Easy | 2026-06-10 |
+| [Keeping Up With the Fleet](./practice/sql/keeping-up-with-the-fleet) | SQL | Easy | 2026-06-10 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-06-09 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-06-09 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-06-09 |

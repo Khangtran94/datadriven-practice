@@ -1,8 +1,8 @@
-# Latency Gap to 10th Fastest
+# Keeping Up With the Fleet
 
-*One server. Compared to the 10th fastest.*
+*Nobody asked which server came first*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/latency_gap_to_10th_fastest)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/keeping_up_with_the_fleet)
 
 ## How it went
 
