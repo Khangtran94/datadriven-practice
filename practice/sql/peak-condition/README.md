@@ -1,8 +1,8 @@
-# Lowest Latency per Service
+# Peak Condition
 
-*The fastest response each service ever gave.*
+*Your fastest checkup will haunt you*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/lowest_latency_per_service)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/peak_condition)
 
 ## How it went
 
