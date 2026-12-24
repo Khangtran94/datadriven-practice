@@ -625,7 +625,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Endpoint Latency Spread](./practice/sql/endpoint-latency-spread) | SQL | Medium | 2026-07-07 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-07-07 |
 | [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-07-07 |
-| [Top Revenue Products H1](./practice/sql/top-revenue-products-h1) | SQL | Medium | 2026-07-07 |
+| [Judged by June](./practice/sql/judged-by-june) | SQL | Medium | 2026-07-07 |
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-07-07 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-07-07 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-07-07 |

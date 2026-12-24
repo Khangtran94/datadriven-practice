@@ -1,8 +1,8 @@
-# Top Revenue Products H1
+# Judged by June
 
-*First half of the year. Which products led the revenue race?*
+*Nobody restocks a late bloomer*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_revenue_products_h1)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/judged_by_june)
 
 ## How it went
 
