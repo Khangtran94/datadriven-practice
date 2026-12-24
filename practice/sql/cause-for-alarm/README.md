@@ -1,8 +1,8 @@
-# Log Priority
+# Cause for Alarm
 
-*Which servers are on fire before coffee?*
+*Around here even warnings are routine*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/log_priority)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/cause_for_alarm)
 
 ## How it went
 

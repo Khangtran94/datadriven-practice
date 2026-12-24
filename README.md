@@ -504,7 +504,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-07-16 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-07-16 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-07-16 |
-| [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-07-16 |
+| [Cause for Alarm](./practice/sql/cause-for-alarm) | SQL | Medium | 2026-07-16 |
 | [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-07-16 |
 | [Long After Launch](./practice/sql/long-after-launch) | SQL | Medium | 2026-07-16 |
 | [The Uncredited Hours](./practice/sql/the-uncredited-hours) | SQL | Easy | 2026-07-16 |
