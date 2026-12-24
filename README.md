@@ -611,7 +611,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-07-09 |
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-07-09 |
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-07-09 |
-| [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-07-09 |
+| [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-07-09 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-07-09 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-07-09 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |

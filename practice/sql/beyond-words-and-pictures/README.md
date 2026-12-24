@@ -1,8 +1,8 @@
-# Custom Message Type Counts
+# Beyond Words and Pictures
 
-*Not all messages are created equal.*
+*Your coworkers are sending something else*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/custom_message_type_counts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/beyond_words_and_pictures)
 
 ## How it went
 
