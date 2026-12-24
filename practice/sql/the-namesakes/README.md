@@ -1,8 +1,8 @@
-# Node Summary Per Region
+# The Namesakes
 
-*Every region has a node story.*
+*We have more servers than names*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/node_summary_per_region)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_namesakes)
 
 ## How it went
 
