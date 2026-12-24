@@ -29,6 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-24 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-24 |
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-12-22 |
 | [The Bitwise Judge](./practice/python/the-bitwise-judge) | Python | Easy | 2026-12-22 |
