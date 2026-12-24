@@ -1,8 +1,8 @@
-# Highest Latency Endpoints
+# Dead Slow
 
-*The slowest endpoints. Everyone notices.*
+*Engineers lose sleep over three endpoints*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/highest_latency_endpoints)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/dead_slow)
 
 ## How it went
 

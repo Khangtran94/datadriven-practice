@@ -836,7 +836,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Blind Multiplier](./practice/python/the-blind-multiplier) | Python | Hard | 2026-06-26 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-06-25 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-06-25 |
-| [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-06-25 |
+| [Dead Slow](./practice/sql/dead-slow) | SQL | Easy | 2026-06-25 |
 | [Models With Variable Accuracy](./practice/sql/models-with-variable-accuracy) | SQL | Medium | 2026-06-25 |
 | [Charged to the Cloud](./practice/sql/charged-to-the-cloud) | SQL | Medium | 2026-06-25 |
 | [The Unseen Audience](./practice/sql/the-unseen-audience) | SQL | Easy | 2026-06-25 |
