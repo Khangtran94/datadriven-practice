@@ -1,8 +1,8 @@
-# The Tail Finder
+# End of the Line
 
-*Navigate to the end of a linked list using recursion.*
+*Only the last one comes home*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_tail_finder)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/end_of_the_line)
 
 ## How it went
 
