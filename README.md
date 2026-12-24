@@ -480,7 +480,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-07-16 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-07-16 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-07-16 |
-| [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-07-16 |
+| [Quiet Territory](./practice/sql/quiet-territory) | SQL | Medium | 2026-07-16 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-07-16 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-07-16 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-07-16 |

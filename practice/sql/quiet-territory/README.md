@@ -1,8 +1,8 @@
-# Top Region by Order Volume
+# Quiet Territory
 
-*Somewhere on the map, the marketplace goes quiet.*
+*One sales region may not survive*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_region_by_order_volume)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/quiet_territory)
 
 ## How it went
 
