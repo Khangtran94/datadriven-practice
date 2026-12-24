@@ -1,8 +1,8 @@
-# March Revenue by Customer
+# The Spoils of March
 
-*One month, every customer, every dollar accounted for.*
+*March was a secret shopping contest*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/march_revenue_by_customer)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_spoils_of_march)
 
 ## How it went
 
