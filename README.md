@@ -233,7 +233,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-11 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-09-10 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-09-10 |
-| [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-09-09 |
+| [Left Blank](./practice/spark/left-blank) | Spark | Easy | 2026-09-09 |
 | [Holding Pressure](./practice/python/holding-pressure) | Python | Hard | 2026-09-07 |
 | [Long Time Running](./practice/spark/long-time-running) | Spark | Medium | 2026-09-07 |
 | [Somebody Else's Hours](./practice/sql/somebody-else-s-hours) | SQL | Hard | 2026-09-07 |
