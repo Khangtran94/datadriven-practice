@@ -1,8 +1,8 @@
-# The Additive Chain
+# The Two Before
 
-*Each value is the sum of the two before it - no calls to itself allowed.*
+*Zero and one started a family*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_additive_chain)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_two_before)
 
 ## How it went
 
