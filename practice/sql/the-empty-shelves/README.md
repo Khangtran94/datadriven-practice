@@ -1,8 +1,8 @@
-# Unmatched Categories
+# The Empty Shelves
 
-*Categories with nothing on the shelf. Empty aisles.*
+*Running out of 2 was fine*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unmatched_categories)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_empty_shelves)
 
 ## How it went
 

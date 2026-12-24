@@ -851,7 +851,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-06-25 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-06-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-06-25 |
-| [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-06-25 |
+| [The Empty Shelves](./practice/sql/the-empty-shelves) | SQL | Medium | 2026-06-25 |
 | [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2026-06-25 |
 | [Rival Receipts](./practice/sql/rival-receipts) | SQL | Medium | 2026-06-25 |
 | [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-06-25 |
