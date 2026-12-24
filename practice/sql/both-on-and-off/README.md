@@ -1,8 +1,8 @@
-# Feature Flag Adoption
+# Both On and Off
 
-*How widely adopted are the flags?*
+*The feature we killed is still on*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/feature_flag_adoption)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/both_on_and_off)
 
 ## How it went
 

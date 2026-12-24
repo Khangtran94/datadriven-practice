@@ -1015,7 +1015,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-06-09 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-06-09 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-06-09 |
-| [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-06-09 |
+| [Both On and Off](./practice/sql/both-on-and-off) | SQL | Easy | 2026-06-09 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-06-09 |
 | [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-06-08 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-06-08 |
