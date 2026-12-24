@@ -1,8 +1,8 @@
-# Most Frequent Error Types
+# Worst Things First
 
-*The errors that keep coming back.*
+*The sixth worst error gets away*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/most_frequent_error_types)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/worst_things_first)
 
 ## How it went
 

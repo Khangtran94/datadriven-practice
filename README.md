@@ -704,7 +704,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-07-02 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-07-02 |
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-07-02 |
-| [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-07-02 |
+| [Worst Things First](./practice/sql/worst-things-first) | SQL | Easy | 2026-07-02 |
 | [Shelf Worthy](./practice/sql/shelf-worthy) | SQL | Easy | 2026-07-02 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-07-02 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-07-02 |
