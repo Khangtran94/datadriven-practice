@@ -1,8 +1,8 @@
-# Month With Fewest Deploys
+# The Big Freeze
 
-*One month, nobody deployed.*
+*Engineering's laziest month just got cancelled*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/month_with_fewest_deploys)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_big_freeze)
 
 ## How it went
 
