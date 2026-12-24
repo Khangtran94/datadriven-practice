@@ -1020,7 +1020,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-06-08 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-06-08 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
-| [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-06-07 |
+| [Home Crowd](./practice/sql/home-crowd) | SQL | Medium | 2026-06-07 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-06-07 |
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-06-06 |
 | [Running Mates](./practice/sql/running-mates) | SQL | Medium | 2026-06-06 |
