@@ -1,8 +1,8 @@
-# Merge Counters
+# Under Two Roofs
 
-*Two tallies. Combine them.*
+*Neither warehouse knows what we sold*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/merge_counters)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/under_two_roofs)
 
 ## How it went
 
