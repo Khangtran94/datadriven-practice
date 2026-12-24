@@ -1,8 +1,8 @@
-# The Zero Propagator
+# Patient Zero
 
-*One zero can change the whole picture.*
+*It only spreads in straight lines*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_zero_propagator)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/patient_zero)
 
 ## How it went
 
