@@ -627,7 +627,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Average Response Time by Hour](./practice/sql/average-response-time-by-hour) | SQL | Easy | 2026-07-07 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-07-07 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-07-07 |
-| [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-07-07 |
+| [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-07-07 |
 | [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-07-07 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-07-07 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-07 |

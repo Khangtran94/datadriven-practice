@@ -1,8 +1,8 @@
-# Auth Endpoints
+# Held at the Door
 
-*Not all endpoints are visible to everyone.*
+*Even the right password takes forever*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/auth_endpoints)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/held_at_the_door)
 
 ## How it went
 
