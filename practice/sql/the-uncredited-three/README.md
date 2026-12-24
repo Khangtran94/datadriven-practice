@@ -1,8 +1,8 @@
-# Content by Specific Users
+# The Uncredited Three
 
-*3 creators. What did they publish?*
+*The auditors are asking about Alice*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/content_by_specific_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_uncredited_three)
 
 ## How it went
 

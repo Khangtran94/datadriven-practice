@@ -534,7 +534,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Gone to Ground](./practice/sql/gone-to-ground) | SQL | Medium | 2026-07-16 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-07-16 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-07-16 |
-| [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-07-16 |
+| [The Uncredited Three](./practice/sql/the-uncredited-three) | SQL | Medium | 2026-07-16 |
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-16 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-07-14 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-07-14 |
