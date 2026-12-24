@@ -1,8 +1,8 @@
-# Missing Email for Non-Active Users
+# Missing Persons
 
-*No email on file. No recent activity. Something smells off.*
+*Come back whoever you are*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/missing_email_for_non_active_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/missing_persons)
 
 ## How it went
 
