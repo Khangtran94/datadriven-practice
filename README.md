@@ -710,7 +710,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-07-02 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-07-02 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-07-02 |
-| [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-07-02 |
+| [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-07-02 |
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-07-02 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-02 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-07-02 |
