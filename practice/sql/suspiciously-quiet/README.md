@@ -1,8 +1,8 @@
-# Unmatched Deploy Services
+# Suspiciously Quiet
 
-*Two registries. They do not agree.*
+*Zero errors was the first warning*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/unmatched_deploy_services)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/suspiciously_quiet)
 
 ## How it went
 
