@@ -423,7 +423,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-07-21 |
 | [Session Count Distribution](./practice/sql/session-count-distribution) | SQL | Easy | 2026-07-21 |
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-07-21 |
-| [Best Accuracy to Training Time Ratio](./practice/sql/best-accuracy-to-training-time-ratio) | SQL | Hard | 2026-07-21 |
+| [Summer School](./practice/sql/summer-school) | SQL | Hard | 2026-07-21 |
 | [Not All Fires Are Equal](./practice/sql/not-all-fires-are-equal) | SQL | Medium | 2026-07-21 |
 | [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-07-21 |
 | [The Shape of a Day](./practice/sql/the-shape-of-a-day) | SQL | Hard | 2026-07-21 |

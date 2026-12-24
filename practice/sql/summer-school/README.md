@@ -1,8 +1,8 @@
-# Best Accuracy to Training Time Ratio
+# Summer School
 
-*Which models need another round of training?*
+*The worst models get in first*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/best_accuracy_to_training_time_ratio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/summer_school)
 
 ## How it went
 
