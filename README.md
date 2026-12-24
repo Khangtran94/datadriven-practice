@@ -460,7 +460,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-07-16 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-07-16 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-07-16 |
-| [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-07-16 |
+| [The Better Half](./practice/sql/the-better-half) | SQL | Medium | 2026-07-16 |
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-07-16 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-07-16 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-07-16 |

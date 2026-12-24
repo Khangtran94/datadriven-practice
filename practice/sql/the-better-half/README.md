@@ -1,8 +1,8 @@
-# Split Metric Sums
+# The Better Half
 
-*One column, two totals.*
+*HR won't say how many quit*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/split_metric_sums)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_better_half)
 
 ## How it went
 
