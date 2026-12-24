@@ -1,8 +1,8 @@
-# Unsold Product Categories
+# Dead on the Shelf
 
-*Dead inventory inflating storage costs.*
+*One sale would have saved it*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/unsold_product_categories)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/dead_on_the_shelf)
 
 ## How it went
 

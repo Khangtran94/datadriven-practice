@@ -338,7 +338,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Turning Tide](./practice/sql/the-turning-tide) | SQL | Medium | 2026-08-26 |
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-08-26 |
 | [Repos with More Builds Than Commits](./practice/sql/repos-with-more-builds-than-commits) | SQL | Easy | 2026-08-26 |
-| [Unsold Product Categories](./practice/sql/unsold-product-categories) | SQL | Hard | 2026-08-26 |
+| [Dead on the Shelf](./practice/sql/dead-on-the-shelf) | SQL | Hard | 2026-08-26 |
 | [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-08-26 |
 | [Everyone Who Answered](./practice/sql/everyone-who-answered) | SQL | Hard | 2026-08-26 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
