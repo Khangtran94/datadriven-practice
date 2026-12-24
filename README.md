@@ -779,7 +779,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-07-02 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-07-02 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-07-02 |
-| [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-07-02 |
+| [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-07-02 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-06-30 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-06-30 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-06-30 |

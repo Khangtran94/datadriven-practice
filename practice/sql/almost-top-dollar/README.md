@@ -1,8 +1,8 @@
-# Second Highest Salary
+# Almost Top Dollar
 
-*Silver medal. Almost the top, but not quite.*
+*The biggest paycheck has a rival*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/second_highest_salary)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/almost_top_dollar)
 
 ## How it went
 
