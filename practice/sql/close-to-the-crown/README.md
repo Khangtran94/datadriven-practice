@@ -1,8 +1,8 @@
-# Top Batch Job Under Priority 1
+# Close to the Crown
 
-*Priority one. Top performer.*
+*The busiest jobs are done sharing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_batch_job_under_priority_1)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/close_to_the_crown)
 
 ## How it went
 
