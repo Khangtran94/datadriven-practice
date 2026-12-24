@@ -565,7 +565,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-07-14 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-07-14 |
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-07-14 |
-| [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-07-14 |
+| [Before We Disconnect](./practice/sql/before-we-disconnect) | SQL | Easy | 2026-07-14 |
 | [Missing Persons](./practice/sql/missing-persons) | SQL | Medium | 2026-07-14 |
 | [Persons of Interest](./practice/sql/persons-of-interest) | SQL | Easy | 2026-07-14 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-07-14 |

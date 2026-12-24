@@ -1,8 +1,8 @@
-# Monthly Active Users per Endpoint
+# Before We Disconnect
 
-*One endpoint, many users. Which ones showed up?*
+*We can't stay open for Kevin*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/monthly_active_users_per_endpoint)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_we_disconnect)
 
 ## How it went
 
