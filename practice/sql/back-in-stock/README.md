@@ -1,8 +1,8 @@
-# Top Products by Quantity Sold
+# Back in Stock
 
-*The bestsellers. By volume.*
+*Shoppers already picked next season*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_products_by_quantity_sold)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/back_in_stock)
 
 ## How it went
 
