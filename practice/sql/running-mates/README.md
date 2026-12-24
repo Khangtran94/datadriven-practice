@@ -1,8 +1,8 @@
-# Running Node Pairs
+# Running Mates
 
-*Two servers, same region, both alive.*
+*No server makes this list alone*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/running_node_pairs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/running_mates)
 
 ## How it went
 
