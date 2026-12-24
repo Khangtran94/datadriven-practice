@@ -1,8 +1,8 @@
-# Top Content by Watch Time
+# The Nameless Audience
 
-*Some content holds attention. Others get skipped.*
+*Strangers made this show look popular*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_content_by_watch_time)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_nameless_audience)
 
 ## How it went
 
