@@ -1,8 +1,8 @@
-# Messages Containing Keyword
+# Early Murmurs
 
-*Flagged terms in the messages.*
+*The chat knew we were slow*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/messages_containing_keyword)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/early_murmurs)
 
 ## How it went
 
