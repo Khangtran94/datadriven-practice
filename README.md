@@ -268,7 +268,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Life on the Edge](./practice/sql/life-on-the-edge) | SQL | Hard | 2026-09-07 |
 | [Where the Minutes Go](./practice/sql/where-the-minutes-go) | SQL | Hard | 2026-09-07 |
 | [The Usual Suspects](./practice/sql/the-usual-suspects) | SQL | Medium | 2026-09-07 |
-| [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-05 |
+| [Strange Cargo](./practice/python/strange-cargo) | Python | Easy | 2026-09-05 |
 | [Power Hungry](./practice/sql/power-hungry) | SQL | Medium | 2026-09-03 |
 | [Hungry for Opinions](./practice/python/hungry-for-opinions) | Python | Medium | 2026-09-03 |
 | [Out of Character](./practice/sql/out-of-character) | SQL | Hard | 2026-08-31 |
