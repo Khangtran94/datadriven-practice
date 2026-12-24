@@ -1,8 +1,8 @@
-# Pod CPU to Memory Ratio
+# Dead Weight
 
-*CPU versus memory. Resource efficiency.*
+*Crashed apps are still eating memory*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/pod_cpu_to_memory_ratio)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/dead_weight)
 
 ## How it went
 
