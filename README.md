@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-14 |
 | [The Letter Census](./practice/python/the-letter-census) | Python | Medium | 2026-12-14 |
 | [The Additive Chain](./practice/python/the-additive-chain) | Python | Easy | 2026-12-14 |
-| [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-14 |
+| [The Last to Arrive](./practice/python/the-last-to-arrive) | Python | Medium | 2026-12-14 |
 | [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/spark/everybody-wants-a-bigger-screen) | Spark | Medium | 2026-12-14 |
 | [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-12-08 |

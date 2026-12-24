@@ -1,8 +1,8 @@
-# Ordered Character Check
+# The Last to Arrive
 
-*Check if all As appear before all Bs.*
+*You get served once everyone's here*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/ordered_character_check)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_last_to_arrive)
 
 ## How it went
 
