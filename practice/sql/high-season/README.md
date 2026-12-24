@@ -1,8 +1,8 @@
-# Top 3 Revenue Months
+# High Season
 
-*The 3 best months on record.*
+*December thinks it already won*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_3_revenue_months)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_season)
 
 ## How it went
 
