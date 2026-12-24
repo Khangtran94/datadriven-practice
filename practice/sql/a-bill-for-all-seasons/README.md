@@ -1,8 +1,8 @@
-# Quarterly Peak Cloud Costs
+# A Bill for All Seasons
 
-*Every quarter has a peak bill.*
+*Cloud bills can catch spring fever*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/quarterly_peak_cloud_costs)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_bill_for_all_seasons)
 
 ## How it went
 

@@ -252,7 +252,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Zero-Retry Job Ratio by Priority](./practice/sql/zero-retry-job-ratio-by-priority) | SQL | Medium | 2026-09-07 |
 | [First Among Results](./practice/sql/first-among-results) | SQL | Hard | 2026-09-07 |
 | [The Comfortable Middle](./practice/sql/the-comfortable-middle) | SQL | Medium | 2026-09-07 |
-| [Quarterly Peak Cloud Costs](./practice/sql/quarterly-peak-cloud-costs) | SQL | Hard | 2026-09-07 |
+| [A Bill for All Seasons](./practice/sql/a-bill-for-all-seasons) | SQL | Hard | 2026-09-07 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-09-07 |
 | [Yesterday's Weather](./practice/sql/yesterday-s-weather) | SQL | Hard | 2026-09-07 |
 | [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-09-07 |
