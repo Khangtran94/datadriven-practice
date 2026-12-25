@@ -1,6 +1,6 @@
 # Where the Signal Drops
 
-*Every endpoint answers. Some just answer wrong. Find the ones dropping the most.*
+*Some endpoints fail for a living*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_signal_drops)
 
