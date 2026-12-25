@@ -1,6 +1,6 @@
 # The Page Turner
 
-*Nobody loads everything at once.*
+*It remembers where you left off*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_page_turner)
 
