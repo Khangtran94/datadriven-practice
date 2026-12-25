@@ -1,6 +1,6 @@
 # Brace for the Big One
 
-*Last year our warehouse survived four*
+*Average loads never burst a warehouse*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/brace_for_the_big_one)
 
