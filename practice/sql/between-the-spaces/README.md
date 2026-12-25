@@ -1,6 +1,6 @@
 # Between the Spaces
 
-*Every pause between words is a vote for length. Count them.*
+*Brevity has left the chat*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/between_the_spaces)
 
