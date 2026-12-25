@@ -1,6 +1,6 @@
 # The Last Mile
 
-*Order placed. Now track it to the door.*
+*The left shoe got here first*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_last_mile)
 
