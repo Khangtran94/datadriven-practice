@@ -1,6 +1,6 @@
 # The Crowd Pleaser
 
-*One value shows up more than all others combined.*
+*All its rivals combined still lose*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_crowd_pleaser)
 
