@@ -1,6 +1,6 @@
 # The Slow Creep
 
-*Every year the builds got heavier. Find where the minutes went.*
+*Remember when builds were quick*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_slow_creep)
 
