@@ -1,6 +1,6 @@
 # Tipping Points
 
-*A service's health is a story told in how it turns. Find every turn.*
+*Something broke between 2 health checks*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/tipping_points)
 
