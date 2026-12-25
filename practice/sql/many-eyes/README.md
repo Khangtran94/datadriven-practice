@@ -1,6 +1,6 @@
 # Many Eyes
 
-*Every codebase draws its own circle of watchers. Count who shows up.*
+*All those code reviews were Dave*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/many_eyes)
 
