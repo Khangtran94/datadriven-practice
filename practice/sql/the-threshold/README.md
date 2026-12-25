@@ -1,6 +1,6 @@
 # The Threshold
 
-*Every visit begins with three doors. Find the ones most often opened.*
+*First impressions last exactly three pages*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_threshold)
 
