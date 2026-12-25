@@ -1,6 +1,6 @@
 # Fresh Ink
 
-*Recent activity is the only activity that counts. Name the busiest hands.*
+*Engineers cannot leave this code alone*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/fresh_ink)
 
