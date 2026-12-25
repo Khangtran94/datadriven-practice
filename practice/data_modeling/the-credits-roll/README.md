@@ -1,6 +1,6 @@
 # The Credits Roll
 
-*Searchable from every angle. Design it so nothing gets lost.*
+*The director also plays the corpse*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_credits_roll)
 
