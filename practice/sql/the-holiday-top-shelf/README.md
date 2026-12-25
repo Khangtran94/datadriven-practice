@@ -1,6 +1,6 @@
 # The Holiday Top Shelf
 
-*Only five gadgets make the homepage*
+*Only 5 gadgets make the homepage*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_holiday_top_shelf)
 
