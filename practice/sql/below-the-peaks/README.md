@@ -1,6 +1,6 @@
 # Below the Peaks
 
-*The biggest bills catch every eye. The overspend hiding just beneath them does not.*
+*Big spenders hide behind bigger spenders*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/below_the_peaks)
 
