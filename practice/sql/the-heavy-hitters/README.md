@@ -1,6 +1,6 @@
 # The Heavy Hitters
 
-*Total sales tell the real story. Surface the products that carry the catalog.*
+*Most of this catalog is decoration*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heavy_hitters)
 
