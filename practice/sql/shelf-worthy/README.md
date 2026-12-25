@@ -1,6 +1,6 @@
 # Shelf Worthy
 
-*5 stars still need eight friends*
+*5 stars still need 8 friends*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/shelf_worthy)
 
