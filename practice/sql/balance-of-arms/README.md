@@ -1,6 +1,6 @@
 # Balance of Arms
 
-*Every test has two sides. Count who actually landed on each.*
+*50 50 was only the plan*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/balance_of_arms)
 
