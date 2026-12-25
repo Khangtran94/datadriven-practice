@@ -1,6 +1,6 @@
 # Every Line Counts
 
-*Every beep at the register. Coupons, returns, all of it.*
+*3 promotions claim the same shampoo*
 
 [Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/every_line_counts)
 
