@@ -1,6 +1,6 @@
 # Never Walk Alone
 
-*Every step is measured against the one before it.*
+*New means nothing until York arrives*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/never_walk_alone)
 
