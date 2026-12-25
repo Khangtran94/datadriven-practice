@@ -1,6 +1,6 @@
 # Twice, No More
 
-*Still on the shelf, and somebody came back for it exactly once more.*
+*The third buyer never showed up*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/twice_no_more)
 
