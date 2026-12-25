@@ -1,6 +1,6 @@
 # Fault Lines
 
-*Errors by day and region. Some areas are worse than they appear.*
+*It keeps crashing where you live*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/fault_lines)
 
