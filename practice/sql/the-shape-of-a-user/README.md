@@ -1,6 +1,6 @@
 # The Shape of a User
 
-*Every user leaves a trail of events. The report needs them lined up side by side.*
+*Just looking says plenty about you*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_shape_of_a_user)
 
