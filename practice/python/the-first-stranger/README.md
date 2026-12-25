@@ -1,6 +1,6 @@
 # The First Stranger
 
-*In a crowd, the unique ones stand out first.*
+*Everyone before him came back*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_first_stranger)
 
