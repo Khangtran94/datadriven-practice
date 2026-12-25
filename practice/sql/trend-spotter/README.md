@@ -1,6 +1,6 @@
 # Trend Spotter
 
-*What did they spend last time? Context changes everything.*
+*You spent less last time*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/trend_spotter)
 
