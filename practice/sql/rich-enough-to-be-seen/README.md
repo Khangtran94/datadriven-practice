@@ -1,6 +1,6 @@
 # Rich Enough to Be Seen
 
-*Five products will wake up famous*
+*5 products will wake up famous*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/rich_enough_to_be_seen)
 
