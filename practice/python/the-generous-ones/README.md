@@ -1,6 +1,6 @@
 # The Generous Ones
 
-*The generous ones are obvious.*
+*The top tipper never tipped big*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_generous_ones)
 
