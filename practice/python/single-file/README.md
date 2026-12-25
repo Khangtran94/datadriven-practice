@@ -1,6 +1,6 @@
 # Single File
 
-*However deep the nesting, every voice arrives in its own turn.*
+*Inside your feed hides another feed*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/single_file)
 
