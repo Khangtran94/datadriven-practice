@@ -1,6 +1,6 @@
 # The Slow Build
 
-*Month over month, the number grows. Track how the average moves with it.*
+*December is still paying for January*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_slow_build)
 
