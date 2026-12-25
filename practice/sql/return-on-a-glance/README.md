@@ -1,6 +1,6 @@
 # Return on a Glance
 
-*Every impression costs something. Find the campaigns earning it back.*
+*Your eyeballs have a going rate*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/return_on_a_glance)
 
