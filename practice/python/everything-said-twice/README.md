@@ -1,6 +1,6 @@
 # Everything Said Twice
 
-*Every word leaves a mark. Count who keeps coming back.*
+*Sorry came up more than love*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/everything_said_twice)
 
