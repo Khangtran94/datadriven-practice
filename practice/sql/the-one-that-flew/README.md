@@ -1,6 +1,6 @@
 # The One That Flew
 
-*The fastest build ever. When did it happen?*
+*Good luck beating that build time*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_one_that_flew)
 
