@@ -1,6 +1,6 @@
 # Personal Best
 
-*Reps, sets, streaks, and personal bests. Gym rats love their stats.*
+*Your warmup was once your max*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/personal_best)
 
