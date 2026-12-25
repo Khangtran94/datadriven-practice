@@ -1,6 +1,6 @@
 # Going Once
 
-*The hammer falls. Who bid the most?*
+*Scratch your nose and you own it*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/going_once)
 
