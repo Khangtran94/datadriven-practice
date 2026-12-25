@@ -1,6 +1,6 @@
 # Months in Motion
 
-*Engagement, counted one month at a time.*
+*Every year we splurge on schedule*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/months_in_motion)
 
