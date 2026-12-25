@@ -1,6 +1,6 @@
 # Top of the Bill
 
-*The cloud has two expensive habits*
+*The cloud has 2 expensive habits*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/top_of_the_bill)
 
