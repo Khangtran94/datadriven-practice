@@ -1,6 +1,6 @@
 # Bookends
 
-*The extremes of the user base.*
+*Our oldest member has never visited*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/bookends)
 
