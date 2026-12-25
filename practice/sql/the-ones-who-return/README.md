@@ -1,6 +1,6 @@
 # The Ones Who Return
 
-*One purchase is a trial. Two is a habit. Find how many members formed one.*
+*Our regulars can never move away*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_return)
 
