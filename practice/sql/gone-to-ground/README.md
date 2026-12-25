@@ -1,6 +1,6 @@
 # Gone to Ground
 
-*The control group held steady. Some of them slipped away. Find the ones who stopped answering.*
+*We changed nothing and they left*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/gone_to_ground)
 
