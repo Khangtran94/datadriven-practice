@@ -1,6 +1,6 @@
 # The Second Summit
 
-*Not the top of the mountain - just below it.*
+*Everest is the wrong mountain*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_second_summit)
 
