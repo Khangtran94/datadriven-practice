@@ -1,6 +1,6 @@
 # Running Hot
 
-*Three regions make our servers sweat*
+*3 regions make our servers sweat*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/running_hot)
 
