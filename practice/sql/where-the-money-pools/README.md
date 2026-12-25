@@ -1,6 +1,6 @@
 # Where the Money Pools
 
-*Top spenders in one region.*
+*The cloud over Oregon sends invoices*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_pools)
 
