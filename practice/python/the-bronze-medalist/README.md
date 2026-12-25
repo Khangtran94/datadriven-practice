@@ -1,6 +1,6 @@
 # The Bronze Medalist
 
-*Not first, not last - somewhere in the middle of the podium.*
+*Silver had the exact same score*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_bronze_medalist)
 
