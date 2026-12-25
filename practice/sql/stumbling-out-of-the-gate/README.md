@@ -1,6 +1,6 @@
 # Stumbling Out of the Gate
 
-*Version two also flunked its debut*
+*Version 2 also flunked its debut*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/stumbling_out_of_the_gate)
 
