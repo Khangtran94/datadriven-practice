@@ -1,6 +1,6 @@
 # Ghosts in the Campaign
 
-*The holiday sale campaign. How did it do?*
+*Who was watching the holiday ads*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/ghosts_in_the_campaign)
 
