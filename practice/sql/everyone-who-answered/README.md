@@ -1,6 +1,6 @@
 # Everyone Who Answered
 
-*Two of them were Kevin*
+*2 of them were Kevin*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/everyone_who_answered)
 
