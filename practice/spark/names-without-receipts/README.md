@@ -1,6 +1,6 @@
 # Names Without Receipts
 
-*Every account looks like a customer until you ask what it bought.*
+*They gave us everything but money*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/names_without_receipts)
 
