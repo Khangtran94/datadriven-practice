@@ -1,6 +1,6 @@
 # The Longest Wait
 
-*Fast calls are hiding a slow one*
+*Fast calls make the perfect hideout*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_longest_wait)
 
