@@ -1,6 +1,6 @@
 # Twice Over
 
-*Same model, trained twice.*
+*That AI never trained this much*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/twice_over)
 
