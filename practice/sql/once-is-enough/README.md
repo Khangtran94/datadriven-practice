@@ -1,6 +1,6 @@
 # Once Is Enough
 
-*200 footprints, only a handful of trails.*
+*Peru clicked twice for nothing*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/once_is_enough)
 
