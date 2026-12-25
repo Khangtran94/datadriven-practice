@@ -1,6 +1,6 @@
 # The Threshold
 
-*First impressions last exactly three pages*
+*First impressions last exactly 3 pages*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_threshold)
 
