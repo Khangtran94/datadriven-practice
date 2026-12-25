@@ -1,6 +1,6 @@
 # The Ones Who Hold Attention
 
-*Time on screen is the real vote. Find the creators earning it.*
+*Going viral never made anyone stay*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_who_hold_attention)
 
