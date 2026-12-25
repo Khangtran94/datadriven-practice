@@ -1,6 +1,6 @@
 # First Arrivals
 
-*Every customer has a first day. Find when the crowds showed up.*
+*Opening day had no regulars*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/first_arrivals)
 
