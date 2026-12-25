@@ -1,6 +1,6 @@
 # Hands Apart
 
-*Two hands. One gap. One number.*
+*At noon nothing came between them*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/hands_apart)
 
