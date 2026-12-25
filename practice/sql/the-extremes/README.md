@@ -1,6 +1,6 @@
 # The Extremes
 
-*Only the biggest and the smallest reach the executive review.*
+*Pennies and fortunes share a slide*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_extremes)
 
