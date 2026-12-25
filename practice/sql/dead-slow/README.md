@@ -1,6 +1,6 @@
 # Dead Slow
 
-*Engineers lose sleep over three endpoints*
+*Engineers lose sleep over 3 endpoints*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/dead_slow)
 
