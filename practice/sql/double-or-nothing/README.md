@@ -1,6 +1,6 @@
 # Double or Nothing
 
-*Same shelf, wildly different stickers. Spot the pricing gaps.*
+*The one beside it costs half*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/double_or_nothing)
 
