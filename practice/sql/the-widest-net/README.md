@@ -1,6 +1,6 @@
 # The Widest Net
 
-*Not the clicks. The crowd: how many people each campaign actually pulled in.*
+*All those ad clicks were Kevin*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_widest_net)
 
