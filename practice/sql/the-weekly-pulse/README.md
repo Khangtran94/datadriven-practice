@@ -1,6 +1,6 @@
 # The Weekly Pulse
 
-*Notifications by platform and day. When does the audience actually show up?*
+*The control group's phones kept buzzing*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weekly_pulse)
 
