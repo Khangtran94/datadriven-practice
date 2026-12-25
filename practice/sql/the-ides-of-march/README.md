@@ -1,6 +1,6 @@
 # The Ides of March
 
-*Every endpoint has one March it would rather forget.*
+*Nobody warned the API about spring*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ides_of_march)
 
