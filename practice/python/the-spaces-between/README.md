@@ -1,6 +1,6 @@
 # The Spaces Between
 
-*What happened to trip number five*
+*Officially trip 8 never took place*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_spaces_between)
 
