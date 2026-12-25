@@ -1,5 +1,7 @@
 # The Rate That Was
 
+*Halfway through the consultant got expensive*
+
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_rate_that_was)
 
 ## How it went
