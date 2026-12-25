@@ -1,6 +1,6 @@
 # Against the Current
 
-*Too big to load. Read what you can.*
+*The nightly flood arrives single file*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/against_the_current)
 
