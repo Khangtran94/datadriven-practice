@@ -1,6 +1,6 @@
 # The Prolific Few
 
-*A roster earns its names one piece at a time.*
+*Quitting after 3 was a mistake*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/the_prolific_few)
 
