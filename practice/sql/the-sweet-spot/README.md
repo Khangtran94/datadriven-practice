@@ -1,6 +1,6 @@
 # The Sweet Spot
 
-*Cheap and highly rated. A rare combination.*
+*Strangers rave about the cheap gadget*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_sweet_spot)
 
