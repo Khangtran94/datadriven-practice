@@ -1,6 +1,6 @@
 # The Loudest Caller
 
-*One account carries the traffic. Trace it back to everything it can touch.*
+*There are places it never calls*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_caller)
 
