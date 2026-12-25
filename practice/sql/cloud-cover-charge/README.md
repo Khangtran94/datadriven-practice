@@ -1,6 +1,6 @@
 # Cloud Cover Charge
 
-*Seeing three clouds gets expensive*
+*Seeing 3 clouds gets expensive*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/cloud_cover_charge)
 
