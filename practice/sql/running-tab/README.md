@@ -1,6 +1,6 @@
 # Running Tab
 
-*Every purchase adds to the total. Watch the tab grow.*
+*Dinner somehow made the breakfast bill*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/running_tab)
 
