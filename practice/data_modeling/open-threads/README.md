@@ -1,6 +1,6 @@
 # Open Threads
 
-*Every minute tracked. Every app accounted for.*
+*11 hours in Slack alarmed HR*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/open_threads)
 
