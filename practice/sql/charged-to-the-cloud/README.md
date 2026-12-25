@@ -1,6 +1,6 @@
 # Charged to the Cloud
 
-*Even the thrifty team has one whopper*
+*Every team has one embarrassing bill*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/charged_to_the_cloud)
 
