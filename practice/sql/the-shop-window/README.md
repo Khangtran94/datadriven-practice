@@ -1,6 +1,6 @@
 # The Shop Window
 
-*Toasters only have to beat toasters*
+*The other toasters will be jealous*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_shop_window)
 
