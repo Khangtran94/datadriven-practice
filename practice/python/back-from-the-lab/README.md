@@ -1,6 +1,6 @@
 # Back From the Lab
 
-*Open the report and stop there*
+*There are results inside your results*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/back_from_the_lab)
 
