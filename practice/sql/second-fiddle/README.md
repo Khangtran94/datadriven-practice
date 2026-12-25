@@ -1,6 +1,6 @@
 # Second Fiddle
 
-*The spotlight finds number one. The story is in what comes right after.*
+*First place goes home with nothing*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/second_fiddle)
 
