@@ -1,6 +1,6 @@
 # Where They Used to Live
 
-*They moved. The data stayed behind.*
+*Home depends on when you ask*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/where_they_used_to_live)
 
