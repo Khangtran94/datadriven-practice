@@ -1,6 +1,6 @@
 # The Fault Lines
 
-*Some account groups hit far more errors than others. Surface the ones that break most.*
+*The crashes are picking on someone*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_fault_lines)
 
