@@ -1,6 +1,6 @@
 # Where the Year Leans
 
-*Some teams file early, some file late. See which way each one tips.*
+*Half the year did the talking*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_year_leans)
 
