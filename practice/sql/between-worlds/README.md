@@ -1,6 +1,6 @@
 # Between Worlds
 
-*Your laptop knows about your phone*
+*Two screens are sharing one person*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/between_worlds)
 
