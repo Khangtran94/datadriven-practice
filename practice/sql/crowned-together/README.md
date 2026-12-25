@@ -1,6 +1,6 @@
 # Crowned Together
 
-*Some thrones seat more than one.*
+*Make room for another top customer*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/crowned_together)
 
