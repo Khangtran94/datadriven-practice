@@ -1,6 +1,6 @@
 # Three Clouds
 
-*AWS, GCP, Azure. Side by side.*
+*Two must answer for every charge*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/three_clouds)
 
