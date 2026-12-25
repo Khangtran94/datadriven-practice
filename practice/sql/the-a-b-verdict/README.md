@@ -1,6 +1,6 @@
 # The A/B Verdict
 
-*Variant A or Variant B. The conversion numbers pick the winner.*
+*The same test won and lost*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_a_b_verdict)
 
