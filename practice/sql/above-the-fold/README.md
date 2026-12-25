@@ -1,6 +1,6 @@
 # Above the Fold
 
-*Every click is a vote on the ranking. Score each search.*
+*Search loses points when you scroll*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/above_the_fold)
 
