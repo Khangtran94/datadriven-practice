@@ -1,6 +1,6 @@
 # The Customer Who Changed
 
-*She moved. She upgraded. She became someone new. The record has to keep up.*
+*Old receipts remember the old you*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_customer_who_changed)
 
