@@ -1,6 +1,6 @@
 # Both Sides of the Sale
 
-*Our buyer and seller are one person*
+*Sellers who shop get counted twice*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/both_sides_of_the_sale)
 
