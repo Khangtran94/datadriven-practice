@@ -1,6 +1,6 @@
 # Point of Entry
 
-*Everyone starts by looking. Count who came back to buy.*
+*They all said just browsing*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/point_of_entry)
 
