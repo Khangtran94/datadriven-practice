@@ -1,6 +1,6 @@
 # The Shadow Cleaner
 
-*Remove the repeats. No shortcuts.*
+*Only the first of you survives*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_shadow_cleaner)
 
