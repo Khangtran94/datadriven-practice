@@ -1,6 +1,6 @@
 # Still Climbing
 
-*Which services kept gaining month over month?*
+*The servers got a needier nurse*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/still_climbing)
 
