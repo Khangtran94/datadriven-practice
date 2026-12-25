@@ -1,6 +1,6 @@
 # Persons of Interest
 
-*Two coworkers should have typed less*
+*2 coworkers should have typed less*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/persons_of_interest)
 
