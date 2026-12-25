@@ -1,6 +1,6 @@
 # The Price of a Tap
 
-*The campaign fired thousands of pushes. Find what each open really cost.*
+*Being swiped away costs the same*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_price_of_a_tap)
 
