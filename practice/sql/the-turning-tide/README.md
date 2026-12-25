@@ -1,6 +1,6 @@
 # The Turning Tide
 
-*Half a year against half a year. Did the cloud bill go up or down?*
+*The clouds behaved until July*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_turning_tide)
 
