@@ -1,6 +1,6 @@
 # The Dominant Signal
 
-*Hottest items in the transaction log. Ties included.*
+*The sensor keeps bringing it up*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_dominant_signal)
 
