@@ -1,6 +1,6 @@
 # Every Door They Opened
 
-*Add up the hours, count the rooms they walked through.*
+*We know how long you stayed*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/every_door_they_opened)
 
