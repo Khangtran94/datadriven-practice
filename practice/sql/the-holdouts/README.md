@@ -1,6 +1,6 @@
 # The Holdouts
 
-*Subscribed. But never upgraded.*
+*We want back everyone we ghosted*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_holdouts)
 
