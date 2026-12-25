@@ -1,6 +1,6 @@
 # Second to One
 
-*Across every team, the pay figure that sits just shy of the summit.*
+*HR skipped the biggest paycheck*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/second_to_one)
 
