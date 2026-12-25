@@ -1,6 +1,6 @@
 # The Big Spenders
 
-*Spend fifty and nobody asks questions*
+*Spend 50 and nobody asks questions*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_big_spenders)
 
