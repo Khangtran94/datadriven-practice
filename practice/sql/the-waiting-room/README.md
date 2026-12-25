@@ -1,6 +1,6 @@
 # The Waiting Room
 
-*Signed up. Never verified. Never came back.*
+*The unverified slept right through March*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_waiting_room)
 
