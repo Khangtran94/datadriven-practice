@@ -1,6 +1,6 @@
 # The Regulars
 
-*Some users drift off after one visit. Find the ones who kept coming back.*
+*Anyone can show up twice*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_regulars)
 
