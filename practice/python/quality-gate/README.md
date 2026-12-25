@@ -1,6 +1,6 @@
 # Quality Gate
 
-*Not everything passes inspection.*
+*On this rig zero is trouble*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/quality_gate)
 
