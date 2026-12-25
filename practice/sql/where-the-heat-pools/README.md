@@ -1,6 +1,6 @@
 # Where the Heat Pools
 
-*Across the fleet, some regions run hotter than others.*
+*One region is cooking its servers*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_heat_pools)
 
