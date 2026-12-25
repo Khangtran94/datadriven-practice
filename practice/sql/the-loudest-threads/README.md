@@ -1,6 +1,6 @@
 # The Loudest Threads
 
-*The code reviews that started a debate.*
+*Looks good to me said nobody*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_threads)
 
