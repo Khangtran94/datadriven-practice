@@ -1,6 +1,6 @@
 # The Traffic Director
 
-*Spread the load evenly - nobody should be doing all the work.*
+*Nobody gets to pick their server*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_traffic_director)
 
