@@ -1,6 +1,6 @@
 # The Lion's Share
 
-*Every category claims its slice. Find out who really owns the table.*
+*Guess which aisle pays the rent*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_lion_s_share)
 
