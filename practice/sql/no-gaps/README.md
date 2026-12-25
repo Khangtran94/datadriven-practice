@@ -1,6 +1,6 @@
 # No Gaps
 
-*Zero blanks. A clean contact list.*
+*Whatever you left blank got answered*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/no_gaps)
 
