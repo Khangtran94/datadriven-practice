@@ -1,6 +1,6 @@
 # First Among Results
 
-*When queries run long, does the top hit still win?*
+*Typing more might mean scrolling less*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/first_among_results)
 
