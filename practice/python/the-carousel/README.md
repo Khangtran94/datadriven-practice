@@ -1,6 +1,6 @@
 # The Carousel
 
-*Keep moving, same ride.*
+*Nobody stays in front for long*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_carousel)
 
