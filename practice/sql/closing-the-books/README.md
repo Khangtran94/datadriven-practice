@@ -1,6 +1,6 @@
 # Closing the Books
 
-*April is done. Finance wants the number, and it isn't the one printed on the invoice line.*
+*April made more than it admits*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/closing_the_books)
 
