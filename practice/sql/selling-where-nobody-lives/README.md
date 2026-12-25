@@ -1,6 +1,6 @@
 # Selling Where Nobody Lives
 
-*Shipments land in regions our customer list has never heard of.*
+*Nowhere is having a great year*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/selling_where_nobody_lives)
 
