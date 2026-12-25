@@ -1,6 +1,6 @@
 # The Bonus Round
 
-*Consecutive matching dice rolls trigger a special scoring rule.*
+*Dice get rich by repeating themselves*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_bonus_round)
 
