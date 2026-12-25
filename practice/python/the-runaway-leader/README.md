@@ -1,6 +1,6 @@
 # The Runaway Leader
 
-*Noise scatters in every direction; the true reading is the one that keeps coming back.*
+*The truth is a repeat offender*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_runaway_leader)
 
