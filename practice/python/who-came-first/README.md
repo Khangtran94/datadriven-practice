@@ -1,6 +1,6 @@
 # Who Came First
 
-*The feed repeats itself. Keep each member only the first time it speaks.*
+*Coming back won't move you up*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/who_came_first)
 
