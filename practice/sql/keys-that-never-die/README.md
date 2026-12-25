@@ -1,6 +1,6 @@
 # Keys That Never Die
 
-*Some API keys have no expiry date at all. That should worry someone.*
+*Someone forgot the expiration date*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/keys_that_never_die)
 
