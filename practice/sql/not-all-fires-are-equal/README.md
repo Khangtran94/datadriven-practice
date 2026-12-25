@@ -1,6 +1,6 @@
 # Not All Fires Are Equal
 
-*The alert volume varies. So does what it means.*
+*Crying wolf now has severity levels*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/not_all_fires_are_equal)
 
