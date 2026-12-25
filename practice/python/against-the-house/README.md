@@ -1,6 +1,6 @@
 # Against the House
 
-*Five little fates land, and only the bold read them right.*
+*Lucky dice tend to look alike*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/against_the_house)
 
