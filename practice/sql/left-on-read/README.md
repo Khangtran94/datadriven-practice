@@ -1,6 +1,6 @@
 # Left on Read
 
-*Every campaign fights for the tap. Find the ones the field is leaving behind.*
+*Ignored notifications lose their allowance*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/left_on_read)
 
