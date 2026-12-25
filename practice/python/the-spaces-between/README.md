@@ -1,6 +1,6 @@
 # The Spaces Between
 
-*Every voided trip leaves a hole in the sequence. Find the one that matters.*
+*What happened to trip number five*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_spaces_between)
 
