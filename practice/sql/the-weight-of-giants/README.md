@@ -1,6 +1,6 @@
 # The Weight of Giants
 
-*In every sky, only two hold the throne.*
+*Somebody made the cloud this expensive*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_giants)
 
