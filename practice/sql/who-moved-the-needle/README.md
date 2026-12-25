@@ -1,6 +1,6 @@
 # Who Moved the Needle
 
-*In every experiment, a handful of users carry the result. Find them.*
+*The top ten needs more chairs*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/who_moved_the_needle)
 
