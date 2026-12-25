@@ -1,6 +1,6 @@
 # Workers of Their Own
 
-*Three jobs are done sharing workers*
+*3 jobs are done sharing workers*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/workers_of_their_own)
 
