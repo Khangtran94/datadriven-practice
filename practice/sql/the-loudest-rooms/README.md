@@ -1,6 +1,6 @@
 # The Loudest Rooms
 
-*Every channel has an audience. Find where it is biggest.*
+*Say it again for the sponsors*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_rooms)
 
