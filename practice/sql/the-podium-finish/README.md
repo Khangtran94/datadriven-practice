@@ -1,6 +1,6 @@
 # The Podium Finish
 
-*Every category gets a podium with room for only 2.*
+*No aisle has room for bronze*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_podium_finish)
 
