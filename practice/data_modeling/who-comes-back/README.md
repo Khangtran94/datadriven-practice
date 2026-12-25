@@ -1,5 +1,7 @@
 # Who Comes Back
 
+*They signed up for one video*
+
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/who_comes_back)
 
 ## How it went
