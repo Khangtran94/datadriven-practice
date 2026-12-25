@@ -1,6 +1,6 @@
 # The Shape of the Year
 
-*Revenue has a rhythm. Trace it, month by month.*
+*Busy months can still be broke*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_shape_of_the_year)
 
