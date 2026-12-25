@@ -1,6 +1,6 @@
 # Losing Altitude
 
-*Two months apart, the same campaigns. Find the ones that slipped.*
+*These ads peaked before July*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/losing_altitude)
 
