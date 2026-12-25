@@ -1,5 +1,7 @@
 # The Slow Yes
 
+*You ignored that ad until Thursday*
+
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_slow_yes)
 
 ## How it went
