@@ -1,6 +1,6 @@
 # Lines on the Map
 
-*Every region keeps its own ledger. The totals set the order.*
+*We are expanding but not everywhere*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/lines_on_the_map)
 
