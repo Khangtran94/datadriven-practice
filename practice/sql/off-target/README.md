@@ -1,6 +1,6 @@
 # Off Target
 
-*Most models are fine. The bottom 10% are not.*
+*A perfect score still misses*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/off_target)
 
