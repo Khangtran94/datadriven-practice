@@ -1,6 +1,6 @@
 # Deal Flow
 
-*Sellers want buyers. Buyers want deals.*
+*Some neighborhoods only get window shoppers*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/deal_flow)
 
