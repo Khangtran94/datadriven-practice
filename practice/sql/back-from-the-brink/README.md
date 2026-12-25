@@ -1,6 +1,6 @@
 # Back From the Brink
 
-*Roll it back, then nail the next one.*
+*Redemption gets exactly one deploy*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/back_from_the_brink)
 
