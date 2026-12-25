@@ -1,6 +1,6 @@
 # Early Warnings
 
-*We stopped listening after three alarms*
+*We stopped listening after 3 alarms*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/early_warnings)
 
