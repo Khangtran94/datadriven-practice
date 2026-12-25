@@ -1,6 +1,6 @@
 # First Contact
 
-*Every user's first hello to an endpoint. Timed.*
+*The servers are shy around strangers*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/first_contact)
 
