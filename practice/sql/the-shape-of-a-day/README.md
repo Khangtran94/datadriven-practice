@@ -1,6 +1,6 @@
 # The Shape of a Day
 
-*Traffic has a rhythm across the hours. Find where it runs busiest.*
+*Servers can sleep until rush hour*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_shape_of_a_day)
 
