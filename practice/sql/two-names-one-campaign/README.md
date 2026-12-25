@@ -1,6 +1,6 @@
 # Two Names, One Campaign
 
-*The ad team and the push team never agreed on naming. Find where they secretly meant the same thing.*
+*Two teams launched the same summer*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/two_names_one_campaign)
 
