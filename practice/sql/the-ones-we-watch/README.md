@@ -1,6 +1,6 @@
 # The Ones We Watch
 
-*Only the services still under watch count. Rank them by where the errors gather.*
+*Servers with no alarm scream alone*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_we_watch)
 
