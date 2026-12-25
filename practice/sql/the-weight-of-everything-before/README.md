@@ -1,6 +1,6 @@
 # The Weight of Everything Before
 
-*Every purchase carries the ones that came before it. Trace the climb.*
+*This receipt remembers all your others*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_everything_before)
 
