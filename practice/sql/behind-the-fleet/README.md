@@ -1,6 +1,6 @@
 # Behind the Fleet
 
-*Every machine keeps its own pace. Find the ones falling short of the average.*
+*Not every server can keep up*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/behind_the_fleet)
 
