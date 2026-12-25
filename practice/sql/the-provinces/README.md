@@ -1,6 +1,6 @@
 # The Provinces
 
-*The home office isn't the whole story. Find the zones carrying the rest.*
+*America is sitting this one out*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_provinces)
 
