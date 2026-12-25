@@ -1,6 +1,6 @@
 # By What They Answer To
 
-*Every name reports to its first letter. Sort the roll call as it comes in.*
+*Strangers become family by first initial*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/by_what_they_answer_to)
 
