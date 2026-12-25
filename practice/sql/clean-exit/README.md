@@ -1,6 +1,6 @@
 # Clean Exit
 
-*Priority one. Only some of them made it to the end.*
+*Shouted or whispered done is done*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/clean_exit)
 
