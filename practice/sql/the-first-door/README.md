@@ -1,6 +1,6 @@
 # The First Door
 
-*The first interaction matters most. Or does it?*
+*Before the habit came one tap*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_first_door)
 
