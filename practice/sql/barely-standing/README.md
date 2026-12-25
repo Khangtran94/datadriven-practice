@@ -1,6 +1,6 @@
 # Barely Standing
 
-*Our shakiest services chase two leaders*
+*Our shakiest services chase 2 leaders*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/barely_standing)
 
