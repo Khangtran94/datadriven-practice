@@ -1,6 +1,6 @@
 # No Hands on Deck
 
-*Three branches are building without us*
+*3 branches are building without us*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/no_hands_on_deck)
 
