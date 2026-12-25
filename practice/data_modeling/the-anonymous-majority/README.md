@@ -1,6 +1,6 @@
 # The Anonymous Majority
 
-*Millions of clicks, mostly anonymous.*
+*Hardly any shopper leaves a name*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_anonymous_majority)
 
