@@ -1,6 +1,6 @@
 # The Premium Shelf
 
-*The catalog's high end, weighed one unit at a time.*
+*99 dollars won't cut it*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_premium_shelf)
 
