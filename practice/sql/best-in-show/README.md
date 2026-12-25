@@ -1,6 +1,6 @@
 # Best in Show
 
-*Every department has a peak. Name it, once each.*
+*The same champion got entered twice*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/best_in_show)
 
