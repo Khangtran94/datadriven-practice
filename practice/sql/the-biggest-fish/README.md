@@ -1,6 +1,6 @@
 # The Biggest Fish
 
-*In every aisle, one customer outspends the rest. Find them.*
+*Somebody outspent you in every aisle*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_biggest_fish)
 
