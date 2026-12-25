@@ -1,6 +1,6 @@
 # Still on the Shelf
 
-*A listing is a promise. Find the ones the stockroom can keep.*
+*Please let one laptop be real*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/still_on_the_shelf)
 
