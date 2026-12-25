@@ -1,6 +1,6 @@
 # The Table That Lies
 
-*Every query comes out wrong. The data is all there.*
+*It counts her once per dress*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_table_that_lies)
 
