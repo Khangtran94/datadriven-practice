@@ -1,6 +1,6 @@
 # The Weak Link
 
-*Build failures happen. Which repos break the most?*
+*Good builds die in this repo*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weak_link)
 
