@@ -1,6 +1,6 @@
 # The Endless Thread
 
-*Follows, likes, replies to replies. It never stops.*
+*Your newest follower already follows you*
 
 [Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_endless_thread)
 
