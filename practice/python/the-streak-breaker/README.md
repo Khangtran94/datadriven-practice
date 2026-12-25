@@ -1,6 +1,6 @@
 # The Streak Breaker
 
-*It has a problem with repetition.*
+*I heard you the first time*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_streak_breaker)
 
