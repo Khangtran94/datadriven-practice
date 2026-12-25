@@ -1,6 +1,6 @@
 # Presence vs. Participation
 
-*Being in the region and being active are two very different things.*
+*Not every server came to work*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/presence_vs_participation)
 
