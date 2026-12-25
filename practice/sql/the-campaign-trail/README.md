@@ -1,6 +1,6 @@
 # The Campaign Trail
 
-*Impressions are vanity. Conversions are sanity.*
+*These ads are running for money*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_campaign_trail)
 
