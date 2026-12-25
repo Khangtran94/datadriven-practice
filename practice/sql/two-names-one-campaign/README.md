@@ -1,6 +1,6 @@
 # Two Names, One Campaign
 
-*Two teams launched the same summer*
+*2 teams launched the same summer*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/two_names_one_campaign)
 
