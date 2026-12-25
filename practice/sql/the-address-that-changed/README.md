@@ -1,6 +1,6 @@
 # The Address That Changed
 
-*Addresses change. History must not be erased.*
+*Home was 4 addresses ago*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_address_that_changed)
 
