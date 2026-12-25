@@ -1,6 +1,6 @@
 # The Ones Who Clicked
 
-*Every signup cohort runs its searches. Find the years that turned queries into clicks.*
+*Just looking drags your class down*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_clicked)
 
