@@ -1,6 +1,6 @@
 # The Long Afternoon
 
-*You should have asked before three*
+*Rush hour came for the internet*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_afternoon)
 
