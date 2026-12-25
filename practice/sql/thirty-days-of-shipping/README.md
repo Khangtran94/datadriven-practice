@@ -1,6 +1,6 @@
 # Thirty Days of Shipping
 
-*A month in the life of an engineering team, counted one deploy at a time.*
+*Some of these launches are reruns*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/thirty_days_of_shipping)
 
