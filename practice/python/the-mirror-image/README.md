@@ -1,6 +1,6 @@
 # The Mirror Image
 
-*Flip the tape backwards - start from the end.*
+*The dog came back as God*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_mirror_image)
 
