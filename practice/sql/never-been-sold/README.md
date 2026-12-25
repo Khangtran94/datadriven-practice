@@ -1,6 +1,6 @@
 # Never Been Sold
 
-*They signed up and bought nothing*
+*The window shoppers left their names*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/never_been_sold)
 
