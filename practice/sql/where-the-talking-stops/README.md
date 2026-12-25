@@ -1,6 +1,6 @@
 # Where the Talking Stops
 
-*Which channels are ghost towns?*
+*One reply saves the whole channel*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_talking_stops)
 
