@@ -1,6 +1,6 @@
 # Quiet Failures
 
-*Some services land every release; others only look like they do. Find the ones production can't count on.*
+*Release day has its usual suspects*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/quiet_failures)
 
