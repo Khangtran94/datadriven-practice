@@ -1,6 +1,6 @@
 # Age of Discovery
 
-*Every generation searches differently. See who finds what they came for.*
+*Grandma may find the sneakers first*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/age_of_discovery)
 
