@@ -1,6 +1,6 @@
 # Looks Good to Me
 
-*Reviewers without a merge go missing*
+*He approved everything and nothing shipped*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/looks_good_to_me)
 
