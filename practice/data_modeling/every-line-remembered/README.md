@@ -1,6 +1,6 @@
 # Every Line Remembered
 
-*Customers move, products relaunch, and some stores have no address. Reshape the tables so nothing gets forgotten.*
+*Her moving van took last year*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/every_line_remembered)
 
