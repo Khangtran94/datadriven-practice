@@ -1,6 +1,6 @@
 # The Pay Ladder
 
-*Climb the ladder the hard way. No shortcuts allowed.*
+*Half the office shares one rung*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_pay_ladder)
 
