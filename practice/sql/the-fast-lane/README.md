@@ -1,6 +1,6 @@
 # The Fast Lane
 
-*Only the quick runs make the cut. Measure what they move.*
+*Finish in 45 minutes or walk*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_fast_lane)
 
