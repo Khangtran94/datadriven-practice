@@ -1,6 +1,6 @@
 # The Path Not Taken
 
-*Some found the new path without ever walking the old one.*
+*They walked past the classic editor*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_path_not_taken)
 
