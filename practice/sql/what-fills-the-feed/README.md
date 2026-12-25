@@ -1,6 +1,6 @@
 # What Fills the Feed
 
-*Every slot in the catalog is a bet. See which format keeps winning it.*
+*Drafts do not get a vote*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/what_fills_the_feed)
 
