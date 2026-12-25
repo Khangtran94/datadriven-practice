@@ -1,6 +1,6 @@
 # Are We There Yet
 
-*Check back in ten percent*
+*Check back in 10 percent*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/are_we_there_yet)
 
