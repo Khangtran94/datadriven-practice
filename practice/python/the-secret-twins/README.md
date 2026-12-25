@@ -1,6 +1,6 @@
 # The Secret Twins
 
-*Same letters, different disguises.*
+*Santa never mentions his brother Satan*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_secret_twins)
 
