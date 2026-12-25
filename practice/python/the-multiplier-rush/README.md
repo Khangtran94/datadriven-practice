@@ -1,6 +1,6 @@
 # The Multiplier Rush
 
-*Two wrongs make it louder*
+*2 wrongs make it louder*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_multiplier_rush)
 
