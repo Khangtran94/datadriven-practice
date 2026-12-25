@@ -1,6 +1,6 @@
 # The Quiet Alarms
 
-*Low severity. High volume. Worth a look.*
+*A year this calm looks suspicious*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_alarms)
 
