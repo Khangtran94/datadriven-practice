@@ -1,6 +1,6 @@
 # The Ones Still Listening
 
-*A buzz only counts when someone who is still around answers it.*
+*Unsent notifications get ignored too*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_still_listening)
 
