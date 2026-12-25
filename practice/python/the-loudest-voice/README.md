@@ -1,6 +1,6 @@
 # The Loudest Voice
 
-*One event type is drowning out the rest. Find it.*
+*The other alarms demand a recount*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_voice)
 
