@@ -1,6 +1,6 @@
 # Higher Ground
 
-*Somewhere the ground stops climbing.*
+*Just be taller than the neighbors*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/higher_ground)
 
