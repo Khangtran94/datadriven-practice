@@ -1,6 +1,6 @@
 # The Long Watch
 
-*Some formats hold you longer than others. Measure which ones.*
+*Nobody ever timed the articles*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_watch)
 
