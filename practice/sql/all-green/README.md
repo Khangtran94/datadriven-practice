@@ -1,6 +1,6 @@
 # All Green
 
-*We left out the failed builds*
+*Failed builds don't get a vote*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/all_green)
 
