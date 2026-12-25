@@ -1,6 +1,6 @@
 # Where The Lights Stay On
 
-*Every region promises reliability. See which ones keep it.*
+*Outages have a favorite region*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_lights_stay_on)
 
