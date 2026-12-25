@@ -1,6 +1,6 @@
 # Every Trace
 
-*It is in there somewhere. Where exactly?*
+*This number has been here before*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/every_trace)
 
