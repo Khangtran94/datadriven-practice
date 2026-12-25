@@ -1,6 +1,6 @@
 # The No-Show
 
-*Every reserved seat ends one of five ways. Build the model that can tell them apart.*
+*The full class has empty bikes*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_no_show)
 
