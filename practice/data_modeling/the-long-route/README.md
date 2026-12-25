@@ -1,6 +1,6 @@
 # The Long Route
 
-*A package splits, reroutes, and (maybe) arrives.*
+*Blame the delivery driver last*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_long_route)
 
