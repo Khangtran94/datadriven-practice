@@ -1,6 +1,6 @@
 # What the Shelf Never Sold
 
-*Some products never moved a single unit. They still belong on the report.*
+*Even the duds get called*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/what_the_shelf_never_sold)
 
