@@ -1,6 +1,6 @@
 # First Among Many
 
-*Each segment has a favorite category.*
+*Shoppers like you keep buying this*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/first_among_many)
 
