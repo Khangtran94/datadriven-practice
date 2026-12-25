@@ -1,6 +1,6 @@
 # The Green Light
 
-*Success hides behind a dozen spellings. Find who actually shipped.*
+*Someone is holding up the release*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_green_light)
 
