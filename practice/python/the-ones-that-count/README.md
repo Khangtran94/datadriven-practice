@@ -1,6 +1,6 @@
 # The Ones That Count
 
-*Not every minute counts. Add up the ones that do.*
+*Some sweat is off the record*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_ones_that_count)
 
