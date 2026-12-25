@@ -1,6 +1,6 @@
 # The Comfortable Middle
 
-*Above average but not extreme.*
+*The fourth biggest spender looks innocent*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_comfortable_middle)
 
