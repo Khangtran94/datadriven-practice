@@ -1,6 +1,6 @@
 # Scene of the Sale
 
-*Every purchase leaves five clues*
+*Every purchase leaves 5 clues*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/scene_of_the_sale)
 
