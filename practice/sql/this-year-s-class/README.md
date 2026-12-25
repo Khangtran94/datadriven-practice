@@ -1,6 +1,6 @@
 # This Year's Class
 
-*The cohort is in. Time to count who made it through the door.*
+*Signing up December 31 still counts*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/this_year_s_class)
 
