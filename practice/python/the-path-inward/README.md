@@ -1,6 +1,6 @@
 # The Path Inward
 
-*Every setting hides a few levels down. Follow the route, or come back empty.*
+*The config ended before the directions*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_path_inward)
 
