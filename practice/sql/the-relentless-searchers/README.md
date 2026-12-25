@@ -1,6 +1,6 @@
 # The Relentless Searchers
 
-*Most users look once and leave. A few never stop looking.*
+*Even obsession needs a tiebreaker*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_relentless_searchers)
 
