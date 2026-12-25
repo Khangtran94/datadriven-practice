@@ -1,6 +1,6 @@
 # Footprints in the Feed
 
-*Every trade left a footprint.*
+*Wall Street treads heavier some days*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/footprints_in_the_feed)
 
