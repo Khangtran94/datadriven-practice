@@ -1,6 +1,6 @@
 # Seen or Ignored
 
-*A send is only half the story. Find where the taps actually land.*
+*Phones ignore us under fake names*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/seen_or_ignored)
 
