@@ -1,6 +1,6 @@
 # After the Cutoff
 
-*The calendar turned but prod kept moving. See which services never stopped shipping.*
+*Nobody ships gently after a freeze*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/after_the_cutoff)
 
