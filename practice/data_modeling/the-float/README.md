@@ -1,5 +1,7 @@
 # The Float
 
+*The swipe was only a guess*
+
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/the_float)
 
 ## How it went
