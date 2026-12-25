@@ -1,6 +1,6 @@
 # Above the Curve
 
-*Spenders who break from the pack.*
+*Average shoppers never hear about this*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/above_the_curve)
 
