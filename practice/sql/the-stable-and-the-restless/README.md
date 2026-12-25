@@ -1,6 +1,6 @@
 # The Stable and the Restless
 
-*Some pods never restart. That could mean anything.*
+*Never restarted could still mean dead*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_stable_and_the_restless)
 
