@@ -1,6 +1,6 @@
 # Bought and Kept
 
-*Returning customers come in two kinds*
+*Returning customers come in 2 kinds*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/bought_and_kept)
 
