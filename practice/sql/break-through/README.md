@@ -1,6 +1,6 @@
 # Break Through
 
-*A click is the only vote that counts.*
+*Ads get clicked or get cut*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/break_through)
 
