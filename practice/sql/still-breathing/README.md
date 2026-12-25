@@ -1,6 +1,6 @@
 # Still Breathing
 
-*One specific day. Which tokens were still alive?*
+*Only dead keys survived the leak*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/still_breathing)
 
