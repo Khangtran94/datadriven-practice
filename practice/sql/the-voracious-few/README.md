@@ -1,6 +1,6 @@
 # The Voracious Few
 
-*Some customers buy a book. A few clear the shelf.*
+*These 2 need a bigger bookcase*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_voracious_few)
 
