@@ -1,6 +1,6 @@
 # Yesterday's Weather
 
-*The forecast was off. By how much?*
+*Last month's bill makes terrible promises*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/yesterday_s_weather)
 
