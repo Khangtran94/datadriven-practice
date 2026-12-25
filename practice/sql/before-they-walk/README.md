@@ -1,6 +1,6 @@
 # Before They Walk
 
-*A few names carry the whole ledger. Reach them first, before someone else does.*
+*Ten goodbyes would empty the register*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/before_they_walk)
 
