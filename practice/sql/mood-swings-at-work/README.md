@@ -1,6 +1,6 @@
 # Mood Swings at Work
 
-*HR is ranking departments by drama*
+*HR found our most dramatic department*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/mood_swings_at_work)
 
