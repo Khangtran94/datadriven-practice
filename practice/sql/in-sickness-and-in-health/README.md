@@ -1,6 +1,6 @@
 # In Sickness and in Health
 
-*Each error marries all its checkups*
+*The vows never mentioned server errors*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/in_sickness_and_in_health)
 
