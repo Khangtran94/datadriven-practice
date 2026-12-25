@@ -1,6 +1,6 @@
 # The Original Keeper
 
-*Clean up duplicate events without losing the timeline.*
+*Pray your twin is running late*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_original_keeper)
 
