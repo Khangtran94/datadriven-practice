@@ -1,6 +1,6 @@
 # Did We Actually Make Money?
 
-*Cancelled deals don't count. The rest shows where the money really came from.*
+*Some regions were celebrating cancelled orders*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/did_we_actually_make_money)
 
