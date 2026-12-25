@@ -1,6 +1,6 @@
 # The Balance Always Reconciles
 
-*Money out, payments back. The balance has to be exact.*
+*Your debt kept all the receipts*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_balance_always_reconciles)
 
