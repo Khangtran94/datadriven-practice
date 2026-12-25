@@ -1,6 +1,6 @@
 # Follow the Money
 
-*Every dollar leaves a trail. Find the accounts moving the most of it.*
+*One account moved more than anyone*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/follow_the_money)
 
