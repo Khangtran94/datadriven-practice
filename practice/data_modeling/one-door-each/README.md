@@ -1,6 +1,6 @@
 # One Door Each
 
-*Every user picks a lane and stays in it. Model the world so the numbers stay honest.*
+*You'll never see the other version*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/one_door_each)
 
