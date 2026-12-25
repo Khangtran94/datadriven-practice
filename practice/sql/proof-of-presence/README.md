@@ -1,6 +1,6 @@
 # Proof of Presence
 
-*Two-factor sent. How many confirmed?*
+*Tap yes if it's really you*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/proof_of_presence)
 
