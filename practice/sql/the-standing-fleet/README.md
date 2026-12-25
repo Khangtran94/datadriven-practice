@@ -1,6 +1,6 @@
 # The Standing Fleet
 
-*Some hosts wear many hats. Count the machines, not the mentions.*
+*That broken machine was counted twice*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_standing_fleet)
 
