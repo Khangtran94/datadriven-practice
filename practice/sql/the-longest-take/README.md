@@ -1,6 +1,6 @@
 # The Longest Take
 
-*The content that held the number-one spot.*
+*Even the classics ended sooner*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_longest_take)
 
