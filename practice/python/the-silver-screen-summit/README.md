@@ -1,6 +1,6 @@
 # The Silver Screen Summit
 
-*Box office totals decide who makes the top of the marquee.*
+*Your favorite actor missed the cut*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_silver_screen_summit)
 
