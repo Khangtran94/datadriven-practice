@@ -1,6 +1,6 @@
 # The Loudest in the Room
 
-*Two strangers keep trying your password*
+*2 strangers keep trying your password*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_in_the_room)
 
