@@ -1,6 +1,6 @@
 # All Told
 
-*Every shift leaves a number behind. Total the fleet.*
+*No single server saw it all*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/all_told)
 
