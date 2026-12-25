@@ -1,6 +1,6 @@
 # Read Both Ways
 
-*Placeholders hide in plain sight. The symmetric ones give themselves away.*
+*The fake IDs work backwards too*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/read_both_ways)
 
