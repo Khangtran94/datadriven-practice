@@ -1,6 +1,6 @@
 # Name Recognition
 
-*The name tells you what it is. Mostly.*
+*Your name picked your job*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/name_recognition)
 
