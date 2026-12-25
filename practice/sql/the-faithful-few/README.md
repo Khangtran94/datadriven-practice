@@ -1,6 +1,6 @@
 # The Faithful Few
 
-*Loyal to one platform only.*
+*Your laptop knows about your phone*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_faithful_few)
 
