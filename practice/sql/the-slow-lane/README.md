@@ -1,6 +1,6 @@
 # The Slow Lane
 
-*Peak API load. The slow endpoints.*
+*One March request is still loading*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_slow_lane)
 
