@@ -1,6 +1,6 @@
 # Where the Heat Gathers
 
-*3 regions are close to maxed out*
+*Servers sweat harder in some places*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_heat_gathers)
 
