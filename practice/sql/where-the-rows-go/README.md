@@ -1,6 +1,6 @@
 # Where The Rows Go
 
-*Every run loses a little on the way. Measure what makes it through.*
+*More went in than came out*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_rows_go)
 
