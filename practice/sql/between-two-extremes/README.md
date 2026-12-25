@@ -1,6 +1,6 @@
 # Between Two Extremes
 
-*Ignore the loudest and the quietest. The truth lives in the middle.*
+*The fastest call gets disqualified too*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/between_two_extremes)
 
