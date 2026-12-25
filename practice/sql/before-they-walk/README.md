@@ -1,6 +1,6 @@
 # Before They Walk
 
-*Ten goodbyes would empty the register*
+*10 goodbyes would empty the register*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/before_they_walk)
 
