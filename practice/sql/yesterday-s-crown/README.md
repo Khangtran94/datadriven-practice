@@ -1,6 +1,6 @@
 # Yesterday's Crown
 
-*Every dawn inherits the spending of the day before.*
+*One cloud service outspent them all*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/yesterday_s_crown)
 
