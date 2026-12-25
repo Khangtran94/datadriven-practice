@@ -1,6 +1,6 @@
 # Bargain Bin
 
-*Floor prices. Right before the vendor call.*
+*Empty shelves still name their price*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/bargain_bin)
 
