@@ -1,6 +1,6 @@
 # Below the Line
 
-*Low severity. High volume.*
+*Someone decided these warnings could wait*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/below_the_line)
 
