@@ -1,6 +1,6 @@
 # Still in the Room
 
-*Some stays never ended. See how many active accounts are still inside.*
+*Everyone who left signed out*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/still_in_the_room)
 
