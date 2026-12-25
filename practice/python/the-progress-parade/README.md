@@ -1,6 +1,6 @@
 # The Progress Parade
 
-*Just tell them how far along you are.*
+*They threw confetti at ten percent*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_progress_parade)
 
