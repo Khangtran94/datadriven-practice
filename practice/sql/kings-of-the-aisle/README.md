@@ -1,6 +1,6 @@
 # Kings of the Aisle
 
-*Every category crowns exactly one winner. Go find them.*
+*Each shelf has room for one throne*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/kings_of_the_aisle)
 
