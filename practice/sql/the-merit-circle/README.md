@@ -1,6 +1,6 @@
 # The Merit Circle
 
-*10 seats at the bottom, and the ratings decide who sits.*
+*Membership requires terrible reviews*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_merit_circle)
 
