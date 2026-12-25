@@ -1,6 +1,6 @@
 # In the Longest Shadow
 
-*One video makes everything else look short*
+*Even the podcasts look short now*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/in_the_longest_shadow)
 
