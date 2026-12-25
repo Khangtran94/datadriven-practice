@@ -1,6 +1,6 @@
 # The Space Between
 
-*The time between events is the tell.*
+*Your pauses are being timed*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_space_between)
 
