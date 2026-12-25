@@ -1,6 +1,6 @@
 # Once and Only Once
 
-*Repeated readings are noise. The value seen a single time is the signal.*
+*The scariest slowdown never came back*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/once_and_only_once)
 
