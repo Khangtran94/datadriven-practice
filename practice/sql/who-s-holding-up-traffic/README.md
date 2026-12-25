@@ -1,6 +1,6 @@
 # Who's Holding Up Traffic
 
-*Some endpoints carry the product. Others are barely touched.*
+*Rate limits just got personal*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/who_s_holding_up_traffic)
 
