@@ -1,6 +1,6 @@
 # The Solo Act
 
-*One-and-done values only.*
+*Twins need not audition*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_solo_act)
 
