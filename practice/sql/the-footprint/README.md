@@ -1,6 +1,6 @@
 # The Footprint
 
-*Some regions carry more of the fleet than others. Show how it is spread.*
+*Our servers have a favorite coast*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_footprint)
 
