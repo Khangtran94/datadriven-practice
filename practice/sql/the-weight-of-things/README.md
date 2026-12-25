@@ -1,6 +1,6 @@
 # The Weight of Things
 
-*Every category claims part of the year. Find where it gathers.*
+*We sold things that never existed*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_things)
 
