@@ -1,6 +1,6 @@
 # Buried Digits
 
-*The version number is buried in the log.*
+*Version numbers are not numbers yet*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/buried_digits)
 
