@@ -1,6 +1,6 @@
 # Heavy Hitters
 
-*Some repos never sleep.*
+*Our fattest repos are still eating*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/heavy_hitters)
 
