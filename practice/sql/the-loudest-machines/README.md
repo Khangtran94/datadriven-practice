@@ -1,6 +1,6 @@
 # The Loudest Machines
 
-*Every server keeps a diary. Find the ones that never stop writing.*
+*Our servers spent 2026 oversharing*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_machines)
 
