@@ -1,6 +1,6 @@
 # Where the Noise Lives
 
-*Some days are noisier than others.*
+*Servers have a least favorite weekday*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_noise_lives)
 
