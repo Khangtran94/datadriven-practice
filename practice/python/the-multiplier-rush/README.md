@@ -1,6 +1,6 @@
 # The Multiplier Rush
 
-*Negatives cancel negatives - but only if you keep both in view.*
+*Two wrongs make it louder*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_multiplier_rush)
 
