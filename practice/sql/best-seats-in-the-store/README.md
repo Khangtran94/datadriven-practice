@@ -1,6 +1,6 @@
 # Best Seats in the Store
 
-*Every aisle gets only five*
+*Sixth place sits in the back*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/best_seats_in_the_store)
 
