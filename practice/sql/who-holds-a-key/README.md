@@ -1,6 +1,6 @@
 # Who Holds a Key
 
-*Some of the staff can sign in. The review only wants to meet them.*
+*Anyone without a login walks free*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/who_holds_a_key)
 
