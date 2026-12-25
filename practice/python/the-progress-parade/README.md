@@ -1,6 +1,6 @@
 # The Progress Parade
 
-*They threw confetti at ten percent*
+*They threw confetti at 10 percent*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_progress_parade)
 
