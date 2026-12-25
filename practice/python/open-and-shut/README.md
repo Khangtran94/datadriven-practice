@@ -1,6 +1,6 @@
 # Open and Shut
 
-*Every opener is a promise. The order you close them in decides whether it holds.*
+*Beware the config with loose ends*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/open_and_shut)
 
