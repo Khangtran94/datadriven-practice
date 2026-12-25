@@ -1,6 +1,6 @@
 # The Wrong Month
 
-*Maintenance can have the other eleven*
+*11 others were safer for repairs*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_wrong_month)
 
