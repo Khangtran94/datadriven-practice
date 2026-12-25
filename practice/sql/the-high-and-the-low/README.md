@@ -1,6 +1,6 @@
 # The High and the Low
 
-*The fastest and slowest in every region.*
+*The slowest service has an accomplice*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_high_and_the_low)
 
