@@ -1,6 +1,6 @@
 # Nothing to Declare
 
-*We only count what isn't there*
+*Customs noticed what you left blank*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/nothing_to_declare)
 
