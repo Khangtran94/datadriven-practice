@@ -1,6 +1,6 @@
 # Between Worlds
 
-*iOS today, Android tomorrow.*
+*Your laptop knows about your phone*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/between_worlds)
 
