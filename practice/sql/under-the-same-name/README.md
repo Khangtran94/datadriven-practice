@@ -1,6 +1,6 @@
 # Under the Same Name
 
-*The same state wears different casing. Read the latency behind each one.*
+*Healthy is leading a double life*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/under_the_same_name)
 
