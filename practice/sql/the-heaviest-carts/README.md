@@ -1,6 +1,6 @@
 # The Heaviest Carts
 
-*Inside every age group, a few customers carry the basket. Find them.*
+*Your cart gives away your age*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heaviest_carts)
 
