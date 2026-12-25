@@ -1,6 +1,6 @@
 # Made You Look
 
-*Five ads got rich off you*
+*5 ads got rich off you*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/made_you_look)
 
