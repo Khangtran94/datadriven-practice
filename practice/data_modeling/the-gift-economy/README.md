@@ -1,6 +1,6 @@
 # The Gift Economy
 
-*Someone goes live, thousands tune in, chat explodes, and virtual gifts start flying.*
+*Her rent arrives in cartoon roses*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_gift_economy)
 
