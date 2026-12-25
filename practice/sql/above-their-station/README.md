@@ -1,6 +1,6 @@
 # Above Their Station
 
-*Sometimes the report out-earns the boss. Find where the ladder bends.*
+*The boss just saw your payslip*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/above_their_station)
 
