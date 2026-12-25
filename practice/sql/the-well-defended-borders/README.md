@@ -1,6 +1,6 @@
 # The Well-Defended Borders
 
-*Some frontiers already stand ready. Find the ones that do.*
+*13 servers cannot hold a region*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_well_defended_borders)
 
