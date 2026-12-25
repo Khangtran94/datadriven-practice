@@ -1,6 +1,6 @@
 # Seen and Unseen
 
-*Every ping lands somewhere. Not every one gets read.*
+*Some phones leave security on read*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/seen_and_unseen)
 
