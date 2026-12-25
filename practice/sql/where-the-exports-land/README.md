@@ -1,6 +1,6 @@
 # Where the Exports Land
 
-*Every export run ends somewhere. Tally the endings, loudest first.*
+*Not every export makes it out*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_exports_land)
 
