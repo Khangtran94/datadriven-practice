@@ -1,6 +1,6 @@
 # Last Page Standing
 
-*One loyal fan can't save a page*
+*Get read or get retired*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/last_page_standing)
 
