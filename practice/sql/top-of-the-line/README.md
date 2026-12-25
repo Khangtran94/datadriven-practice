@@ -1,6 +1,6 @@
 # Top of the Line
 
-*The top of the list belongs to the smallest real price tags.*
+*The bargain bin gets its closeup*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_of_the_line)
 
