@@ -1,6 +1,6 @@
 # The Upper Rungs
 
-*The top rungs set the ceiling for everyone below.*
+*Top earners may have to share*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_upper_rungs)
 
