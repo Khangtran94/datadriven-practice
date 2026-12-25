@@ -1,6 +1,6 @@
 # The Crowded Podium
 
-*Two pages tied and third vanished*
+*2 pages tied and third vanished*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_crowded_podium)
 
