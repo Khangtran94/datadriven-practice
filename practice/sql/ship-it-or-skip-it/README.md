@@ -1,6 +1,6 @@
 # Ship It or Skip It
 
-*The calendar doesn't lie. How aggressive is this team, really?*
+*Deploy while you still can*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/ship_it_or_skip_it)
 
