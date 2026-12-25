@@ -1,6 +1,6 @@
 # Did Anyone Actually Read It?
 
-*A push isn't a win until a thumb taps it.*
+*Most buzzes die in a pocket*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/did_anyone_actually_read_it)
 
