@@ -1,6 +1,6 @@
 # Before the Maintenance Window
 
-*Only three regions are getting patched*
+*Only 3 regions are getting patched*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_maintenance_window)
 
