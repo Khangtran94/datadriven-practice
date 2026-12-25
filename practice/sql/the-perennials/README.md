@@ -1,6 +1,6 @@
 # The Perennials
 
-*Some events span seasons.*
+*11 months is just a phase*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_perennials)
 
