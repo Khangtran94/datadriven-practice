@@ -1,6 +1,6 @@
 # Beyond the Pacific
 
-*Some services never crossed into Asia-Pacific. Those are the ones to price.*
+*Don't blame Asia for this bill*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/beyond_the_pacific)
 
