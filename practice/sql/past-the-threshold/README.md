@@ -1,6 +1,6 @@
 # Past the Threshold
 
-*Somewhere after the third visit, a habit quietly forms. Find the ones who crossed over.*
+*Nobody stopped the fourth login*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/past_the_threshold)
 
