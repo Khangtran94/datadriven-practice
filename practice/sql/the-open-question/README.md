@@ -1,6 +1,6 @@
 # The Open Question
 
-*Push sent. How many opened?*
+*Ignoring our notifications is an answer*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_open_question)
 
