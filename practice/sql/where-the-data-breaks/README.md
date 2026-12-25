@@ -1,6 +1,6 @@
 # Where the Data Breaks
 
-*Every dataset has a weak point. Surface the ones the checks already caught.*
+*The sickest tables get seen first*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_data_breaks)
 
