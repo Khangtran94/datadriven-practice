@@ -1,6 +1,6 @@
 # The Address Surgeon
 
-*One string hides a street, a city, a state, and a zip.*
+*Main Street goes under the knife*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_address_surgeon)
 
