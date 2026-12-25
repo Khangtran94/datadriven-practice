@@ -1,6 +1,6 @@
 # Lateral Paths
 
-*People switch teams. HR loses track.*
+*HR swears you never switched teams*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/lateral_paths)
 
