@@ -1,6 +1,6 @@
 # Both Arms of the Trial
 
-*Some features were tried both ways.*
+*The coin kept landing on A*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/both_arms_of_the_trial)
 
