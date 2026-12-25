@@ -1,6 +1,6 @@
 # The Subscription Ghost
 
-*Some charges come back to haunt the same card a month later.*
+*Your card remembers what you forgot*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_subscription_ghost)
 
