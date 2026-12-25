@@ -1,6 +1,6 @@
 # The Same Aisle
 
-*Some customers keep walking back to the same aisle. See who.*
+*Nobody needs this many phone chargers*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_same_aisle)
 
