@@ -1,6 +1,6 @@
 # The Shape of Waiting
 
-*Every request waits its turn, and some wait far longer than the rest. Map where the patience runs out.*
+*The average wait happened to nobody*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_shape_of_waiting)
 
