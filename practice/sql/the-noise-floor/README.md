@@ -1,6 +1,6 @@
 # The Noise Floor
 
-*Not every alert deserves a 3 a.m. page. Find the services where most of them claim they do.*
+*Nobody wakes you for small fires*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_noise_floor)
 
