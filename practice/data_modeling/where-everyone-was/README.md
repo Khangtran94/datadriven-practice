@@ -1,6 +1,6 @@
 # Where Everyone Was
 
-*People move. Sometimes twice in a month. How do you remember where everyone was, and when?*
+*They kept every address you left*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/where_everyone_was)
 
