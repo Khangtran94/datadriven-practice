@@ -1,6 +1,6 @@
 # Between the Cameras
 
-*Every plate that goes in should come out. Watch the ones that don't.*
+*Nobody saw that car leave*
 
 [Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/between_the_cameras)
 
