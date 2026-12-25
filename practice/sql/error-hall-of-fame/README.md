@@ -1,6 +1,6 @@
 # Error Hall of Fame
 
-*The year's worst error categories.*
+*Our worst mistake has two spellings*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/error_hall_of_fame)
 
