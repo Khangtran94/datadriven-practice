@@ -1,6 +1,6 @@
 # The Vanishing State
 
-*A status column forgets the moment it changes. Model the schema that remembers.*
+*The helpdesk swears it was quick*
 
 [Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/the_vanishing_state)
 
