@@ -1,6 +1,6 @@
 # The Mirror Words
 
-*Each word looks back at itself.*
+*Stressed always comes back as desserts*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_words)
 
