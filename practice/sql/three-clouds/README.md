@@ -1,6 +1,6 @@
 # Three Clouds
 
-*Two must answer for every charge*
+*2 must answer for every charge*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/three_clouds)
 
