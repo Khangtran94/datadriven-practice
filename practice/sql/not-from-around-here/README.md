@@ -1,6 +1,6 @@
 # Not From Around Here
 
-*The data is mixed. Only some of it belongs.*
+*The newcomers all share one address*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/not_from_around_here)
 
