@@ -1,6 +1,6 @@
 # Two Wallets
 
-*Two user types. Multiple payment methods. One messy billing table.*
+*This school also charges the teacher*
 
 [Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/two_wallets)
 
