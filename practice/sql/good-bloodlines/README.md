@@ -1,6 +1,6 @@
 # Good Bloodlines
 
-*Smart AI runs in three families*
+*Smart AI runs in 3 families*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/good_bloodlines)
 
