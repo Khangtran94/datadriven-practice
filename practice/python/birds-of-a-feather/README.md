@@ -1,6 +1,6 @@
 # Birds of a Feather
 
-*Every record finds its kin; keep them in the order they arrived.*
+*One thing in common is enough*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/birds_of_a_feather)
 
