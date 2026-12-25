@@ -1,6 +1,6 @@
 # The Ones That Woke Us
 
-*The year's serious incidents, and nothing quieter.*
+*2026 still owes engineers some sleep*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_that_woke_us)
 
