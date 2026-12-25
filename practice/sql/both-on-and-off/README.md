@@ -1,6 +1,6 @@
 # Both On and Off
 
-*The feature we killed is still on*
+*The kill switch only killed some*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/both_on_and_off)
 
