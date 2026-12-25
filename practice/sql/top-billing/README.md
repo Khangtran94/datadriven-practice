@@ -1,6 +1,6 @@
 # Top Billing
 
-*Only two ad campaigns earned it*
+*Only 2 ad campaigns earned it*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/top_billing)
 
