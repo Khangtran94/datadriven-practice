@@ -1,6 +1,6 @@
 # Live Wire
 
-*The last switch each team flipped.*
+*Another team holds the switch now*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/live_wire)
 
