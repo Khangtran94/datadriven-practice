@@ -1,6 +1,6 @@
 # When It Rains
 
-*The worst failures never arrive alone.*
+*Pray only one alarm goes off*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/when_it_rains)
 
