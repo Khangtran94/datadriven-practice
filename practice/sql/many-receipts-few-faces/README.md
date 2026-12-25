@@ -1,6 +1,6 @@
 # Many Receipts, Few Faces
 
-*Finance wants the headline: what was sold, and who bought it.*
+*Everyone at the register looks familiar*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/many_receipts_few_faces)
 
