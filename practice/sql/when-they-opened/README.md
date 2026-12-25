@@ -1,6 +1,6 @@
 # When They Opened
 
-*Push after push goes out. Some months, people actually read them.*
+*Some months your phone wins*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/when_they_opened)
 
