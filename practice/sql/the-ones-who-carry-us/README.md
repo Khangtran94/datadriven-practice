@@ -1,6 +1,6 @@
 # The Ones Who Carry Us
 
-*Every quarter, a few names hold up the whole line. Name them.*
+*The shelf is full of freeloaders*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_carry_us)
 
