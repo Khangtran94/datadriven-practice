@@ -1,6 +1,6 @@
 # Top of the Bill
 
-*Every cloud bill has a headliner or two. Find them.*
+*The cloud has two expensive habits*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/top_of_the_bill)
 
