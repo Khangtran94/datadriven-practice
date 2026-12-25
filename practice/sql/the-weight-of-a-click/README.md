@@ -1,6 +1,6 @@
 # The Weight of a Click
 
-*Where users actually spend their attention.*
+*Your hundredth click weighs nothing*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_a_click)
 
