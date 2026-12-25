@@ -1,6 +1,6 @@
 # Put It on Their Tab
 
-*The priciest region gets audited first*
+*One region drank the cloud budget*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/put_it_on_their_tab)
 
