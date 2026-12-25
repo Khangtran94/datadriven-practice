@@ -1,6 +1,6 @@
 # The Final Sale
 
-*Every product has a last sale. When was it?*
+*Show me the receipt for that*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_final_sale)
 
