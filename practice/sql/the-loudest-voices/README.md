@@ -1,6 +1,6 @@
 # The Loudest Voices
 
-*In every channel, a few names never stop scrolling.*
+*Whoever you answer gets louder*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_voices)
 
