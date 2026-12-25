@@ -1,6 +1,6 @@
 # The Silent Probe
 
-*One probe never recorded. The rest still need reporting.*
+*It checked in without a word*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_silent_probe)
 
