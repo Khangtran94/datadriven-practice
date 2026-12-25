@@ -1,6 +1,6 @@
 # The Usual Suspects
 
-*Same services, same checks, same problems.*
+*The guilty servers never answer*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_usual_suspects)
 
