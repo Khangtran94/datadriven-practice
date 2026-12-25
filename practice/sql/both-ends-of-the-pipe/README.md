@@ -1,6 +1,6 @@
 # Both Ends of the Pipe
 
-*Dev and prod, both touched by the same hand. Who are they?*
+*Dev was never enough for Alice*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/both_ends_of_the_pipe)
 
