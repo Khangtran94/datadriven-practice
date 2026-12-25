@@ -1,6 +1,6 @@
 # Error Hall of Fame
 
-*Our worst mistake has two spellings*
+*Our worst mistake has 2 spellings*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/error_hall_of_fame)
 
