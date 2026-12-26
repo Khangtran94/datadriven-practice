@@ -1,6 +1,6 @@
 # Friends in High Places
 
-*Matching a big spender has perks*
+*Somebody spent their way up here*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/friends_in_high_places)
 
