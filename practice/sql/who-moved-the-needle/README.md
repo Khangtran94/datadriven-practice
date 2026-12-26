@@ -1,6 +1,6 @@
 # Who Moved the Needle
 
-*The top 10 needs more chairs*
+*Only 10 of them moved it*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/who_moved_the_needle)
 
