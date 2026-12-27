@@ -1,6 +1,6 @@
 # The Comfortable Middle
 
-*The fourth biggest spender looks innocent*
+*Normal is where the money hides*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_comfortable_middle)
 
