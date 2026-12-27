@@ -1,6 +1,6 @@
 # Closing the Books
 
-*April made more than it admits*
+*April cannot end without one number*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/closing_the_books)
 
