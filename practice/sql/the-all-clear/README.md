@@ -2,7 +2,7 @@
 
 *Some alerts lie about being resolved*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_all_clear)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_all_clear)
 
 ## How it went
 
