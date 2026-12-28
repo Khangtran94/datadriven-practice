@@ -1,6 +1,6 @@
 # Condition Taxonomy Map — v1.0 Rollout
 
-**Status:** v1.0 baseline mapping for all 380 conditions across Weeks 01–14. The three requested priority categories (DSR-04, BDT-02, DPI-01) received focused source-contract review; remaining business/processing categories are source-grounded baseline classifications and may be refined as the Atlas evolves.
+**Status:** v1.0 baseline mapping for all 416 conditions across Weeks 01–15. The three requested priority categories (DSR-04, BDT-02, DPI-01) received focused source-contract review; remaining business/processing categories are source-grounded baseline classifications and may be refined as the Atlas evolves.
 
 **Method:** Primary categories are assigned from the condition title and legacy topic, with documented context used as supporting evidence. The map preserves all condition IDs and week-local topics. It is a documented classification layer, not a claim about hidden-data behavior or sample coverage.
 
@@ -31,27 +31,27 @@
 | 11 | [Week 11 Atlas](./week-11-the-switchboard/PROBLEM_ATLAS.html) | 24 | `d8f080954fc32a20ecab3253d5e2c0f877daf55b` |
 | 12 | [Week 12 Atlas](./week-12-the-shot/PROBLEM_ATLAS.html) | 27 | `d0e6fff38a2130c10556c59ec49604faa1901a89` |
 | 13 | [Week 13 Atlas](./week-13-the-timecard/PROBLEM_ATLAS.html) | 22 | `1af2fa100ba4a048141c6dbe6e8213f5466a864f` |
-| 14 | [Week 14 Atlas](./week-14-the-tap/PROBLEM_ATLAS.html) | 35 | `a1a489d4d006a45c6492f6f97a3aa33b047b7e67` |
+| 14 | [Week 14 Atlas](./week-14-the-tap/PROBLEM_ATLAS.html) | 35 | `a1a489d4d006a45c6492f6f97a3aa33b047b7e67` |\n| 15 | [Week 15 Atlas](./week-15-the-span/PROBLEM_ATLAS.html) | 36 | `5c436825d8e61207093dc04e530d1989118bdba5` |
 
-**Total: 380 conditions.**
+**Total: 416 conditions.**
 
 ## Category distribution
 
 | Category | Count |
 |---|---:|
-| DSR-01 | 13 |
-| DSR-02 | 32 |
-| DSR-03 | 74 |
-| DSR-04 | 44 |
-| BDT-01 | 25 |
-| BDT-02 | 16 |
+| DSR-01 | 16 |
+| DSR-02 | 33 |
+| DSR-03 | 84 |
+| DSR-04 | 49 |
+| BDT-01 | 35 |
+| BDT-02 | 20 |
 | BDT-03 | 7 |
 | BDT-04 | 33 |
 | BDT-05 | 37 |
 | BDT-06 | 19 |
-| DPI-01 | 14 |
+| DPI-01 | 16 |
 | DPI-02 | 15 |
-| DPI-03 | 37 |
+| DPI-03 | 38 |
 | DPI-04 | 12 |
 | DPI-05 | 2 |
 
@@ -509,15 +509,57 @@ One row per condition. `Why` states the classification principle applied to the 
 | 34 | Keys in camelCase | Field names | **DSR-01** | — | Legacy camelCase source keys map to the canonical target schema fields. |
 | 35 | User id as a number | User identity | **DSR-03** | — | Numeric user IDs must be serialized as canonical text identifiers. |
 
+
+### Week 15
+
+| ID | Condition | Legacy topic | Primary | Secondary | Why |
+|---:|---|---|---|---|---|
+| 1 | A length and no end | Duration normalization | **DSR-04** | — | Stopwatch durations and timestamp units must be interpreted and normalized before duration is derived. |
+| 2 | Times as text | Timestamp parsing | **DSR-04** | — | Textual instants and fractional epoch strings require canonical UTC time parsing. |
+| 3 | A whole W3C id as the span id | Identifier extraction | **DSR-03** | — | A compound traceparent string must be split into canonical trace and span ID representations. |
+| 4 | The kind counted from 0 | Kind mapping | **BDT-01** | — | The source enum vocabulary/numbering differs from OTLP and must map to the canonical kind. |
+| 5 | Key order changes | JSON parsing | **DSR-02** | — | JSON object parsing must not depend on key insertion order. |
+| 6 | The older name for a code | Schema compatibility | **DSR-01** | — | An older attribute name must resolve to the same canonical schema field. |
+| 7 | Ids in base 10 | Identifier normalization | **DSR-03** | — | Decimal ID representations must be converted exactly to fixed-width hexadecimal text. |
+| 8 | A trace id in 2 halves | Split trace identity | **DSR-03** | — | High and low trace-ID halves are combined into one canonical identifier. |
+| 9 | A code as text | Status type normalization | **DSR-03** | — | Text response codes normalize to the canonical numeric status representation. |
+| 10 | The kind kept as a tag | Kind from attributes | **BDT-01** | — | A kind stored in a legacy tag maps to the canonical span-kind vocabulary. |
+| 11 | A trace id in 3 parts | Trace ID extraction | **DSR-03** | — | X-Ray version and separators are removed while preserving the 32-character trace payload. |
+| 12 | Seconds with a fraction | Epoch unit inference | **DSR-04** | — | Fractional/scientific epoch seconds are parsed as an instant with preserved precision. |
+| 13 | Collector bookkeeping fields | Envelope metadata | **DSR-01** | — | Collector metadata is excluded from the seven-column target contract. |
+| 14 | The code 2 levels down | Nested response status | **DSR-01** | — | Nested HTTP response structure must be traversed to resolve the documented status field. |
+| 15 | A dependency in the name | Service identity | **BDT-02** | — | The dependency name must resolve to the base service that performed the work. |
+| 16 | The kind as a word | Enum vocabulary | **BDT-01** | — | Exporter enum labels map to the canonical span-kind values. |
+| 17 | Times in millionths | Timestamp unit conversion | **DSR-04** | — | Microsecond epoch values are converted to the canonical UTC timestamp representation. |
+| 18 | A namespace in the name | Canonical service name | **BDT-02** | — | The mesh canonical-service attribute resolves the workload identity from a namespace-qualified name. |
+| 19 | Sent while still open | Open and completed reports | **DPI-03** | — | Out-of-order open/completed reports require replay-safe state and correct winner selection. |
+| 20 | A 64 bit trace id | Trace ID width normalization | **DSR-03** | — | A 64-bit trace identifier is left-padded to the canonical 128-bit text width. |
+| 21 | A flag set by the agent | Vendor error flags | **BDT-01** | — | Vendor-specific error flags map to the canonical failure boolean. |
+| 22 | The same span sent twice | Duplicate delivery | **DPI-01** | — | Retries of one logical span must not create duplicate output rows. |
+| 23 | A name never filled in | Placeholder service | **BDT-02** | — | An SDK placeholder must not be treated as a real service identity. |
+| 24 | Both ends of a call, 1 id | Client/server side conflict | **DPI-01** | — | A shared span key must produce one row with SERVER-side precedence. |
+| 25 | Nanoseconds as a number | Type normalization | **DSR-03** | — | Numeric nanosecond values normalize to the canonical timestamp representation without float loss. |
+| 26 | Local work with no kind | Default kind | **BDT-01** | — | An absent source kind defaults to the canonical INTERNAL domain value. |
+| 27 | Ids with 0x in front | ID prefix normalization | **DSR-03** | — | A recognized hexadecimal prefix is removed before canonical ID formatting. |
+| 28 | Ok and Error as words | Status enum normalization | **BDT-01** | — | Status vocabulary maps to failed, successful or unset canonical status semantics. |
+| 29 | An error kept as a tag | Legacy error tag | **BDT-01** | — | A legacy error attribute is interpreted as the library's failure mark. |
+| 30 | A 404 flagged as an error | HTTP client/server semantics | **BDT-01** | — | HTTP 4xx failure depends on span role; 5xx fails on either side. |
+| 31 | A pod's name as the name | Workload service resolution | **BDT-02** | — | A stable deployment identity replaces a replica-specific pod hostname. |
+| 32 | A mark the code overrules | HTTP status precedence | **BDT-01** | — | HTTP status is the authoritative failure signal when present, overriding library marks. |
+| 33 | The end ahead of the start | Clock correction | **DSR-04** | — | Clock-inconsistent timestamps must not produce a negative or absolute-valued duration. |
+| 34 | A call with no reply | Missing HTTP response | **BDT-01** | — | A zero placeholder is not an HTTP status; the library failure mark decides. |
+| 35 | Ids with zeros cut off | Leading-zero ID padding | **DSR-03** | — | A valid shortened hexadecimal integer is padded to the canonical ID width. |
+| 36 | Ids in base 64 | Byte ID serialization | **DSR-03** | — | Base64-encoded ID bytes are decoded and serialized as canonical hexadecimal text. |
+
 ## Checkpoint validation
 
-- [x] All 14 weekly Atlas arrays parsed.
+- [x] All 15 weekly Atlas arrays parsed.
 - [x] 380 conditions mapped, matching the documented 14-week Atlas inventory.
 - [x] Every condition has exactly one valid primary category.
 - [x] Existing condition IDs and legacy topics preserved.
 - [x] Priority review applied to DSR-04, BDT-02, and DPI-01 using the corresponding weekly DOC contract notes.
 - [x] Source-driven classification refinements applied to the remaining categories where the weekly DOC made the business rule explicit.
-- [x] All 14 weekly Atlas pages synchronized with this mapping.
-- [x] Primary-category filters and visible primary-category labels added to all 14 weekly Atlas pages.
+- [x] All 15 weekly Atlas pages synchronized with this mapping.
+- [x] Primary-category filters and visible primary-category labels added to all 15 weekly Atlas pages.
 - [x] Cross-week taxonomy browser created with category/week filters.
 - [ ] Browser interaction and responsive behavior still require a real browser smoke test; no such test is claimed here.
