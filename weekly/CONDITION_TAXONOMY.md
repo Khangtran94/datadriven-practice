@@ -1,7 +1,7 @@
 # Problem Atlas — Condition Taxonomy
 
-**Status:** v1.0 — rolled out across Weeks 01–14  
-**Scope:** Cross-week taxonomy for all 380 documented conditions across 14 Python, SQL and DAG challenges  
+**Status:** v1.0 — rolled out across Weeks 01–15  
+**Scope:** Cross-week taxonomy for all 416 documented conditions across 15 Python, SQL and DAG challenges  
 **Purpose:** Classify the engineering problem tested by a condition, not the programming language or SQL feature used to implement it.
 
 The taxonomy has been applied to all 380 documented conditions across Weeks 01–14. The corresponding `Week_X_DOC.md` files remain the source of truth for challenge requirements; the taxonomy is a classification layer and does not change those requirements.
