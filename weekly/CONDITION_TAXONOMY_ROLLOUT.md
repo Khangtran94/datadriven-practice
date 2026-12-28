@@ -99,9 +99,9 @@ This phrase authorizes the full named-week workflow and commits for newly create
 |---|---|---|
 | Challenge overview | `4aab0699961612887f2e12d6c979f015622694b3` | Saved |
 | Submission analysis | `3532d0e8ba001b02358ec7646abb945b1c610993` | Saved |
-| Problem Atlas + documented sample + taxonomy metadata | `7319edb1808605583b0f692f781f92fb71a490ff` | Saved; static checks pending |
-| Taxonomy map | `3b36e0a63845c42e2a84529f6be8eba62b40f125` | Saved |
-| Taxonomy definitions | `e19e4164275358627012680307bab27fb086cd01` | Saved |
+| Problem Atlas + documented sample + taxonomy metadata | `7319edb1808605583b0f692f781f92fb71a490ff` | Saved; static checks passed |
+| Taxonomy map | `92b68a3ba285a8bcebb61e5da454b112beaaed63` | Saved |
+| Taxonomy definitions | `31caf2c3d86bf0a3ab1995372853626aee6e027b` | Saved |
 | Atlas content standard | `45425374f21de73ac4d227cceb40093b5e208894` | Saved |
 | Taxonomy browser | `c8a7915b67762e87438af35ca94ae94ed0c473d4` | Saved; static checks pending |
-| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |
+| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |\n| QA and checkpoint ledger | `245923118350aea4fc9eaa388a4735e655d53dff` | Static checks passed; runtime/browser checks not executed |
