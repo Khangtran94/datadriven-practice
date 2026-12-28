@@ -504,7 +504,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-07-16 |
 | [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-07-16 |
 | [Back in Stock](./practice/sql/back-in-stock) | SQL | Easy | 2026-07-16 |
-| [High Season](./practice/sql/high-season) | SQL | Easy | 2026-07-16 |
+| [High Season](./practice/sql/high-season) | SQL | Medium | 2026-07-16 |
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-07-16 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-07-16 |
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-07-16 |

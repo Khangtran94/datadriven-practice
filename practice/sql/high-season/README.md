@@ -2,7 +2,7 @@
 
 *December thinks it already won*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_season)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_season)
 
 ## How it went
 
