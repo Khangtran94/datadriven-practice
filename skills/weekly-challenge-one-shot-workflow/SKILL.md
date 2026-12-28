@@ -56,6 +56,20 @@ For SQL/DAG challenges, also create `GPT_gold_submit_Postgres.sql` only when the
 
 ## Phase 4 — Problem Atlas and taxonomy
 
+### Mandatory responsive-layout and overflow prevention
+
+Treat horizontal overflow as a release-blocking defect, especially in the documented sample-data section. Do not rely on visual intuition or on a table's default browser behavior.
+
+- Put every wide source-record and expected-output table inside its own dedicated horizontal-scroll wrapper. The wrapper must be a direct, width-constrained region inside the sample panel (for example, `.data-scroll.sample-scroll.input-scroll` and `.data-scroll.sample-scroll.output-scroll`).
+- The scroll wrapper must have `display:block`, `width:100%`, `max-width:100%`, `min-width:0`, `overflow-x:auto`, `overflow-y:hidden`, and touch-friendly horizontal scrolling. Keep the table's intrinsic width inside that wrapper (for example, `width:max-content` with a deliberate `min-width`); do not force the entire page or parent card to become wider.
+- Apply `min-width:0` and `max-width:100%` to relevant flex/grid children and sample panels so their intrinsic content cannot expand the layout. Inspect the full ancestor chain, not only the table. Avoid broad CSS overrides that unintentionally break unrelated components.
+- Preserve every documented row and column. Never solve overflow by hiding columns, truncating source values, shrinking text until unreadable, or making the whole page horizontally scroll.
+- Apply the same containment review to long unbroken strings, code/pre blocks, JSON payloads, diagrams, condition panels, and narrow-screen navigation. Use component-specific wrapping or scroll regions where appropriate.
+- Do not add arbitrary fixed table widths without checking the actual documented column count and content. Separate input/output wrappers may use different minimum widths when their schemas differ.
+- If the existing page uses flex/grid, verify `min-width:0` on each relevant child and `max-width:100%` on panels; a scroll wrapper alone is insufficient when an ancestor retains an intrinsic minimum width.
+- Keep horizontal scrolling local to the data region. The document body must not acquire unintended horizontal overflow at supported viewport widths.
+
+
 Create `PROBLEM_ATLAS.html` when absent, following `weekly/ATLAS_CONTENT_STANDARD.md` and the active Weekly DE Problem Atlas automation.
 
 - Cover 100% of source conditions, one Atlas condition per source condition, with the standard six learning stages, condition-specific complete source input, naive failure, corrected behavior, expected output and meaningful validation cases.
@@ -90,8 +104,11 @@ Before publishing, validate all applicable gates:
 7. HTML has exactly one doctype/html/head/body structure, no appended page, no duplicate IDs/handlers/condition arrays, correct week-specific slug and no unexplained prior-week content.
 8. JavaScript syntax, internal links, search, both taxonomy/legacy filters, clear filters, progress controls and sync behavior are checked as far as the available environment permits.
 9. Responsive/browser interaction tests are reported only if actually executed. Static inspection is not a browser test.
-10. Re-fetch committed files and re-check key structure, links, mapping consistency and homepage counts.
-11. Inspect the complete diff and ensure no unrelated files or challenge starter/submission files changed.
+10. **Overflow regression gate:** inspect all documented sample tables (input and output) and confirm each wide table is contained by its own horizontal-scroll wrapper; verify the wrapper and every relevant flex/grid ancestor can shrink (`min-width:0`, `max-width:100%` where applicable); verify long strings/code/diagrams do not expand the page; confirm no source rows or columns were removed.
+11. **Viewport checks:** when a browser-capable environment is available, test at a desktop width and a narrow mobile width (at minimum around 375–390 CSS px). Confirm the page itself has no horizontal overflow and that only the intended table/code region scrolls horizontally. Record actual viewport widths and results. If browser testing is unavailable, perform static DOM/CSS checks and explicitly mark visual/browser verification unverified.
+12. Re-fetch committed files and re-check key structure, links, mapping consistency and homepage counts.
+13. Re-fetch the Atlas and repeat the overflow regression gate against the committed version; do not treat the pre-commit check as sufficient.
+14. Inspect the complete diff and ensure no unrelated files or challenge starter/submission files changed.
 
 If a gate cannot be executed, record it as unverified. Do not claim deployment or browser success without evidence.
 
