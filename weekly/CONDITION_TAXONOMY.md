@@ -4,7 +4,7 @@
 **Scope:** Cross-week taxonomy for all 416 documented conditions across 15 Python, SQL and DAG challenges  
 **Purpose:** Classify the engineering problem tested by a condition, not the programming language or SQL feature used to implement it.
 
-The taxonomy has been applied to all 380 documented conditions across Weeks 01–14. The corresponding `Week_X_DOC.md` files remain the source of truth for challenge requirements; the taxonomy is a classification layer and does not change those requirements.
+The taxonomy has been applied to all 416 documented conditions across Weeks 01–15. The corresponding `Week_X_DOC.md` files remain the source of truth for challenge requirements; the taxonomy is a classification layer and does not change those requirements.
 
 ---
 
@@ -224,7 +224,7 @@ Similarly, identity is not one single problem:
 
 ## 6. Rollout and maintenance
 
-The v1.0 taxonomy is now applied to all 380 conditions across the 14 existing weekly Atlas pages.
+The v1.0 taxonomy is now applied to all 416 conditions across the 15 weekly Atlas pages.
 
 - Every condition has one primary category and zero or more secondary tags.
 - Existing week-local condition IDs and legacy topics are preserved.
@@ -251,5 +251,6 @@ For future weeks, classify from the official brief and `Week_X_DOC.md`, preserve
 - [Week 12 — The Shot DOC](week-12-the-shot/Week_12_DOC.md)
 - [Week 13 — The Timecard DOC](week-13-the-timecard/Week_13_DOC.md)
 - [Week 14 — The Tap DOC](week-14-the-tap/Week_14_DOC.md)
+- [Week 15 — The Span DOC](week-15-the-span/Week_15_DOC.md)
 - [Atlas content standard](ATLAS_CONTENT_STANDARD.md)
-- [Complete 380-condition mapping](CONDITION_TAXONOMY_MAP.md)
+- [Complete 416-condition mapping](CONDITION_TAXONOMY_MAP.md)
