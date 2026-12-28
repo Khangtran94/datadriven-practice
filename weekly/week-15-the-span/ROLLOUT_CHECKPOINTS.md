@@ -11,7 +11,7 @@
 | 7 | Week 15 taxonomy map (36 conditions; 416 total) | `92b68a3ba285a8bcebb61e5da454b112beaaed63` |
 | 8 | Cross-week taxonomy browser and Week 15 filter | `c8a7915b67762e87438af35ca94ae94ed0c473d4` |
 | 9 | Homepage Week 15 entry and counts | `6d0456372b7c6b331e2fb6b148fd0e274c420965` |
-| 10 | Taxonomy rollout ledger | `61f0b4db5bef6bc68b3bb48a3843bc65b9e8ddd9` |
+| 10 | Taxonomy rollout ledger | `c82d3d43c1088fcf2da61bd6e44420e9dec61cd3` |
 
 ## Rollback
 
