@@ -31,7 +31,7 @@
 | 11 | [Week 11 Atlas](./week-11-the-switchboard/PROBLEM_ATLAS.html) | 24 | `d8f080954fc32a20ecab3253d5e2c0f877daf55b` |
 | 12 | [Week 12 Atlas](./week-12-the-shot/PROBLEM_ATLAS.html) | 27 | `d0e6fff38a2130c10556c59ec49604faa1901a89` |
 | 13 | [Week 13 Atlas](./week-13-the-timecard/PROBLEM_ATLAS.html) | 22 | `1af2fa100ba4a048141c6dbe6e8213f5466a864f` |
-| 14 | [Week 14 Atlas](./week-14-the-tap/PROBLEM_ATLAS.html) | 35 | `a1a489d4d006a45c6492f6f97a3aa33b047b7e67` |\n| 15 | [Week 15 Atlas](./week-15-the-span/PROBLEM_ATLAS.html) | 36 | `5c436825d8e61207093dc04e530d1989118bdba5` |
+| 14 | [Week 14 Atlas](./week-14-the-tap/PROBLEM_ATLAS.html) | 35 | `a1a489d4d006a45c6492f6f97a3aa33b047b7e67` |\n| 15 | [Week 15 Atlas](./week-15-the-span/PROBLEM_ATLAS.html) | 36 | `0666e55350474bec2288127a73862e8860661b1a` |
 
 **Total: 416 conditions.**
 
@@ -554,7 +554,7 @@ One row per condition. `Why` states the classification principle applied to the 
 ## Checkpoint validation
 
 - [x] All 15 weekly Atlas arrays parsed.
-- [x] 380 conditions mapped, matching the documented 14-week Atlas inventory.
+- [x] 416 conditions mapped, matching the documented 15-week Atlas inventory.
 - [x] Every condition has exactly one valid primary category.
 - [x] Existing condition IDs and legacy topics preserved.
 - [x] Priority review applied to DSR-04, BDT-02, and DPI-01 using the corresponding weekly DOC contract notes.
