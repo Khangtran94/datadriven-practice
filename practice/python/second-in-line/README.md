@@ -2,7 +2,7 @@
 
 *Nobody remembers who went first*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/second_in_line)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/second_in_line)
 
 ## How it went
 

@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-28 |
 | [The Highest Draw](./practice/python/the-highest-draw) | Python | Medium | 2026-12-28 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-28 |
-| [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
+| [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Easy | 2026-12-28 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-28 |
 | [Nobody's Byline](./practice/spark/nobody-s-byline) | Spark | Easy | 2026-12-28 |
