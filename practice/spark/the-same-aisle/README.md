@@ -2,7 +2,7 @@
 
 *Nobody needs this many phone chargers*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_same_aisle)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_same_aisle)
 
 ## How it went
 
