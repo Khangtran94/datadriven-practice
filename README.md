@@ -30,6 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Week of No](./practice/data_modeling/a-week-of-no) | Data Modeling | Easy | 2026-12-28 |
 | [The Unbroken Ones](./practice/spark/the-unbroken-ones) | Spark | Easy | 2026-12-28 |
 | [The Unbroken Ones](./practice/sql/the-unbroken-ones) | SQL | Easy | 2026-12-28 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-28 |

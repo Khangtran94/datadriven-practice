@@ -1,0 +1,249 @@
+{
+  "tables": [
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "name": "date_sk",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "day",
+          "type": "INT"
+        },
+        {
+          "name": "month",
+          "type": "INT"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "dim_merchant",
+      "columns": [
+        {
+          "name": "merchant_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "name",
+          "type": "CHAR"
+        },
+        {
+          "name": "address",
+          "type": "CHAR"
+        },
+        {
+          "name": "phone",
+          "type": "CHAR"
+        },
+        {
+          "name": "email",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_customer",
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "name",
+          "type": "CHAR"
+        },
+        {
+          "name": "address",
+          "type": "CHAR"
+        },
+        {
+          "name": "phone",
+          "type": "CHAR"
+        },
+        {
+          "name": "email",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "fact_payment",
+      "columns": [
+        {
+          "name": "payment_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "date_created",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "date_updated",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "customer_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "merchant_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "latest_status",
+          "type": "CHAR"
+        },
+        {
+          "name": "amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "payment_method",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "payment_status_history",
+      "columns": [
+        {
+          "name": "payment_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "status",
+          "type": "CHAR",
+          "key": "pk"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "merchant_summary_detail",
+      "columns": [
+        {
+          "name": "check_date",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "merchant_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "total_payment",
+          "type": "INT"
+        },
+        {
+          "name": "total_reject_payment",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "total_amount",
+          "type": "INT"
+        },
+        {
+          "name": "total_reject_amount",
+          "type": "DECIMAL"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fact_payment",
+        "column": "merchant_id"
+      },
+      "to": {
+        "table": "dim_merchant",
+        "column": "merchant_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_payment",
+        "column": "customer_id"
+      },
+      "to": {
+        "table": "dim_customer",
+        "column": "customer_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_payment",
+        "column": "date_updated"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_sk"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_payment",
+        "column": "date_created"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_sk"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "payment_status_history",
+        "column": "payment_id"
+      },
+      "to": {
+        "table": "fact_payment",
+        "column": "payment_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "merchant_summary_detail",
+        "column": "merchant_id"
+      },
+      "to": {
+        "table": "dim_merchant",
+        "column": "merchant_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "merchant_summary_detail",
+        "column": "check_date"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_sk"
+      },
+      "foreign_key": true
+    }
+  ]
+}
