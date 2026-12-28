@@ -2,7 +2,7 @@
 
 *One city kept every warehouse busy*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_crowded_doorstep)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_crowded_doorstep)
 
 ## How it went
 
