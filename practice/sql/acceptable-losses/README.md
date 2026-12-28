@@ -2,7 +2,7 @@
 
 *Some missing data won't be missed*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/acceptable_losses)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/acceptable_losses)
 
 ## How it went
 
