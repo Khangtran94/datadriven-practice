@@ -12,6 +12,7 @@
 | 8 | Cross-week taxonomy browser and Week 15 filter | `c8a7915b67762e87438af35ca94ae94ed0c473d4` |
 | 9 | Homepage Week 15 entry and counts | `6d0456372b7c6b331e2fb6b148fd0e274c420965` |
 | 10 | Taxonomy rollout ledger | `c82d3d43c1088fcf2da61bd6e44420e9dec61cd3` |
+| 11 | Problem Atlas visual and structural standardization | `f634ada42417fe901a23284244c4ba32333bc0d4` |
 
 ## Rollback
 
@@ -19,9 +20,9 @@ Each checkpoint is an independent commit on `main`. Prefer a targeted `git rever
 
 ## Validation status
 
-- Static structural checks: passed for the Week 15 Atlas (one doctype/html/body, no duplicate IDs).
-- Lesson metadata checks: passed for 36 conditions; all six stages and validation text are present.
+- Static structural checks: passed after the Week 15 Atlas layout standardization (one doctype/html/body, one challenge overview, one documented-sample section, no duplicate IDs).
+- Lesson metadata checks: passed for 36 conditions; the Python six-stage headings and taxonomy metadata are present.
 - Taxonomy checks: 36 Week 15 rows, 416 total mappings, category totals sum to 416.
 - Homepage and taxonomy browser: Week 15 link and filter are present; browser contains 416 conditions.
-- Supabase/GitHub progress wiring: one library include, Week 15 slug, and GitHub OAuth handler present.
+- Supabase/GitHub progress wiring: one library include, Week 15 slug, GitHub OAuth handler, local progress state and progress indicator retained.
 - Not executed: real browser smoke test, mobile/responsive interaction test, JavaScript runtime test, Python sample test, million-row benchmark, memory profile, or hidden-grader rerun.
