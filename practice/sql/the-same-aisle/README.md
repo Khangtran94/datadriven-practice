@@ -2,7 +2,7 @@
 
 *Nobody needs this many phone chargers*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_same_aisle)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_same_aisle)
 
 ## How it went
 
