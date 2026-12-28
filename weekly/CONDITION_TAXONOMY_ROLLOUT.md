@@ -6,7 +6,11 @@ This file records durable Git checkpoints so a later review can return to a know
 
 Apply the shared 15-category condition taxonomy consistently to all 416 documented conditions across Weeks 01–15, add usable category filtering to every weekly Problem Atlas, update the homepage discovery experience, and validate the result without changing condition IDs, source requirements, progress keys, or unrelated learning content.
 
-## Week 15 extension\n\nWeek 15 — The Span adds 36 Python streaming conditions. Its source-grounded mapping and Atlas are included in the current v1.0 inventory; no taxonomy category was added. The category definitions and processing priority (DSR-04 → BDT-02 → DPI-01) remain unchanged.\n\n## Checkpoint ledger
+## Week 15 extension
+
+Week 15 — The Span adds 36 Python streaming conditions. Its source-grounded mapping and Atlas are included in the current v1.0 inventory; no taxonomy category was added. The category definitions and processing priority (DSR-04 → BDT-02 → DPI-01) remain unchanged.
+
+## Checkpoint ledger
 
 | Checkpoint | Scope | Commit | State |
 |---|---|---|---|
@@ -87,4 +91,17 @@ The three ChatGPT automations (Weekly DE Problem Atlas, Weekly Challenge Deep Di
 "Look for Week N and do all the tasks."
 
 This phrase authorizes the full named-week workflow and commits for newly created deliverables. It does not authorize overwriting existing artifacts or modifying unrelated weeks/files.
-\n\n## Week 15 checkpoints\n\n| Deliverable | Commit | State |\n|---|---|---|\n| Challenge overview | `4aab0699961612887f2e12d6c979f015622694b3` | Saved |\n| Submission analysis | `3532d0e8ba001b02358ec7646abb945b1c610993` | Saved |\n| Problem Atlas + documented sample | `7b5bcf3e50c8f95cb38ea5a596ec025ccae1c521` | Saved; static checks pending |\n| Taxonomy map | `3b36e0a63845c42e2a84529f6be8eba62b40f125` | Saved |\n| Taxonomy definitions | `e19e4164275358627012680307bab27fb086cd01` | Saved |\n| Atlas content standard | `45425374f21de73ac4d227cceb40093b5e208894` | Saved |\n| Taxonomy browser | `c8a7915b67762e87438af35ca94ae94ed0c473d4` | Saved; static checks pending |\n| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |\n
+
+
+## Week 15 checkpoints
+
+| Deliverable | Commit | State |
+|---|---|---|
+| Challenge overview | `4aab0699961612887f2e12d6c979f015622694b3` | Saved |
+| Submission analysis | `3532d0e8ba001b02358ec7646abb945b1c610993` | Saved |
+| Problem Atlas + documented sample + taxonomy metadata | `7319edb1808605583b0f692f781f92fb71a490ff` | Saved; static checks pending |
+| Taxonomy map | `3b36e0a63845c42e2a84529f6be8eba62b40f125` | Saved |
+| Taxonomy definitions | `e19e4164275358627012680307bab27fb086cd01` | Saved |
+| Atlas content standard | `45425374f21de73ac4d227cceb40093b5e208894` | Saved |
+| Taxonomy browser | `c8a7915b67762e87438af35ca94ae94ed0c473d4` | Saved; static checks pending |
+| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |
