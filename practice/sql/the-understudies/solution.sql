@@ -1,4 +1,4 @@
 SELECT distinct department, 
-      salary
+      salary AS fifth_highest_salary
 FROM employees
-QUALIFY DENSE_RANK() OVER(PARTITION BY department ORDER BY salary DESC) = 5
+QUALIFY DENSE_RANK() OVER(PARTITION BY department ORDER BY fifth_highest_salary DESC) = 5
