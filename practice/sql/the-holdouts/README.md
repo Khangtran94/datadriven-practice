@@ -2,7 +2,7 @@
 
 *We want back everyone we ghosted*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_holdouts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_holdouts)
 
 ## How it went
 
