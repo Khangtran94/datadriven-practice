@@ -2,7 +2,7 @@
 
 *Release day has its usual suspects*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/quiet_failures)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/quiet_failures)
 
 ## How it went
 
