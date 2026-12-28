@@ -4,7 +4,7 @@ GAUNTLET HANDLER TEMPLATE  (DataDriven weekly Python challenges, standard librar
 How to use each week
   1. Edit ONLY the two marked blocks:  [A] CONFIG  and  [B] FIELD CLEANERS + ROW BUILDING.
   2. Everything else (structure repair, value helpers, dedupe, memory pattern) is shared.
-  3. Run assets/test_harness.py against it, add one case per sentence of the README.
+  3. Run assets/test_harness.py against it, add one case per sentence of the DOC.
 
 The toy domain below (orders: order_id, customer, amount, ordered_at, status) only exists so the
 template runs end to end. Replace it.
@@ -204,7 +204,7 @@ def parse_number(v, places=None):
 
 def norm_enum(v, allowed):
     """Case, separators and camelCase are noise: 'Add To Cart' / 'addToCart' / 'ADD-TO-CART' -> add_to_cart.
-    Anything that is not exactly one allowed value is None (never guess an alias unless the README says so)."""
+    Anything that is not exactly one allowed value is None (never guess an alias unless the DOC says so)."""
     s = _text(v)
     if s is None:
         return None

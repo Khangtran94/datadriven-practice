@@ -24,7 +24,7 @@ I did not keep the per-week root causes in this skill. Read those two analyses a
 | Row matching no record, or a second row for a key | -2 | one row per grain, no invented keys |
 | Row never built | 0 for each of its columns | the worst silent loss: a strict key check costs everything |
 
-Read the README's Result table for the SQL weeks: it shows rows built of expected, the rows that matched no record, and a work metric used as a tie-break.
+After grading, the platform README's Result table shows rows built of expected, the rows that matched no record, and a work metric used as a tie-break.
 
 ## 3. Platform rules to read in each DOC (do not assume)
 
@@ -32,7 +32,7 @@ Read the README's Result table for the SQL weeks: it shows rows built of expecte
 - Load stamps (`_batch_id`, `_loaded_at`) describe the load, not the entity; use them only to order copies.
 - `dag.yml` header: per task `materialized` (table / incremental), `incremental_strategy` (merge / insert_overwrite), `unique_key`, `partition_by`, `depends_on`, trigger rules. Names and limits differ by week: read the header spec in the DOC.
 - Overlapping windows resend rows: the same entity arrives many nights in a row.
-- Allowed functions: the README lists them. SQLite-style functions (`substr`, `instr`, `glob`, `printf`, `strftime`, `json_extract`) worked in most weeks; week 9's gold used regexp functions, so verify per week.
+- Allowed functions: the DOC lists them. SQLite-style functions (`substr`, `instr`, `glob`, `printf`, `strftime`, `json_extract`) worked in most weeks; week 9's gold used regexp functions, so verify per week.
 
 ## 4. Task design
 
@@ -41,7 +41,7 @@ Read the README's Result table for the SQL weeks: it shows rows built of expecte
 - **Fewer, linear tasks.** Each extra task and each repeated window pass adds work. Prefer one `ROW_NUMBER` per output column family and a `MAX(CASE ...)` fold.
 - **Parse once.** Do key, number and time parsing in the history task, not again downstream.
 - **Join fan-out.** After every join ask "is the right side unique on the join key?" If not, dedupe it first (newest copy per key, then `LEAD` spans for as-of joins).
-- **Orphans.** Child rows whose parent is missing: the README says keep (parent columns NULL) or drop; never silently lose them.
+- **Orphans.** Child rows whose parent is missing: the DOC says keep (parent columns NULL) or drop; never silently lose them.
 
 ## 5. Dialect and safety notes (SQLite-style)
 
@@ -52,12 +52,12 @@ Read the README's Result table for the SQL weeks: it shows rows built of expecte
 - `json_extract` raises on malformed JSON: always `json_valid` first.
 - `printf('%06d', x)` needs an integer; check with `GLOB` first.
 - Aggregates ignore NULLs; `MAX(CASE ...)` is the standard "pick the one non-null" trick.
-- Local time and DST: do it with an explicit offset table or the README's rule; never `datetime(x, 'localtime')`.
+- Local time and DST: do it with an explicit offset table or the DOC's rule; never `datetime(x, 'localtime')`.
 
 ## 6. Test strategy
 
 1. Run the template harness to make sure the platform emulation works (`python dag_harness.py dag_template.sql` must be green).
-2. Replace the scenario in `[WEEK]`: schemas, retention, one dirty variant per README sentence, expected rows computed with the README's rules.
+2. Replace the scenario in `[WEEK]`: schemas, retention, one dirty variant per DOC sentence, expected rows computed with the DOC's rules.
 3. Add negative controls: temporarily remove a guard or a rule and confirm the harness fails; that proves the scenario can detect the bug.
 4. Make sure the harness prints rows built = expected, no second rows, no rows matched no record, every column right.
 5. Run with several seeds; a scenario that passes only for one seed is too small.

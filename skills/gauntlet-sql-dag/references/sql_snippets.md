@@ -23,7 +23,7 @@ CASE
   ELSE replace(s,',','.')                                                                       -- 12,5 decimal comma
 END
 ```
-Ambiguous cases ("1,234") need the README rule.
+Ambiguous cases ("1,234") need the DOC rule.
 
 ## Keys
 ```sql
@@ -78,5 +78,5 @@ CAST(a AS REAL) / NULLIF(b, 0)
 
 ## Sentinels
 ```sql
-CASE WHEN x IN (0, -1, 9999) THEN NULL ELSE x END   -- only when the README says they mean "no value"
+CASE WHEN x IN (0, -1, 9999) THEN NULL ELSE x END   -- only when the DOC says they mean "no value"
 ```

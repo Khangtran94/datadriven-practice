@@ -30,8 +30,8 @@ Streams are ordered by arrival, not by event time. If a rule depends on order ("
 
 ## 4. Test strategy
 
-1. Sample rows from the README must match exactly.
-2. One case per README sentence (story and Notes). The hidden data is the README's mess list.
+1. Sample rows from the DOC must match exactly.
+2. One case per DOC sentence (story and Notes). The hidden data is whatever the DOC's mess paragraph and Notes hint at.
 3. Every structure wrapper (key order, camel, upper, kebab, nested, prefix, double encoded, repr, split in two lines, truncated).
 4. Duplicate checks: a key may appear once, even when copies differ.
 5. Random combinations of wrappers and value mutations.
@@ -43,7 +43,7 @@ Streams are ordered by arrival, not by event time. If a rule depends on order ("
 | Week | What happened | Rule |
 |---|---|---|
 | 1 | 854,938 second rows for keys already emitted; class-level dict shared state | one emission per key; state on `self` |
-| 2 | Wrong codec/bitrate/duration units; rung from width not height | read the README's reason paragraph for each unit |
+| 2 | Wrong codec/bitrate/duration units; rung from width not height | read the DOC's reason paragraph for each unit |
 | 3 | Local time labels, interval start vs end, estimates vs real reads | conventions are per source; rank quality |
 | 4 | Score 0, memory | never hold everything; measure memory |
 | 10 | 60,340 second rows, 9,855 rows with no matching record | emit once; never emit an invented key |
@@ -52,4 +52,4 @@ Streams are ordered by arrival, not by event time. If a rule depends on order ("
 
 ## 6. Guesses to log every week
 
-Write each guess in the reply ("`3.4` becomes `3.4.0`", "unknown event name is null") so the score can be checked against the README's condition table afterwards, then update `condition_catalog.md`.
+Write each guess in the reply ("`3.4` becomes `3.4.0`", "unknown event name is null") so the score can be checked against the DOC's condition table afterwards, then update `condition_catalog.md`.

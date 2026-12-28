@@ -3,7 +3,7 @@ Local simulator for a Gauntlet SQL DAG (dag.sql), run night by night in SQLite.
 
     python dag_harness.py dag_template.sql
 
-What it does (my emulation of the platform rules described in the README; check the README of the week):
+What it does (my emulation of the platform rules described in the week's DOC; check the DOC of the week):
   * loads each night's raw files into raw tables, then deletes batches older than the table's retention
   * runs every task in dependency order, once per night, oldest night first
   * materialized: table        -> DROP + CREATE TABLE AS SELECT
@@ -14,8 +14,8 @@ What it does (my emulation of the platform rules described in the README; check 
     (-2 each), second rows for a key, and per-column right / wrong / missed
 
 Edit ONLY the block [WEEK]: raw schemas, retention, the scenario generator, the expected rows.
-SQLite is used because earlier weeks' gold files use SQLite-style functions; if the README names another
-engine or function list, follow the README.
+SQLite is used because earlier weeks' gold files use SQLite-style functions; if the DOC names another
+engine or function list, follow the DOC.
 """
 import random, re, sqlite3, sys, time
 from collections import defaultdict
@@ -27,7 +27,7 @@ RAW_SCHEMAS = {
     "raw_orders": ["order_id", "customer", "amount", "currency", "status", "ordered_at", "meta", "_batch_id", "_loaded_at"],
     "raw_rates": ["currency", "rate", "valid_from", "_batch_id", "_loaded_at"],
 }
-RETENTION = {"raw_orders": 3, "raw_rates": 2}      # nights kept at each run (README: "only the last N nights")
+RETENTION = {"raw_orders": 3, "raw_rates": 2}      # nights kept at each run (DOC: "only the last N nights")
 FINAL_TABLE = "order_totals"
 FINAL_KEY = "order_id"
 NIGHTS = ["2026-11-%02d" % d for d in range(15, 23)]
@@ -35,7 +35,7 @@ NIGHTS = ["2026-11-%02d" % d for d in range(15, 23)]
 
 def make_scenario(seed=5, n_orders=400):
     """Return (nights, expected). nights = {night: {raw_table: [row dict, ...]}}, expected = {key: {column: value}}.
-    Build the dirty copies from the README's conditions; compute `expected` from the README's rules."""
+    Build the dirty copies from the DOC's conditions; compute `expected` from the DOC's rules."""
     rnd = random.Random(seed)
     nights = {n: {"raw_orders": [], "raw_rates": []} for n in NIGHTS}
     rates = {"USD": [("2026-11-01", 1.0)], "EUR": [("2026-11-01", 1.10), ("2026-11-18", 1.20)]}

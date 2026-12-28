@@ -7,7 +7,7 @@ The structure wrappers, duplicate checks, split-line checks and the 1M-line spee
 Why these checks exist (see references/design_decisions.md):
   * every key may be emitted ONCE  (a second row for a key = -2 each)
   * a crash or running out of memory = score 0 (week 4)
-  * every README sentence is a hidden condition: add a case per sentence in `VALUE_CASES`
+  * every DOC sentence is a hidden condition: add a case per sentence in `VALUE_CASES`
 """
 import importlib, json, random, resource, sys, time
 
@@ -28,7 +28,7 @@ def expected(i):
 
 KEY = "order_id"
 
-# (name, {field: dirty value}, {column: expected value})  -> one per README sentence
+# (name, {field: dirty value}, {column: expected value})  -> one per DOC sentence
 VALUE_CASES = [
     ("amount decimal comma + unit", {"amount": "1.234,50 EUR"}, {"amount": 1234.5}),
     ("amount currency symbol", {"amount": "$12.5"}, {"amount": 12.5}),
