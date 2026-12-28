@@ -104,4 +104,5 @@ This phrase authorizes the full named-week workflow and commits for newly create
 | Taxonomy definitions | `31caf2c3d86bf0a3ab1995372853626aee6e027b` | Saved |
 | Atlas content standard | `45425374f21de73ac4d227cceb40093b5e208894` | Saved |
 | Taxonomy browser | `c8a7915b67762e87438af35ca94ae94ed0c473d4` | Saved; static checks pending |
-| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |\n| QA and checkpoint ledger | `245923118350aea4fc9eaa388a4735e655d53dff` | Static checks passed; runtime/browser checks not executed |
+| Homepage | `6d0456372b7c6b331e2fb6b148fd0e274c420965` | Saved |
+| QA and checkpoint ledger | `245923118350aea4fc9eaa388a4735e655d53dff` | Static checks passed; runtime/browser checks not executed |
