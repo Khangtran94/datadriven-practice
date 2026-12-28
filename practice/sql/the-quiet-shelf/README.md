@@ -2,7 +2,7 @@
 
 *Dust was their only customer*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_shelf)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_shelf)
 
 ## How it went
 
