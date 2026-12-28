@@ -1,0 +1,276 @@
+{
+  "tables": [
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "name": "date_sk",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "day",
+          "type": "INT"
+        },
+        {
+          "name": "month",
+          "type": "INT"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "dim_client",
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "name",
+          "type": "CHAR"
+        },
+        {
+          "name": "phone",
+          "type": "CHAR"
+        },
+        {
+          "name": "email",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "fact_ticket",
+      "columns": [
+        {
+          "name": "ticket_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "date_opened",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "client_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "sla_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "amount",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "fact_resolved",
+      "columns": [
+        {
+          "name": "ticket_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "team_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "receive_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "solve_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_late",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_team",
+      "columns": [
+        {
+          "name": "team_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "team_name",
+          "type": "CHAR"
+        },
+        {
+          "name": "manager_name",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "client_summary_monthly",
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "month_year",
+          "type": "CHAR",
+          "key": "pk"
+        },
+        {
+          "name": "number_of_ticket",
+          "type": "INT"
+        },
+        {
+          "name": "total_amount",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "team_performance",
+      "columns": [
+        {
+          "name": "team_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "number_of_request",
+          "type": "INT"
+        },
+        {
+          "name": "total_time_solved",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "mean_time_to_solve",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "dim_SLA",
+      "columns": [
+        {
+          "name": "sla_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "date_affected",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "sla_target",
+          "type": "DECIMAL"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fact_ticket",
+        "column": "date_opened"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_sk"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_ticket",
+        "column": "client_id"
+      },
+      "to": {
+        "table": "dim_client",
+        "column": "client_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_resolved",
+        "column": "ticket_id"
+      },
+      "to": {
+        "table": "fact_ticket",
+        "column": "ticket_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "client_summary_monthly",
+        "column": "client_id"
+      },
+      "to": {
+        "table": "dim_client",
+        "column": "client_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_resolved",
+        "column": "team_id"
+      },
+      "to": {
+        "table": "dim_team",
+        "column": "team_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_team",
+        "column": "team_id"
+      },
+      "to": {
+        "table": "team_performance",
+        "column": "team_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_ticket",
+        "column": "sla_id"
+      },
+      "to": {
+        "table": "dim_SLA",
+        "column": "sla_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_SLA",
+        "column": "date_affected"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_sk"
+      },
+      "foreign_key": true
+    }
+  ]
+}
