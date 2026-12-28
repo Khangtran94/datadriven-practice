@@ -32,7 +32,7 @@
 | 12 | [Week 12 Atlas](./week-12-the-shot/PROBLEM_ATLAS.html) | 27 | `d0e6fff38a2130c10556c59ec49604faa1901a89` |
 | 13 | [Week 13 Atlas](./week-13-the-timecard/PROBLEM_ATLAS.html) | 22 | `1af2fa100ba4a048141c6dbe6e8213f5466a864f` |
 | 14 | [Week 14 Atlas](./week-14-the-tap/PROBLEM_ATLAS.html) | 35 | `a1a489d4d006a45c6492f6f97a3aa33b047b7e67` |
-| 15 | [Week 15 Atlas](./week-15-the-span/PROBLEM_ATLAS.html) | 36 | `0666e55350474bec2288127a73862e8860661b1a` |
+| 15 | [Week 15 Atlas](./week-15-the-span/PROBLEM_ATLAS.html) | 36 | `d00715cd6804c5f84b4e9318b951822111466694` |
 
 **Total: 416 conditions.**
 
