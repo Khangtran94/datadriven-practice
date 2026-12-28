@@ -1,6 +1,6 @@
 # The First Door
 
-*Before the habit came one tap*
+*One tap knocked more than once*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_first_door)
 
