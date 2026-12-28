@@ -2,7 +2,7 @@
 
 *Your favorite actor missed the cut*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_silver_screen_summit)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_silver_screen_summit)
 
 ## How it went
 

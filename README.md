@@ -693,7 +693,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [We Saw You Looking](./practice/sql/we-saw-you-looking) | SQL | Medium | 2026-07-07 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-07-07 |
 | [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-07-07 |
-| [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Easy | 2026-07-06 |
+| [The Silver Screen Summit](./practice/python/the-silver-screen-summit) | Python | Medium | 2026-07-06 |
 | [Mixed Company](./practice/python/mixed-company) | Python | Easy | 2026-07-06 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-07-05 |
 | [The Multiplier Rush](./practice/python/the-multiplier-rush) | Python | Hard | 2026-07-04 |
