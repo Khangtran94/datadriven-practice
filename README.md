@@ -738,7 +738,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Out of Five Stars](./practice/sql/out-of-five-stars) | SQL | Medium | 2026-07-02 |
 | [The Breadwinners](./practice/sql/the-breadwinners) | SQL | Easy | 2026-07-02 |
 | [Last Page Standing](./practice/sql/last-page-standing) | SQL | Medium | 2026-07-02 |
-| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-07-02 |
+| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Medium | 2026-07-02 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-07-02 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-02 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-07-02 |
