@@ -2,7 +2,7 @@
 
 *This server rack has run hotter*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_cold_aisle)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_cold_aisle)
 
 ## How it went
 
