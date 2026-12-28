@@ -1,6 +1,6 @@
 # Buried Digits
 
-*Version numbers are not numbers yet*
+*The old pipeline never quite left*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/buried_digits)
 
