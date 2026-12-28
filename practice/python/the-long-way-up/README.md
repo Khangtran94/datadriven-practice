@@ -2,7 +2,7 @@
 
 *Every step taken by hand*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_way_up)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_long_way_up)
 
 ## How it went
 
