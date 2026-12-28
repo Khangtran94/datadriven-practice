@@ -30,6 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-28 |
 | [Second in Line](./practice/python/second-in-line) | Python | Medium | 2026-12-28 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-28 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-28 |
