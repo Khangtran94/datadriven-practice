@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [Pecking Order](./practice/python/pecking-order) | Python | Medium | 2026-09-24 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-09-24 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-09-24 |
-| [A Matter of Standing](./practice/sql/a-matter-of-standing) | SQL | Medium | 2026-09-22 |
+| [A Matter of Standing](./practice/sql/a-matter-of-standing) | SQL | Hard | 2026-09-22 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-09-22 |
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-09-22 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-09-22 |

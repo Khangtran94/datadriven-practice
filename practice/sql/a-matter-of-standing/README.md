@@ -2,7 +2,7 @@
 
 *Our ads may keep bad company*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/a_matter_of_standing)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_matter_of_standing)
 
 ## How it went
 
