@@ -1049,7 +1049,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 | [The Unfinished Build](./practice/sql/the-unfinished-build) | SQL | Medium | 2026-05-28 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-05-26 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-05-25 |
-| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-05-25 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Medium | 2026-05-25 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-05-25 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-05-25 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-05-25 |
