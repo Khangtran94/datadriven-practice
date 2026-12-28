@@ -13,6 +13,7 @@
 | 9 | Homepage Week 15 entry and counts | `6d0456372b7c6b331e2fb6b148fd0e274c420965` |
 | 10 | Taxonomy rollout ledger | `c82d3d43c1088fcf2da61bd6e44420e9dec61cd3` |
 | 11 | Problem Atlas visual and structural standardization | `f634ada42417fe901a23284244c4ba32333bc0d4` |
+| 12 | Fix documented sample tables horizontal overflow | `757d93bf6ccb22bbb6bfd405887a16ed6734eea8` |
 
 ## Rollback
 
@@ -20,7 +21,7 @@ Each checkpoint is an independent commit on `main`. Prefer a targeted `git rever
 
 ## Validation status
 
-- Static structural checks: passed after the Week 15 Atlas layout standardization (one doctype/html/body, one challenge overview, one documented-sample section, no duplicate IDs).
+- Static structural checks: passed after layout standardization and sample-table overflow fix (one doctype/html/body, one challenge overview, one documented-sample section, no duplicate IDs; both wide sample tables are inside horizontal-scroll wrappers).
 - Lesson metadata checks: passed for 36 conditions; the Python six-stage headings and taxonomy metadata are present.
 - Taxonomy checks: 36 Week 15 rows, 416 total mappings, category totals sum to 416.
 - Homepage and taxonomy browser: Week 15 link and filter are present; browser contains 416 conditions.
