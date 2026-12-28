@@ -2,7 +2,7 @@
 
 *Nobody told the judges they're judging*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/may_the_best_version_win)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/may_the_best_version_win)
 
 ## How it went
 
