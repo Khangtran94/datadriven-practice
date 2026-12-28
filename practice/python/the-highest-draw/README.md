@@ -2,7 +2,7 @@
 
 *The winning number arrived scrambled*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_highest_draw)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_highest_draw)
 
 ## How it went
 
