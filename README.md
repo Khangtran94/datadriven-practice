@@ -30,6 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-29 |
 | [Model Behavior](./practice/sql/model-behavior) | SQL | Medium | 2026-12-29 |
 | [North of the Line](./practice/spark/north-of-the-line) | Spark | Medium | 2026-12-29 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2026-12-29 |
