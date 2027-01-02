@@ -30,6 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kobe_bryant), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-29 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-12-29 |
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-29 |
